@@ -963,7 +963,7 @@ The demonstration video will present:
 - Performance metrics.
 - Handling of questions outside the knowledge base.
 
-**Video link:** To be added before submission.
+**Video link:** [Watch the SDU AI Academic Advisor demonstration](https://drive.google.com/file/d/1wAHhuUF42lDr3m-8xsnrwzPwGoKRhoLF/view?usp=sharing).
 
 ## 20. Conclusion
 
