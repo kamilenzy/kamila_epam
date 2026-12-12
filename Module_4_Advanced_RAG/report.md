@@ -790,6 +790,116 @@ The implementation is available in `src/reranker.py`.
 
 The test dataset was not used for configuration selection or optimization.
 
+### 11.3. Experiment E3 — Domain-Aware Multi-Query Retrieval
+
+#### Motivation
+
+The previous experiments identified a semantic gap between informal student questions and formal terminology used in university regulations.
+
+For example, students may describe purchasing an essay in conversational language, while the Academic Integrity Policy defines this violation as commissioning work.
+
+Domain-aware query expansion and multi-query retrieval were introduced to address this limitation without relying exclusively on computationally expensive cross-encoder reranking.
+
+#### Implementation
+
+Two new components were implemented:
+
+- `src/domain_query_expander.py`
+- `src/multi_query_retriever.py`
+
+The domain-aware query expander uses regular expressions and academic terminology to generate an additional search query.
+
+Both the original and expanded queries are processed using hybrid dense and BM25 retrieval. Their rankings are combined using Weighted Reciprocal Rank Fusion.
+
+Questions without applicable domain expansion rules retain the existing hybrid retrieval behavior.
+
+| Parameter | Value |
+|---|---|
+| Candidate count per query | 20 |
+| Original query weight | 1.0 |
+| Expanded query weight | 1.5 |
+| Query fusion RRF constant | 60 |
+| Final retrieval depth | 5 |
+| Repeated runs | 5 |
+| Additional neural model | Not required |
+
+#### Development Evaluation Results
+
+| Metric | E0 Baseline | E1 Hybrid | E2 Reranking | E3 Multi-Query |
+|---|---:|---:|---:|---:|
+| Recall@5 | 0.8400 | 0.9200 | 0.9000 | 0.9600 |
+| MRR@5 | 0.7293 | 0.8000 | 0.7867 | 0.8933 |
+| Recall standard deviation | 0.0000 | 0.0000 | 0.0000 | 0.0000 |
+| MRR standard deviation | 0.0000 | 0.0000 | 0.0000 | 0.0000 |
+| Mean latency (ms) | 17.88 | 61.63 | 560.72 | 49.85 |
+| P95 latency (ms) | 14.86 | 98.63 | 649.19 | 116.85 |
+| Zero-recall questions | 3 | 2 | 2 | 1 |
+
+#### Relative Improvement Compared to Baseline
+
+| Metric | Relative improvement |
+|---|---:|
+| Recall@5 | +14.29% |
+| MRR@5 | +22.49% |
+| Zero-recall questions | 66.67% reduction |
+
+Both predefined retrieval quality metrics remained identical across all five repeated runs.
+
+Retrieval latency demonstrated substantial variation across runs, indicating that performance comparisons should be interpreted with caution.
+
+#### Candidate-Pool Analysis
+
+An additional diagnostic experiment was conducted using an expanded candidate configuration with K = 40.
+
+| Metric | E1 Hybrid | E3 Multi-Query |
+|---|---:|---:|
+| Recall@40 | 0.9600 | 1.0000 |
+| MRR@40 | 0.8050 | 0.8947 |
+| Zero-recall questions | 1 | 0 |
+
+The expanded multi-query retrieval configuration successfully retrieved all annotated relevant chunks for all 25 answerable development questions.
+
+#### Remaining Ranking Errors
+
+| Question | Relevant chunk rank at K = 40 |
+|---|---:|
+| Q011 | 30 |
+| Q012 | 3 |
+| Q015 | 2 |
+| Q024 | 2 |
+
+The results indicate that the remaining development errors primarily concern candidate ranking rather than evidence availability within the expanded candidate pool.
+
+#### Conclusion
+
+Domain-aware multi-query retrieval achieved the strongest retrieval quality among the evaluated configurations.
+
+Compared to the baseline, Recall@5 increased by 14.29%, while MRR@5 increased by 22.49%.
+
+Although the required 30% improvement in either predefined primary metric has not yet been achieved, the expanded candidate-pool analysis demonstrates further potential for ranking improvements.
+
+The next experiment will investigate weighted fusion of multi-query retrieval rankings and cross-encoder relevance rankings.
+
+#### Limitations
+
+Domain expansion rules were partially informed by development-set error analysis. Therefore, development results represent optimization performance rather than independent evidence of generalization.
+
+The held-out test dataset was not used for configuration selection.
+
+The original evaluation annotations and primary metrics remain unchanged.
+
+#### Reproducibility
+
+Experimental results:
+
+- `results/multi_query_development_k5_results.json`
+- `results/multi_query_development_k40_results.json`
+
+Implementation:
+
+- `src/domain_query_expander.py`
+- `src/multi_query_retriever.py`
+
 \## 12. Comparative Evaluation Results
 
 

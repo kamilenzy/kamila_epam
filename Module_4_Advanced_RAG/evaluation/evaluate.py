@@ -48,6 +48,10 @@ def create_retriever(method):
         from reranker import RerankedRetriever
         return RerankedRetriever()
 
+    if method == "multi_query":
+        from multi_query_retriever import MultiQueryRetriever
+        return MultiQueryRetriever()
+
     raise ValueError(f"Unknown method: {method}")
 
 
@@ -359,7 +363,7 @@ if __name__ == "__main__":
 
     parser.add_argument(
         "--method",
-        choices=["baseline", "hybrid", "reranked"],
+        choices=["baseline", "hybrid", "reranked", "multi_query"],
         default="baseline"
     )
 
