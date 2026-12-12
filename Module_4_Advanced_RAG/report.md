@@ -1329,3 +1329,174 @@ The following files document the E5 experiment:
 - `evaluation/response_classifier.py`
 - `evaluation/evaluate_abstention.py`
 - `results/abstention_baseline_development.json`
+
+## 15. Experiment E6 — Retrieval Performance Optimization through Caching
+
+### 15.1 Motivation
+
+The previous experiments primarily focused on improving retrieval quality and evidence sufficiency. Experiment E6 investigates computational efficiency as an additional dimension of Advanced RAG performance.
+
+University academic advisory systems may receive repeated questions from different students. Repeated embedding computations and vector database searches introduce unnecessary computational overhead.
+
+To address this issue, an exact-query Least Recently Used (LRU) retrieval cache was introduced.
+
+The experimental protocol, primary metric, workload scenarios, and success criteria were documented in `e6_protocol.md` before implementation and measurement.
+
+### 15.2 Implementation
+
+The advanced configuration extends the original dense retriever with a bounded in-memory retrieval cache.
+
+| Parameter | Configuration |
+|---|---|
+| Cache strategy | Least Recently Used (LRU) |
+| Maximum capacity | 128 entries |
+| Cache key | Exact question text and top-k |
+| Retrieval model | Original dense retriever |
+| Top-k | 5 |
+| Query pool size | 120 |
+| Base random seed | 42 |
+| Initial cache state | Empty for every measured run |
+| Answer generation caching | Disabled |
+
+Both configurations use the same knowledge base, embedding model, vector database, query expansion procedure, and retrieval parameters.
+
+### 15.3 Experimental Setup
+
+Four synthetic workload scenarios were evaluated.
+
+| Scenario | Unique requests | Repeated requests |
+|---|---:|---:|
+| W0 | 100 | 0 |
+| W1 | 80 | 20 |
+| W2 | 50 | 50 |
+| W3 | 20 | 80 |
+
+Each workload contained 100 requests and was evaluated five times for both configurations.
+
+The total number of measured retrieval operations was:
+
+4 scenarios × 5 runs × 100 requests × 2 configurations = 4,000 retrieval operations.
+
+The execution order alternated between baseline-first and advanced-first to reduce potential measurement-order bias.
+
+W2 was designated as the primary workload before experimental measurement.
+
+### 15.4 Performance Results
+
+| Scenario | Baseline mean latency (ms) | Advanced mean latency (ms) | Relative reduction | Speedup |
+|---|---:|---:|---:|---:|
+| W0 | 9.533 | 9.642 | −1.13% | 0.99× |
+| W1 | 9.896 | 7.797 | 21.21% | 1.27× |
+| W2 | 11.023 | 5.631 | 48.92% | 1.96× |
+| W3 | 11.816 | 2.570 | 78.25% | 4.60× |
+
+The primary workload achieved a 48.92% reduction in mean retrieval latency, exceeding the predefined 30% improvement threshold.
+
+Relative latency reduction:
+
+100 × (11.0233444 − 5.631018) / 11.0233444 = 48.92%.
+
+The results demonstrate that caching effectiveness increases with the proportion of repeated requests.
+
+The W0 scenario exhibited a small 1.13% latency increase, indicating the potential overhead of cache management when no requests are repeated.
+
+### 15.5 Supporting Performance Metrics
+
+| Metric | Baseline W2 | Advanced W2 |
+|---|---:|---:|
+| Mean latency (ms) | 11.023 | 5.631 |
+| Median latency (ms) | 10.538 | 4.265 |
+| P95 latency (ms) | 14.206 | 13.186 |
+| Throughput (requests/second) | 90.95 | 178.09 |
+| Cache hit rate | N/A | 50% |
+| Cache miss rate | N/A | 50% |
+
+The primary workload achieved approximately 95.80% higher measured sequential retrieval throughput.
+
+The improvement in P95 latency was smaller than the improvement in mean latency because cache misses still require the original retrieval operations.
+
+### 15.6 Stability Across Repeated Runs
+
+| Run | W2 relative latency reduction |
+|---|---:|
+| 1 | 48.38% |
+| 2 | 43.30% |
+| 3 | 52.04% |
+| 4 | 46.80% |
+| 5 | 53.45% |
+
+Summary statistics:
+
+- Mean per-run reduction: 48.79%.
+- Standard deviation: 4.08 percentage points.
+- Minimum reduction: 43.30%.
+- Maximum reduction: 53.45%.
+
+All five runs exceeded the predefined 30% improvement threshold.
+
+The observed improvement was substantially larger than the measured run-to-run fluctuations, demonstrating consistent performance under the selected synthetic workload.
+
+### 15.7 Retrieval Quality Preservation
+
+| Scenario | Baseline Recall@5 | Advanced Recall@5 | Baseline MRR@5 | Advanced MRR@5 | Ranking consistency |
+|---|---:|---:|---:|---:|---:|
+| W0 | 0.7582 | 0.7582 | 0.5950 | 0.5950 | 100% |
+| W1 | 0.7510 | 0.7510 | 0.5742 | 0.5742 | 100% |
+| W2 | 0.7629 | 0.7629 | 0.5873 | 0.5873 | 100% |
+| W3 | 0.8947 | 0.8947 | 0.6656 | 0.6656 | 100% |
+
+Across all 2,000 paired request comparisons, the baseline and advanced configurations returned identical retrieved chunk IDs in identical ranking order.
+
+No degradation in Recall@5 or MRR@5 was observed.
+
+Differences in absolute retrieval quality between workload scenarios reflect differences in their query composition and repetition patterns rather than changes introduced by caching.
+
+### 15.8 Acceptance Criteria Verification
+
+| Predefined success criterion | Observed result | Status |
+|---|---|---|
+| At least 30% mean latency reduction on W2 | 48.92% | Achieved |
+| Improvement exceeding observed fluctuations | All five runs exceeded 30% | Achieved |
+| No degradation in Recall@5 | Identical values | Achieved |
+| No degradation in MRR@5 | Identical values | Achieved |
+| Identical retrieved chunk IDs and ranking | 100% consistency | Achieved |
+
+All predefined E6 success criteria were satisfied under the evaluated experimental conditions.
+
+### 15.9 Limitations and Threats to Validity
+
+The workload scenarios are synthetic and do not represent measured university production traffic.
+
+Exact-query caching only benefits identical requests and does not automatically recognize semantically equivalent questions.
+
+The experiment measures sequential retrieval performance rather than concurrent production throughput.
+
+The cache capacity exceeds the number of unique requests in each workload. Consequently, performance under frequent LRU eviction was not evaluated.
+
+Cache invalidation is necessary whenever the knowledge base or retrieval configuration changes.
+
+The measured improvement applies to retrieval latency, not complete RAG response latency. LLM generation remains a separate computational cost.
+
+The five repeated runs provide evidence of operational stability under the selected conditions but do not establish universal performance guarantees.
+
+### 15.10 Reproducibility
+
+The experimental protocol and raw measurements are available in:
+
+- `e6_protocol.md`
+- `evaluation/evaluate_cache.py`
+- `results/e6_cache_results.json`
+
+The raw results include individual request latencies, retrieved chunk identifiers, cache statistics, ranking comparisons, and aggregate performance metrics.
+
+### 15.11 Conclusion
+
+Experiment E6 successfully demonstrated that exact-query LRU caching can improve retrieval efficiency without degrading retrieval quality.
+
+Under the predefined primary workload containing 50% repeated requests, mean retrieval latency decreased by 48.92%, while Recall@5, MRR@5, and retrieved chunk rankings remained unchanged.
+
+The improvement exceeded the required 30% threshold in every measured run.
+
+Under the high-repetition workload, the latency reduction reached 78.25%.
+
+These findings demonstrate the value of retrieval caching as a practical Advanced RAG optimization for academic advisory systems receiving repeated student questions.
