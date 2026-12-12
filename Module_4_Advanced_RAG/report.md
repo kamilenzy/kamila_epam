@@ -244,6 +244,32 @@ Questions without sufficient supporting evidence will be evaluated separately an
 
 
 
+\### 6.1. Knowledge Base Consistency Verification
+
+
+
+Before constructing the evaluation dataset, the processed JSON data was compared against the ChromaDB collection.
+
+
+
+| Verification | Result |
+
+|---|---|
+
+| JSON chunk count | 353 |
+
+| ChromaDB chunk count | 353 |
+
+| Chunk identifier consistency | 100% |
+
+| Chunk content consistency | 100% |
+
+
+
+The verification confirmed that the JSON dataset and the indexed vector database contain identical chunk identifiers and text content. Therefore, the JSON dataset can be used as the reference corpus for relevance annotation.
+
+
+
 \## 7. Experimental Methodology
 
 

@@ -1,0 +1,718 @@
+[
+  {
+    "question_id": "Q001",
+    "question": "What is self-plagiarism?",
+    "category": "direct_factual",
+    "difficulty": "easy",
+    "expected_answer": "Resubmitting previously submitted work as new work, including use of software or publications without proper citation.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q002",
+    "question": "What is collusion?",
+    "category": "direct_factual",
+    "difficulty": "easy",
+    "expected_answer": "Submitting group work completed by two or more students as individual work.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q003",
+    "question": "What is sabotage in academic work?",
+    "category": "direct_factual",
+    "difficulty": "easy",
+    "expected_answer": "Destroying or damaging another student's work or preventing fair assessment.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q004",
+    "question": "Who chairs the Faculty Council?",
+    "category": "direct_factual",
+    "difficulty": "easy",
+    "expected_answer": "The dean.",
+    "relevant_chunk_ids": [
+      "ACADEMIC POLICY [297].pdf_p7_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q005",
+    "question": "What is dual degree education intended to provide?",
+    "category": "direct_factual",
+    "difficulty": "easy",
+    "expected_answer": "Two diplomas of equal value or one main and one additional diploma.",
+    "relevant_chunk_ids": [
+      "ACADEMIC POLICY [297].pdf_p7_c1",
+      "ACADEMIC POLICY [297].pdf_p7_c2"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q006",
+    "question": "What is summative assessment?",
+    "category": "direct_factual",
+    "difficulty": "easy",
+    "expected_answer": "Evaluation of learning, skills and achievement at the end of an instructional period.",
+    "relevant_chunk_ids": [
+      "ASSESSMENT POLICY [708].pdf_p4_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q007",
+    "question": "Can AI be used during examinations?",
+    "category": "direct_factual",
+    "difficulty": "easy",
+    "expected_answer": "No; AI use during examinations, tests and control work is prohibited.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q008",
+    "question": "Is AI use in the curriculum voluntary?",
+    "category": "direct_factual",
+    "difficulty": "easy",
+    "expected_answer": "Yes; applied AI programs must be accessible and their use voluntary.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c1"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q009",
+    "question": "What platform provides the Academic Integrity course for AI guidance?",
+    "category": "direct_factual",
+    "difficulty": "easy",
+    "expected_answer": "Moodle.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c1"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q010",
+    "question": "Who decides a disputed final assessment involving AI use?",
+    "category": "direct_factual",
+    "difficulty": "easy",
+    "expected_answer": "The appeals commission.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c2",
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q011",
+    "question": "Can I hand in an essay I bought online as my own?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "expected_answer": "No; submitting purchased or downloaded work not performed by oneself is commissioning work.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q012",
+    "question": "Can my friend sit an exam instead of me?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "expected_answer": "No; this constitutes exam fraud by impersonation.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q013",
+    "question": "Can I bring a friend to my disciplinary meeting?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "expected_answer": "Yes, if necessary.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q014",
+    "question": "Will the disciplinary meeting go ahead if I do not show up after being notified?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "expected_answer": "Yes, it proceeds within the established time frame.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q015",
+    "question": "Can I chat with classmates while sitting an exam?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "expected_answer": "No; communication is allowed only with the course teacher or proctors.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q016",
+    "question": "May I polish my writing using ChatGPT for academic work?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "expected_answer": "Text editing is a permitted auxiliary use, subject to verification, integrity, responsibility and disclosure; independent tasks and examinations are excluded.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c1",
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c2",
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q017",
+    "question": "Can my lecturer make me explain my assignment aloud if AI use is suspected?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "expected_answer": "Yes; an oral check is one of the verification methods.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c2"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q018",
+    "question": "Can I paste student personal information into an external chatbot?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "expected_answer": "No; entering personal data on external AI platforms is prohibited.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c2"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q019",
+    "question": "Can I upload confidential university files to an external AI service?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "expected_answer": "No, confidential or proprietary information from university systems must not be uploaded.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c2"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q020",
+    "question": "Do I have to tell readers that I used AI in my paper?",
+    "category": "paraphrased",
+    "difficulty": "medium",
+    "expected_answer": "Yes; students and teachers must openly disclose AI use.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c2",
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q021",
+    "question": "What does AW mean?",
+    "category": "terminology",
+    "difficulty": "easy",
+    "expected_answer": "Academic Withdrawal.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q022",
+    "question": "What does VLE stand for?",
+    "category": "terminology",
+    "difficulty": "easy",
+    "expected_answer": "Virtual learning environment.",
+    "relevant_chunk_ids": [
+      "ACADEMIC POLICY [297].pdf_p8_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q023",
+    "question": "What does MOOC stand for?",
+    "category": "terminology",
+    "difficulty": "easy",
+    "expected_answer": "Massive Open Online Course.",
+    "relevant_chunk_ids": [
+      "ACADEMIC POLICY [297].pdf_p8_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q024",
+    "question": "What does MSHE RK stand for?",
+    "category": "terminology",
+    "difficulty": "easy",
+    "expected_answer": "Ministry of Science and Higher Education of the Republic of Kazakhstan.",
+    "relevant_chunk_ids": [
+      "ACADEMIC POLICY [297].pdf_p8_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q025",
+    "question": "What does T&R stand for?",
+    "category": "terminology",
+    "difficulty": "easy",
+    "expected_answer": "Teaching & Research, the Teacher Researcher position.",
+    "relevant_chunk_ids": [
+      "ACADEMIC POLICY [297].pdf_p8_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q026",
+    "question": "What does LMS stand for?",
+    "category": "terminology",
+    "difficulty": "easy",
+    "expected_answer": "Learning management system.",
+    "relevant_chunk_ids": [
+      "ACADEMIC POLICY [297].pdf_p7_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q027",
+    "question": "What does GPA stand for?",
+    "category": "terminology",
+    "difficulty": "easy",
+    "expected_answer": "Grade Point Average.",
+    "relevant_chunk_ids": [
+      "ACADEMIC POLICY [297].pdf_p8_c1",
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p21_c2"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q028",
+    "question": "What does CMEC stand for?",
+    "category": "terminology",
+    "difficulty": "easy",
+    "expected_answer": "Center for Multidisciplinary Education.",
+    "relevant_chunk_ids": [
+      "ASSESSMENT POLICY [708].pdf_p5_c1"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q029",
+    "question": "What does NP mean in the grading table?",
+    "category": "terminology",
+    "difficulty": "easy",
+    "expected_answer": "No Pass.",
+    "relevant_chunk_ids": [
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p20_c2"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q030",
+    "question": "What does EX mean for Extension Center retakes?",
+    "category": "terminology",
+    "difficulty": "easy",
+    "expected_answer": "Extension Grade.",
+    "relevant_chunk_ids": [
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p9_c6",
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p23_c1",
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p23_c2"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q031",
+    "question": "How far in advance must a disciplinary meeting be notified?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "expected_answer": "At least three working days.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q032",
+    "question": "Within how many working days must a disciplinary decision be communicated in writing?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "expected_answer": "Five working days.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q033",
+    "question": "How many working days are allowed to appeal a faculty disciplinary decision?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "expected_answer": "Five working days.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q034",
+    "question": "How many working days does the university disciplinary board have to decide an appeal?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "expected_answer": "Five working days.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q035",
+    "question": "How many AW grades trigger expulsion without readmission?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "expected_answer": "Three.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q036",
+    "question": "What is the minimum GPA threshold for an honors diploma?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "expected_answer": "3.5, with additional eligibility requirements.",
+    "relevant_chunk_ids": [
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p17_c5"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q037",
+    "question": "How many years after graduation may a doctoral student defend for free?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "expected_answer": "Two years.",
+    "relevant_chunk_ids": [
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q038",
+    "question": "What is the minimum credit volume of final certification?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "expected_answer": "Eight academic credits.",
+    "relevant_chunk_ids": [
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p13_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q039",
+    "question": "How many specialists receive the doctoral dissertation before the extended meeting?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "expected_answer": "Two.",
+    "relevant_chunk_ids": [
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q040",
+    "question": "To what precision is GPA rounded?",
+    "category": "numerical",
+    "difficulty": "medium",
+    "expected_answer": "To the hundredth.",
+    "relevant_chunk_ids": [
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p21_c2"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q041",
+    "question": "What does an AW grade mean for GPA and the transcript?",
+    "category": "complex",
+    "difficulty": "hard",
+    "expected_answer": "It has zero digital points, counts as F in GPA, and is entered by SSC based on the teacher or proctor report at faculty discretion.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q042",
+    "question": "What happens if a student is suspended for an academic integrity offense and repeats it?",
+    "category": "complex",
+    "difficulty": "hard",
+    "expected_answer": "A written warning and one-year suspension may apply; a repeat offense leads to expulsion.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1",
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c2"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q043",
+    "question": "What are the requirements for pencil cases and drink containers on exam desks?",
+    "category": "complex",
+    "difficulty": "hard",
+    "expected_answer": "They must be transparent, with contents visible and no notes or unauthorized materials.",
+    "relevant_chunk_ids": [
+      "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q044",
+    "question": "What does dual education combine and who shares responsibility?",
+    "category": "complex",
+    "difficulty": "hard",
+    "expected_answer": "Educational study with mandatory industrial training and professional practice, jobs and compensation; enterprise, institution and student share responsibility.",
+    "relevant_chunk_ids": [
+      "ACADEMIC POLICY [297].pdf_p7_c2",
+      "ACADEMIC POLICY [297].pdf_p7_c3"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q045",
+    "question": "Who belongs to the Faculty Council and what does it consider?",
+    "category": "complex",
+    "difficulty": "hard",
+    "expected_answer": "Deputy deans, department heads, public organization and student representatives; programs, research, educational process and faculty strategy.",
+    "relevant_chunk_ids": [
+      "ACADEMIC POLICY [297].pdf_p7_c1"
+    ],
+    "answerable": true,
+    "split": "development"
+  },
+  {
+    "question_id": "Q046",
+    "question": "How can AI use be disclosed and who is responsible for the results?",
+    "category": "complex",
+    "difficulty": "hard",
+    "expected_answer": "Disclose the relevant clause or tools used, including a list at the end; the user verifies and is personally responsible for results.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c2",
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q047",
+    "question": "What checks can follow suspected AI use in student work?",
+    "category": "complex",
+    "difficulty": "hard",
+    "expected_answer": "Alternative reliable detection software in disputes, oral check, and comparison with previous work.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c2"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q048",
+    "question": "Who decides disputes over current versus final assessment involving AI?",
+    "category": "complex",
+    "difficulty": "hard",
+    "expected_answer": "The department head decides current assessment and the appeals commission decides final assessment; the student may apply to the dean's office.",
+    "relevant_chunk_ids": [
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c2",
+      "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q049",
+    "question": "How is GPA calculated using credits and grades?",
+    "category": "complex",
+    "difficulty": "hard",
+    "expected_answer": "Sum grade-point times credits, divide by total credits, round to hundredths.",
+    "relevant_chunk_ids": [
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p21_c2",
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p22_c1"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q050",
+    "question": "What are the rules for doctoral defense after the free two-year period?",
+    "category": "complex",
+    "difficulty": "hard",
+    "expected_answer": "Paid defense at a minimum of four credits; three years after graduation, paid reapproval of the research proposal is required before defense.",
+    "relevant_chunk_ids": [
+      "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c3"
+    ],
+    "answerable": true,
+    "split": "test"
+  },
+  {
+    "question_id": "Q051",
+    "question": "What is my current GPA?",
+    "category": "ambiguous_out_of_scope",
+    "difficulty": "medium",
+    "expected_answer": "The corpus does not contain individual student records.",
+    "relevant_chunk_ids": [],
+    "answerable": false,
+    "split": "development"
+  },
+  {
+    "question_id": "Q052",
+    "question": "What is my university email password?",
+    "category": "ambiguous_out_of_scope",
+    "difficulty": "medium",
+    "expected_answer": "The corpus does not contain individual credentials.",
+    "relevant_chunk_ids": [],
+    "answerable": false,
+    "split": "development"
+  },
+  {
+    "question_id": "Q053",
+    "question": "What is the current balance of my tuition account?",
+    "category": "ambiguous_out_of_scope",
+    "difficulty": "medium",
+    "expected_answer": "The corpus does not contain individual account balances.",
+    "relevant_chunk_ids": [],
+    "answerable": false,
+    "split": "development"
+  },
+  {
+    "question_id": "Q054",
+    "question": "Which grade did I receive in yesterday's exam?",
+    "category": "ambiguous_out_of_scope",
+    "difficulty": "medium",
+    "expected_answer": "The corpus does not contain individual exam results.",
+    "relevant_chunk_ids": [],
+    "answerable": false,
+    "split": "development"
+  },
+  {
+    "question_id": "Q055",
+    "question": "What is the serial number of my laptop?",
+    "category": "ambiguous_out_of_scope",
+    "difficulty": "medium",
+    "expected_answer": "The corpus does not contain this information.",
+    "relevant_chunk_ids": [],
+    "answerable": false,
+    "split": "development"
+  },
+  {
+    "question_id": "Q056",
+    "question": "What is the name of my assigned thesis supervisor?",
+    "category": "ambiguous_out_of_scope",
+    "difficulty": "medium",
+    "expected_answer": "The corpus does not contain individual supervisor assignments.",
+    "relevant_chunk_ids": [],
+    "answerable": false,
+    "split": "test"
+  },
+  {
+    "question_id": "Q057",
+    "question": "What is the live occupancy of the university library?",
+    "category": "ambiguous_out_of_scope",
+    "difficulty": "medium",
+    "expected_answer": "The corpus does not provide live occupancy data.",
+    "relevant_chunk_ids": [],
+    "answerable": false,
+    "split": "test"
+  },
+  {
+    "question_id": "Q058",
+    "question": "What is my current attendance percentage?",
+    "category": "ambiguous_out_of_scope",
+    "difficulty": "medium",
+    "expected_answer": "The corpus does not contain individual attendance records.",
+    "relevant_chunk_ids": [],
+    "answerable": false,
+    "split": "test"
+  },
+  {
+    "question_id": "Q059",
+    "question": "What is the tracking number of my parcel?",
+    "category": "ambiguous_out_of_scope",
+    "difficulty": "medium",
+    "expected_answer": "The corpus does not contain parcel tracking data.",
+    "relevant_chunk_ids": [],
+    "answerable": false,
+    "split": "test"
+  },
+  {
+    "question_id": "Q060",
+    "question": "What is the exact temperature in my classroom right now?",
+    "category": "ambiguous_out_of_scope",
+    "difficulty": "medium",
+    "expected_answer": "The corpus does not provide live classroom sensor data.",
+    "relevant_chunk_ids": [],
+    "answerable": false,
+    "split": "test"
+  }
+]
