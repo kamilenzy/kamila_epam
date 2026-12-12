@@ -702,7 +702,93 @@ The test dataset was not used to select or optimize the hybrid retrieval configu
 
 Pending.
 
+### 11.2. Experiment E2 — Cross-Encoder Reranking
 
+#### Motivation
+
+The hybrid retrieval experiment improved evidence retrieval but demonstrated several ranking limitations.
+
+A candidate-pool analysis was conducted using an expanded hybrid retrieval configuration with K = 40.
+
+The diagnostic evaluation achieved Recall@40 of 0.9600, indicating that all annotated relevant chunks were available for 24 out of 25 answerable development questions.
+
+Cross-encoder reranking was introduced to investigate whether more accurate question-document relevance estimation could improve the final ranking.
+
+#### Implementation
+
+The `RerankedRetriever` class was implemented in `src/reranker.py`, extending the existing hybrid retriever.
+
+| Parameter | Value |
+|---|---|
+| Reranking model | cross-encoder/ms-marco-MiniLM-L-6-v2 |
+| Candidate pool size | 40 |
+| Maximum sequence length | 512 |
+| Batch size | 16 |
+| Computing device | CPU |
+| Final retrieval depth | 5 |
+| Ranking strategy | Cross-encoder relevance score |
+| Repeated runs | 5 |
+
+#### Development Evaluation Results
+
+| Metric | E0 Baseline | E1 Hybrid | E2 Reranking |
+|---|---:|---:|---:|
+| Recall@5 | 0.8400 | 0.9200 | 0.9000 |
+| MRR@5 | 0.7293 | 0.8000 | 0.7867 |
+| Recall standard deviation | 0.0000 | 0.0000 | 0.0000 |
+| MRR standard deviation | 0.0000 | 0.0000 | 0.0000 |
+| Mean latency (ms) | 17.88 | 61.63 | 560.72 |
+| P95 latency (ms) | 14.86 | 98.63 | 649.19 |
+| Zero-recall questions | 3 | 2 | 2 |
+
+The experiment was repeated five times under the same evaluation protocol. Recall@5 and MRR@5 remained identical across all five runs.
+
+#### Relative Improvement Compared to Baseline
+
+| Metric | Relative improvement |
+|---|---:|
+| Recall@5 | +7.14% |
+| MRR@5 | +7.86% |
+| Zero-recall questions | 33.33% reduction |
+
+#### Error Analysis
+
+Cross-encoder reranking improved the ranking of questions Q015, Q024, and Q025 compared to hybrid retrieval.
+
+However, ranking performance decreased for Q002, Q003, and Q021. Evidence retrieval completeness also decreased for Q005.
+
+Questions Q011 and Q012 remained unresolved.
+
+The experiment introduced substantial computational overhead while failing to outperform the hybrid retrieval configuration.
+
+A possible explanation is the domain mismatch between the general-purpose reranking model and the specialized terminology of university regulations.
+
+An additional limitation was identified in the relevance annotations: some alternative chunks contain correct supporting information but are not included in the annotated relevant chunk lists.
+
+The original evaluation dataset was preserved to maintain comparability across experiments.
+
+#### Conclusion
+
+The results demonstrate that adding a cross-encoder does not necessarily improve retrieval quality.
+
+Although E2 outperformed the original baseline, it did not outperform E1. Hybrid retrieval remains the strongest evaluated configuration in terms of retrieval quality and computational efficiency relative to E2.
+
+The required 30% relative improvement in either predefined primary metric has not yet been achieved.
+
+The next experiment will investigate domain-aware query expansion and multi-query retrieval to reduce the semantic gap between informal student questions and formal academic terminology.
+
+The baseline implementation and evaluation dataset remain unchanged.
+
+#### Reproducibility
+
+The experimental results are available in:
+
+- `results/reranked_development_k5_results.json`
+- `results/hybrid_development_k40_results.json`
+
+The implementation is available in `src/reranker.py`.
+
+The test dataset was not used for configuration selection or optimization.
 
 \## 12. Comparative Evaluation Results
 

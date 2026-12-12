@@ -44,6 +44,10 @@ def create_retriever(method):
         from advanced_retriever import AdvancedRetriever
         return AdvancedRetriever()
 
+    if method == "reranked":
+        from reranker import RerankedRetriever
+        return RerankedRetriever()
+
     raise ValueError(f"Unknown method: {method}")
 
 
@@ -355,7 +359,7 @@ if __name__ == "__main__":
 
     parser.add_argument(
         "--method",
-        choices=["baseline", "hybrid"],
+        choices=["baseline", "hybrid", "reranked"],
         default="baseline"
     )
 

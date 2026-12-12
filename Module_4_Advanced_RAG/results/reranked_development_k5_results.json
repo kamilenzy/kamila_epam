@@ -1,0 +1,4614 @@
+{
+  "timestamp": "2026-12-12T14:42:45.332975+00:00",
+  "method": "reranked",
+  "split": "development",
+  "top_k": 5,
+  "number_of_runs": 5,
+  "dataset_size": 30,
+  "aggregate_metrics": {
+    "recall": {
+      "count": 5,
+      "mean": 0.9,
+      "std": 0.0,
+      "min": 0.9,
+      "max": 0.9,
+      "median": 0.9,
+      "p95": 0.9
+    },
+    "mrr": {
+      "count": 5,
+      "mean": 0.7866666666666666,
+      "std": 0.0,
+      "min": 0.7866666666666666,
+      "max": 0.7866666666666666,
+      "median": 0.7866666666666666,
+      "p95": 0.7866666666666666
+    },
+    "latency_ms": {
+      "count": 150,
+      "mean": 560.7183346664533,
+      "std": 58.15695513164783,
+      "min": 462.5753000145778,
+      "max": 829.4762999285012,
+      "median": 558.7869499577209,
+      "p95": 649.1922000423074
+    }
+  },
+  "runs": [
+    {
+      "run_number": 1,
+      "metrics": {
+        "total_questions": 30,
+        "answerable_questions": 25,
+        "unanswerable_questions": 5,
+        "recall": {
+          "count": 25,
+          "mean": 0.9,
+          "std": 0.28867513459481287,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "mrr": {
+          "count": 25,
+          "mean": 0.7866666666666666,
+          "std": 0.33856997744872425,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "latency_ms": {
+          "count": 30,
+          "mean": 561.2238133403783,
+          "std": 48.346045490311504,
+          "min": 486.56700004357845,
+          "max": 662.2402999782935,
+          "median": 565.1349499821663,
+          "p95": 645.675600040704
+        },
+        "zero_recall_questions": 2,
+        "unanswerable_retrieval_count": 5
+      },
+      "category_metrics": {
+        "ambiguous_out_of_scope": {
+          "total_questions": 5,
+          "answerable_questions": 0,
+          "unanswerable_questions": 5,
+          "recall": null,
+          "mrr": null,
+          "latency_ms": {
+            "count": 5,
+            "mean": 539.6802800474688,
+            "std": 66.47634230901123,
+            "min": 486.56700004357845,
+            "max": 645.675600040704,
+            "median": 511.81300007738173,
+            "p95": 645.675600040704
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 5
+        },
+        "complex": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 542.524760006927,
+            "std": 49.73465701109366,
+            "min": 491.99180002324283,
+            "max": 612.1863999869674,
+            "median": 544.2101000808179,
+            "p95": 612.1863999869674
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "direct_factual": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 0.9,
+            "std": 0.22360679774997896,
+            "min": 0.5,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.7333333333333333,
+            "std": 0.36514837167011077,
+            "min": 0.3333333333333333,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 600.0035799806938,
+            "std": 36.794473784594715,
+            "min": 566.8085999786854,
+            "max": 662.2402999782935,
+            "median": 590.3089999919757,
+            "p95": 662.2402999782935
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "numerical": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 560.0367399863899,
+            "std": 35.49086874023737,
+            "min": 511.6287999553606,
+            "max": 611.1564999446273,
+            "median": 560.7395999832079,
+            "p95": 611.1564999446273
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "paraphrased": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 0.6,
+            "std": 0.5477225575051661,
+            "min": 0.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.5,
+            "std": 0.5,
+            "min": 0.0,
+            "max": 1.0,
+            "median": 0.5,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 595.2495400095358,
+            "std": 14.949301837561299,
+            "min": 575.598599971272,
+            "max": 609.9446000298485,
+            "median": 596.3678000262007,
+            "p95": 609.9446000298485
+          },
+          "zero_recall_questions": 2,
+          "unanswerable_retrieval_count": 0
+        },
+        "terminology": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.7,
+            "std": 0.27386127875258304,
+            "min": 0.5,
+            "max": 1.0,
+            "median": 0.5,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 529.8479800112545,
+            "std": 40.49191736634592,
+            "min": 490.16889999620616,
+            "max": 588.5707000270486,
+            "median": 536.1305000260472,
+            "p95": 588.5707000270486
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        }
+      },
+      "questions": [
+        {
+          "question_id": "Q001",
+          "question": "What is self-plagiarism?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Resubmitting previously submitted work as new work, including use of software or publications without proper citation.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p5_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p15_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 599.2428000317886
+        },
+        {
+          "question_id": "Q002",
+          "question": "What is collusion?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Submitting group work completed by two or more students as individual work.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 590.3089999919757
+        },
+        {
+          "question_id": "Q003",
+          "question": "What is sabotage in academic work?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Destroying or damaging another student's work or preventing fair assessment.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c2",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 566.8085999786854
+        },
+        {
+          "question_id": "Q004",
+          "question": "Who chairs the Faculty Council?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "The dean.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p13_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p16_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 581.4171999227256
+        },
+        {
+          "question_id": "Q005",
+          "question": "What is dual degree education intended to provide?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Two diplomas of equal value or one main and one additional diploma.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "ACADEMIC POLICY [297].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "ACADEMIC POLICY [297].pdf_p8_c3",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p6_c4",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 662.2402999782935
+        },
+        {
+          "question_id": "Q011",
+          "question": "Can I hand in an essay I bought online as my own?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; submitting purchased or downloaded work not performed by oneself is commissioning work.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p18_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ASSESSMENT POLICY [708].pdf_p9_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ASSESSMENT POLICY [708].pdf_p15_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 609.9446000298485
+        },
+        {
+          "question_id": "Q012",
+          "question": "Can my friend sit an exam instead of me?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; this constitutes exam fraud by impersonation.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p8_c3",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "ASSESSMENT POLICY [708].pdf_p8_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "ASSESSMENT POLICY [708].pdf_p8_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 609.0680999914184
+        },
+        {
+          "question_id": "Q013",
+          "question": "Can I bring a friend to my disciplinary meeting?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Yes, if necessary.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 575.598599971272
+        },
+        {
+          "question_id": "Q014",
+          "question": "Will the disciplinary meeting go ahead if I do not show up after being notified?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Yes, it proceeds within the established time frame.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p5_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 596.3678000262007
+        },
+        {
+          "question_id": "Q015",
+          "question": "Can I chat with classmates while sitting an exam?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; communication is allowed only with the course teacher or proctors.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "ASSESSMENT POLICY [708].pdf_p8_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 585.2686000289395
+        },
+        {
+          "question_id": "Q021",
+          "question": "What does AW mean?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Academic Withdrawal.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p20_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 588.5707000270486
+        },
+        {
+          "question_id": "Q022",
+          "question": "What does VLE stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Virtual learning environment.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p5_c4",
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c1",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p5_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 541.4275999646634
+        },
+        {
+          "question_id": "Q023",
+          "question": "What does MOOC stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Massive Open Online Course.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p5_c4",
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p10_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p15_c4",
+            "ASSESSMENT POLICY [708].pdf_p5_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 492.9422000423074
+        },
+        {
+          "question_id": "Q024",
+          "question": "What does MSHE RK stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Ministry of Science and Higher Education of the Republic of Kazakhstan.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p10_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p9_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p18_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 536.1305000260472
+        },
+        {
+          "question_id": "Q025",
+          "question": "What does T&R stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Teaching & Research, the Teacher Researcher position.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "ACADEMIC POLICY [297].pdf_p10_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p8_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 490.16889999620616
+        },
+        {
+          "question_id": "Q031",
+          "question": "How far in advance must a disciplinary meeting be notified?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "At least three working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 511.6287999553606
+        },
+        {
+          "question_id": "Q032",
+          "question": "Within how many working days must a disciplinary decision be communicated in writing?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 552.184300031513
+        },
+        {
+          "question_id": "Q033",
+          "question": "How many working days are allowed to appeal a faculty disciplinary decision?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p11_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 560.7395999832079
+        },
+        {
+          "question_id": "Q034",
+          "question": "How many working days does the university disciplinary board have to decide an appeal?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c5",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 564.4745000172406
+        },
+        {
+          "question_id": "Q035",
+          "question": "How many AW grades trigger expulsion without readmission?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Three.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 611.1564999446273
+        },
+        {
+          "question_id": "Q041",
+          "question": "What does an AW grade mean for GPA and the transcript?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "It has zero digital points, counts as F in GPA, and is entered by SSC based on the teacher or proctor report at faculty discretion.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p17_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 612.1863999869674
+        },
+        {
+          "question_id": "Q042",
+          "question": "What happens if a student is suspended for an academic integrity offense and repeats it?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "A written warning and one-year suspension may apply; a repeat offense leads to expulsion.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 544.2101000808179
+        },
+        {
+          "question_id": "Q043",
+          "question": "What are the requirements for pencil cases and drink containers on exam desks?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "They must be transparent, with contents visible and no notes or unauthorized materials.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 565.7953999470919
+        },
+        {
+          "question_id": "Q044",
+          "question": "What does dual education combine and who shares responsibility?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Educational study with mandatory industrial training and professional practice, jobs and compensation; enterprise, institution and student share responsibility.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "ACADEMIC POLICY [297].pdf_p7_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c3",
+            "ACADEMIC POLICY [297].pdf_p8_c3",
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c5",
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 498.4400999965146
+        },
+        {
+          "question_id": "Q045",
+          "question": "Who belongs to the Faculty Council and what does it consider?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Deputy deans, department heads, public organization and student representatives; programs, research, educational process and faculty strategy.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p13_c1",
+            "ACADEMIC POLICY [297].pdf_p10_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 491.99180002324283
+        },
+        {
+          "question_id": "Q051",
+          "question": "What is my current GPA?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual student records.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p21_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p23_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p17_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p22_c1",
+            "ACADEMIC POLICY [297].pdf_p11_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 562.7463000128046
+        },
+        {
+          "question_id": "Q052",
+          "question": "What is my university email password?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual credentials.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "ASSESSMENT POLICY [708].pdf_p7_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p20_c3",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c2",
+            "ASSESSMENT POLICY [708].pdf_p7_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 486.56700004357845
+        },
+        {
+          "question_id": "Q053",
+          "question": "What is the current balance of my tuition account?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual account balances.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p23_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p21_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p10_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 511.81300007738173
+        },
+        {
+          "question_id": "Q054",
+          "question": "Which grade did I receive in yesterday's exam?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual exam results.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p9_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p7_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p9_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 645.675600040704
+        },
+        {
+          "question_id": "Q055",
+          "question": "What is the serial number of my laptop?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain this information.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p16_c3",
+            "ASSESSMENT POLICY [708].pdf_p10_c2",
+            "ASSESSMENT POLICY [708].pdf_p13_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p14_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 491.59950006287545
+        }
+      ]
+    },
+    {
+      "run_number": 2,
+      "metrics": {
+        "total_questions": 30,
+        "answerable_questions": 25,
+        "unanswerable_questions": 5,
+        "recall": {
+          "count": 25,
+          "mean": 0.9,
+          "std": 0.28867513459481287,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "mrr": {
+          "count": 25,
+          "mean": 0.7866666666666666,
+          "std": 0.33856997744872425,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "latency_ms": {
+          "count": 30,
+          "mean": 546.3472600017363,
+          "std": 48.82665977154327,
+          "min": 462.5753000145778,
+          "max": 649.3999999947846,
+          "median": 545.149500016123,
+          "p95": 627.2522000363097
+        },
+        "zero_recall_questions": 2,
+        "unanswerable_retrieval_count": 5
+      },
+      "category_metrics": {
+        "ambiguous_out_of_scope": {
+          "total_questions": 5,
+          "answerable_questions": 0,
+          "unanswerable_questions": 5,
+          "recall": null,
+          "mrr": null,
+          "latency_ms": {
+            "count": 5,
+            "mean": 533.9566400274634,
+            "std": 62.45526075846475,
+            "min": 462.5753000145778,
+            "max": 618.8777000643313,
+            "median": 509.7761999350041,
+            "p95": 618.8777000643313
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 5
+        },
+        "complex": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 547.3220199812204,
+            "std": 42.59300050583063,
+            "min": 499.4497000006959,
+            "max": 600.61309998855,
+            "median": 563.406299916096,
+            "p95": 600.61309998855
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "direct_factual": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 0.9,
+            "std": 0.22360679774997896,
+            "min": 0.5,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.7333333333333333,
+            "std": 0.36514837167011077,
+            "min": 0.3333333333333333,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 528.0948399798945,
+            "std": 38.75262460611675,
+            "min": 473.7992000300437,
+            "max": 574.4883998995647,
+            "median": 536.8909999961033,
+            "p95": 574.4883998995647
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "numerical": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 576.8412799807265,
+            "std": 64.57390440215241,
+            "min": 489.0909999376163,
+            "max": 649.3999999947846,
+            "median": 575.8570999605581,
+            "p95": 649.3999999947846
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "paraphrased": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 0.6,
+            "std": 0.5477225575051661,
+            "min": 0.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.5,
+            "std": 0.5,
+            "min": 0.0,
+            "max": 1.0,
+            "median": 0.5,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 568.4995800256729,
+            "std": 29.26986599140438,
+            "min": 541.2632999941707,
+            "max": 615.5428000492975,
+            "median": 564.6060999715701,
+            "p95": 615.5428000492975
+          },
+          "zero_recall_questions": 2,
+          "unanswerable_retrieval_count": 0
+        },
+        "terminology": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.7,
+            "std": 0.27386127875258304,
+            "min": 0.5,
+            "max": 1.0,
+            "median": 0.5,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 523.3692000154406,
+            "std": 44.67570286675026,
+            "min": 483.740400057286,
+            "max": 597.246199962683,
+            "median": 502.6468000141904,
+            "p95": 597.246199962683
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        }
+      },
+      "questions": [
+        {
+          "question_id": "Q001",
+          "question": "What is self-plagiarism?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Resubmitting previously submitted work as new work, including use of software or publications without proper citation.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p5_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p15_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 574.4883998995647
+        },
+        {
+          "question_id": "Q002",
+          "question": "What is collusion?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Submitting group work completed by two or more students as individual work.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 548.0059999972582
+        },
+        {
+          "question_id": "Q003",
+          "question": "What is sabotage in academic work?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Destroying or damaging another student's work or preventing fair assessment.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c2",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 536.8909999961033
+        },
+        {
+          "question_id": "Q004",
+          "question": "Who chairs the Faculty Council?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "The dean.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p13_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p16_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 473.7992000300437
+        },
+        {
+          "question_id": "Q005",
+          "question": "What is dual degree education intended to provide?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Two diplomas of equal value or one main and one additional diploma.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "ACADEMIC POLICY [297].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "ACADEMIC POLICY [297].pdf_p8_c3",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p6_c4",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 507.28959997650236
+        },
+        {
+          "question_id": "Q011",
+          "question": "Can I hand in an essay I bought online as my own?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; submitting purchased or downloaded work not performed by oneself is commissioning work.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p18_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ASSESSMENT POLICY [708].pdf_p9_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ASSESSMENT POLICY [708].pdf_p15_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 615.5428000492975
+        },
+        {
+          "question_id": "Q012",
+          "question": "Can my friend sit an exam instead of me?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; this constitutes exam fraud by impersonation.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p8_c3",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "ASSESSMENT POLICY [708].pdf_p8_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "ASSESSMENT POLICY [708].pdf_p8_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 564.6060999715701
+        },
+        {
+          "question_id": "Q013",
+          "question": "Can I bring a friend to my disciplinary meeting?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Yes, if necessary.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 547.6929000578821
+        },
+        {
+          "question_id": "Q014",
+          "question": "Will the disciplinary meeting go ahead if I do not show up after being notified?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Yes, it proceeds within the established time frame.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p5_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 541.2632999941707
+        },
+        {
+          "question_id": "Q015",
+          "question": "Can I chat with classmates while sitting an exam?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; communication is allowed only with the course teacher or proctors.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "ASSESSMENT POLICY [708].pdf_p8_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 573.3928000554442
+        },
+        {
+          "question_id": "Q021",
+          "question": "What does AW mean?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Academic Withdrawal.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p20_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 597.246199962683
+        },
+        {
+          "question_id": "Q022",
+          "question": "What does VLE stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Virtual learning environment.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p5_c4",
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c1",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p5_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 531.3462000340223
+        },
+        {
+          "question_id": "Q023",
+          "question": "What does MOOC stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Massive Open Online Course.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p5_c4",
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p10_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p15_c4",
+            "ASSESSMENT POLICY [708].pdf_p5_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 483.740400057286
+        },
+        {
+          "question_id": "Q024",
+          "question": "What does MSHE RK stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Ministry of Science and Higher Education of the Republic of Kazakhstan.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p10_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p9_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p18_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 501.86640000902116
+        },
+        {
+          "question_id": "Q025",
+          "question": "What does T&R stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Teaching & Research, the Teacher Researcher position.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "ACADEMIC POLICY [297].pdf_p10_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p8_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 502.6468000141904
+        },
+        {
+          "question_id": "Q031",
+          "question": "How far in advance must a disciplinary meeting be notified?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "At least three working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 489.0909999376163
+        },
+        {
+          "question_id": "Q032",
+          "question": "Within how many working days must a disciplinary decision be communicated in writing?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 575.8570999605581
+        },
+        {
+          "question_id": "Q033",
+          "question": "How many working days are allowed to appeal a faculty disciplinary decision?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p11_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 542.606099974364
+        },
+        {
+          "question_id": "Q034",
+          "question": "How many working days does the university disciplinary board have to decide an appeal?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c5",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 627.2522000363097
+        },
+        {
+          "question_id": "Q035",
+          "question": "How many AW grades trigger expulsion without readmission?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Three.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 649.3999999947846
+        },
+        {
+          "question_id": "Q041",
+          "question": "What does an AW grade mean for GPA and the transcript?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "It has zero digital points, counts as F in GPA, and is entered by SSC based on the teacher or proctor report at faculty discretion.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p17_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 600.61309998855
+        },
+        {
+          "question_id": "Q042",
+          "question": "What happens if a student is suspended for an academic integrity offense and repeats it?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "A written warning and one-year suspension may apply; a repeat offense leads to expulsion.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 565.1630000211298
+        },
+        {
+          "question_id": "Q043",
+          "question": "What are the requirements for pencil cases and drink containers on exam desks?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "They must be transparent, with contents visible and no notes or unauthorized materials.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 563.406299916096
+        },
+        {
+          "question_id": "Q044",
+          "question": "What does dual education combine and who shares responsibility?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Educational study with mandatory industrial training and professional practice, jobs and compensation; enterprise, institution and student share responsibility.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "ACADEMIC POLICY [297].pdf_p7_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c3",
+            "ACADEMIC POLICY [297].pdf_p8_c3",
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c5",
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 507.9779999796301
+        },
+        {
+          "question_id": "Q045",
+          "question": "Who belongs to the Faculty Council and what does it consider?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Deputy deans, department heads, public organization and student representatives; programs, research, educational process and faculty strategy.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p13_c1",
+            "ACADEMIC POLICY [297].pdf_p10_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 499.4497000006959
+        },
+        {
+          "question_id": "Q051",
+          "question": "What is my current GPA?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual student records.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p21_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p23_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p17_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p22_c1",
+            "ACADEMIC POLICY [297].pdf_p11_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 575.7081001065671
+        },
+        {
+          "question_id": "Q052",
+          "question": "What is my university email password?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual credentials.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "ASSESSMENT POLICY [708].pdf_p7_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p20_c3",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c2",
+            "ASSESSMENT POLICY [708].pdf_p7_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 502.8459000168368
+        },
+        {
+          "question_id": "Q053",
+          "question": "What is the current balance of my tuition account?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual account balances.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p23_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p21_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p10_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 509.7761999350041
+        },
+        {
+          "question_id": "Q054",
+          "question": "Which grade did I receive in yesterday's exam?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual exam results.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p9_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p7_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p9_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 618.8777000643313
+        },
+        {
+          "question_id": "Q055",
+          "question": "What is the serial number of my laptop?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain this information.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p16_c3",
+            "ASSESSMENT POLICY [708].pdf_p10_c2",
+            "ASSESSMENT POLICY [708].pdf_p13_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p14_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 462.5753000145778
+        }
+      ]
+    },
+    {
+      "run_number": 3,
+      "metrics": {
+        "total_questions": 30,
+        "answerable_questions": 25,
+        "unanswerable_questions": 5,
+        "recall": {
+          "count": 25,
+          "mean": 0.9,
+          "std": 0.28867513459481287,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "mrr": {
+          "count": 25,
+          "mean": 0.7866666666666666,
+          "std": 0.33856997744872425,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "latency_ms": {
+          "count": 30,
+          "mean": 584.9910266619796,
+          "std": 79.81087016505242,
+          "min": 467.0213999925181,
+          "max": 829.4762999285012,
+          "median": 571.5287500061095,
+          "p95": 816.1710000131279
+        },
+        "zero_recall_questions": 2,
+        "unanswerable_retrieval_count": 5
+      },
+      "category_metrics": {
+        "ambiguous_out_of_scope": {
+          "total_questions": 5,
+          "answerable_questions": 0,
+          "unanswerable_questions": 5,
+          "recall": null,
+          "mrr": null,
+          "latency_ms": {
+            "count": 5,
+            "mean": 648.66897999309,
+            "std": 106.19317531661076,
+            "min": 545.7663999404758,
+            "max": 816.1710000131279,
+            "median": 649.1922000423074,
+            "p95": 816.1710000131279
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 5
+        },
+        "complex": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 656.1828199774027,
+            "std": 100.70620602913179,
+            "min": 591.9870999641716,
+            "max": 829.4762999285012,
+            "median": 605.2982999244705,
+            "p95": 829.4762999285012
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "direct_factual": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 0.9,
+            "std": 0.22360679774997896,
+            "min": 0.5,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.7333333333333333,
+            "std": 0.36514837167011077,
+            "min": 0.3333333333333333,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 522.931500012055,
+            "std": 42.38689954947388,
+            "min": 467.0213999925181,
+            "max": 570.0520999962464,
+            "median": 542.2320000361651,
+            "p95": 570.0520999962464
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "numerical": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 571.2743999902159,
+            "std": 35.10904097404636,
+            "min": 515.3532000258565,
+            "max": 602.2121000569314,
+            "median": 573.0054000159726,
+            "p95": 602.2121000569314
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "paraphrased": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 0.6,
+            "std": 0.5477225575051661,
+            "min": 0.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.5,
+            "std": 0.5,
+            "min": 0.0,
+            "max": 1.0,
+            "median": 0.5,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 569.1739399917424,
+            "std": 23.678107543722753,
+            "min": 541.1872999975458,
+            "max": 594.9246999807656,
+            "median": 566.1225001094863,
+            "p95": 594.9246999807656
+          },
+          "zero_recall_questions": 2,
+          "unanswerable_retrieval_count": 0
+        },
+        "terminology": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.7,
+            "std": 0.27386127875258304,
+            "min": 0.5,
+            "max": 1.0,
+            "median": 0.5,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 541.7145200073719,
+            "std": 45.4427261174971,
+            "min": 497.25160002708435,
+            "max": 598.8971999613568,
+            "median": 529.7329000895843,
+            "p95": 598.8971999613568
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        }
+      },
+      "questions": [
+        {
+          "question_id": "Q001",
+          "question": "What is self-plagiarism?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Resubmitting previously submitted work as new work, including use of software or publications without proper citation.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p5_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p15_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 544.2519000498578
+        },
+        {
+          "question_id": "Q002",
+          "question": "What is collusion?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Submitting group work completed by two or more students as individual work.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 542.2320000361651
+        },
+        {
+          "question_id": "Q003",
+          "question": "What is sabotage in academic work?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Destroying or damaging another student's work or preventing fair assessment.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c2",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 570.0520999962464
+        },
+        {
+          "question_id": "Q004",
+          "question": "Who chairs the Faculty Council?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "The dean.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p13_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p16_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 491.10009998548776
+        },
+        {
+          "question_id": "Q005",
+          "question": "What is dual degree education intended to provide?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Two diplomas of equal value or one main and one additional diploma.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "ACADEMIC POLICY [297].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "ACADEMIC POLICY [297].pdf_p8_c3",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p6_c4",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 467.0213999925181
+        },
+        {
+          "question_id": "Q011",
+          "question": "Can I hand in an essay I bought online as my own?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; submitting purchased or downloaded work not performed by oneself is commissioning work.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p18_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ASSESSMENT POLICY [708].pdf_p9_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ASSESSMENT POLICY [708].pdf_p15_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 552.1583999507129
+        },
+        {
+          "question_id": "Q012",
+          "question": "Can my friend sit an exam instead of me?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; this constitutes exam fraud by impersonation.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p8_c3",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "ASSESSMENT POLICY [708].pdf_p8_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "ASSESSMENT POLICY [708].pdf_p8_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 591.4767999202013
+        },
+        {
+          "question_id": "Q013",
+          "question": "Can I bring a friend to my disciplinary meeting?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Yes, if necessary.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 541.1872999975458
+        },
+        {
+          "question_id": "Q014",
+          "question": "Will the disciplinary meeting go ahead if I do not show up after being notified?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Yes, it proceeds within the established time frame.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p5_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 594.9246999807656
+        },
+        {
+          "question_id": "Q015",
+          "question": "Can I chat with classmates while sitting an exam?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; communication is allowed only with the course teacher or proctors.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "ASSESSMENT POLICY [708].pdf_p8_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 566.1225001094863
+        },
+        {
+          "question_id": "Q021",
+          "question": "What does AW mean?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Academic Withdrawal.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p20_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 598.8971999613568
+        },
+        {
+          "question_id": "Q022",
+          "question": "What does VLE stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Virtual learning environment.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p5_c4",
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c1",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p5_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 529.7329000895843
+        },
+        {
+          "question_id": "Q023",
+          "question": "What does MOOC stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Massive Open Online Course.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p5_c4",
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p10_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p15_c4",
+            "ASSESSMENT POLICY [708].pdf_p5_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 579.2236999841407
+        },
+        {
+          "question_id": "Q024",
+          "question": "What does MSHE RK stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Ministry of Science and Higher Education of the Republic of Kazakhstan.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p10_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p9_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p18_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 497.25160002708435
+        },
+        {
+          "question_id": "Q025",
+          "question": "What does T&R stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Teaching & Research, the Teacher Researcher position.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "ACADEMIC POLICY [297].pdf_p10_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p8_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 503.46719997469336
+        },
+        {
+          "question_id": "Q031",
+          "question": "How far in advance must a disciplinary meeting be notified?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "At least three working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 515.3532000258565
+        },
+        {
+          "question_id": "Q032",
+          "question": "Within how many working days must a disciplinary decision be communicated in writing?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 602.2121000569314
+        },
+        {
+          "question_id": "Q033",
+          "question": "How many working days are allowed to appeal a faculty disciplinary decision?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p11_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 573.0054000159726
+        },
+        {
+          "question_id": "Q034",
+          "question": "How many working days does the university disciplinary board have to decide an appeal?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c5",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 565.9754999214783
+        },
+        {
+          "question_id": "Q035",
+          "question": "How many AW grades trigger expulsion without readmission?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Three.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 599.8257999308407
+        },
+        {
+          "question_id": "Q041",
+          "question": "What does an AW grade mean for GPA and the transcript?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "It has zero digital points, counts as F in GPA, and is entered by SSC based on the teacher or proctor report at faculty discretion.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p17_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 594.4295000517741
+        },
+        {
+          "question_id": "Q042",
+          "question": "What happens if a student is suspended for an academic integrity offense and repeats it?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "A written warning and one-year suspension may apply; a repeat offense leads to expulsion.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 605.2982999244705
+        },
+        {
+          "question_id": "Q043",
+          "question": "What are the requirements for pencil cases and drink containers on exam desks?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "They must be transparent, with contents visible and no notes or unauthorized materials.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 591.9870999641716
+        },
+        {
+          "question_id": "Q044",
+          "question": "What does dual education combine and who shares responsibility?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Educational study with mandatory industrial training and professional practice, jobs and compensation; enterprise, institution and student share responsibility.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "ACADEMIC POLICY [297].pdf_p7_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c3",
+            "ACADEMIC POLICY [297].pdf_p8_c3",
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c5",
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 829.4762999285012
+        },
+        {
+          "question_id": "Q045",
+          "question": "Who belongs to the Faculty Council and what does it consider?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Deputy deans, department heads, public organization and student representatives; programs, research, educational process and faculty strategy.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p13_c1",
+            "ACADEMIC POLICY [297].pdf_p10_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 659.722900018096
+        },
+        {
+          "question_id": "Q051",
+          "question": "What is my current GPA?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual student records.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p21_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p23_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p17_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p22_c1",
+            "ACADEMIC POLICY [297].pdf_p11_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 649.1922000423074
+        },
+        {
+          "question_id": "Q052",
+          "question": "What is my university email password?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual credentials.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "ASSESSMENT POLICY [708].pdf_p7_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p20_c3",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c2",
+            "ASSESSMENT POLICY [708].pdf_p7_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 545.7663999404758
+        },
+        {
+          "question_id": "Q053",
+          "question": "What is the current balance of my tuition account?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual account balances.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p23_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p21_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p10_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 816.1710000131279
+        },
+        {
+          "question_id": "Q054",
+          "question": "Which grade did I receive in yesterday's exam?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual exam results.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p9_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p7_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p9_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 662.6980999717489
+        },
+        {
+          "question_id": "Q055",
+          "question": "What is the serial number of my laptop?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain this information.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p16_c3",
+            "ASSESSMENT POLICY [708].pdf_p10_c2",
+            "ASSESSMENT POLICY [708].pdf_p13_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p14_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 569.5171999977902
+        }
+      ]
+    },
+    {
+      "run_number": 4,
+      "metrics": {
+        "total_questions": 30,
+        "answerable_questions": 25,
+        "unanswerable_questions": 5,
+        "recall": {
+          "count": 25,
+          "mean": 0.9,
+          "std": 0.28867513459481287,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "mrr": {
+          "count": 25,
+          "mean": 0.7866666666666666,
+          "std": 0.33856997744872425,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "latency_ms": {
+          "count": 30,
+          "mean": 561.4843266744477,
+          "std": 58.96251425975723,
+          "min": 490.3657999821007,
+          "max": 794.8322999291122,
+          "median": 557.7199999825098,
+          "p95": 637.451900052838
+        },
+        "zero_recall_questions": 2,
+        "unanswerable_retrieval_count": 5
+      },
+      "category_metrics": {
+        "ambiguous_out_of_scope": {
+          "total_questions": 5,
+          "answerable_questions": 0,
+          "unanswerable_questions": 5,
+          "recall": null,
+          "mrr": null,
+          "latency_ms": {
+            "count": 5,
+            "mean": 569.3179000169039,
+            "std": 46.37846418012484,
+            "min": 502.7338000945747,
+            "max": 623.2859999872744,
+            "median": 559.593899990432,
+            "p95": 623.2859999872744
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 5
+        },
+        "complex": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 567.6959000062197,
+            "std": 49.73748576359077,
+            "min": 503.50210000760853,
+            "max": 637.451900052838,
+            "median": 555.4527000058442,
+            "p95": 637.451900052838
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "direct_factual": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 0.9,
+            "std": 0.22360679774997896,
+            "min": 0.5,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.7333333333333333,
+            "std": 0.36514837167011077,
+            "min": 0.3333333333333333,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 531.9132999982685,
+            "std": 35.67211334271531,
+            "min": 490.3657999821007,
+            "max": 573.6513999290764,
+            "median": 546.789399930276,
+            "p95": 573.6513999290764
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "numerical": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 607.8479199903086,
+            "std": 107.11303715941801,
+            "min": 527.0808000350371,
+            "max": 794.8322999291122,
+            "median": 569.1846999106929,
+            "p95": 794.8322999291122
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "paraphrased": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 0.6,
+            "std": 0.5477225575051661,
+            "min": 0.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.5,
+            "std": 0.5,
+            "min": 0.0,
+            "max": 1.0,
+            "median": 0.5,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 554.9676600145176,
+            "std": 23.332618877164357,
+            "min": 514.9025999708101,
+            "max": 571.3107000337914,
+            "median": 566.5638000937179,
+            "p95": 571.3107000337914
+          },
+          "zero_recall_questions": 2,
+          "unanswerable_retrieval_count": 0
+        },
+        "terminology": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.7,
+            "std": 0.27386127875258304,
+            "min": 0.5,
+            "max": 1.0,
+            "median": 0.5,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 537.1632800204679,
+            "std": 50.92005240654869,
+            "min": 494.72199997399,
+            "max": 596.6767000500113,
+            "median": 503.6524999886751,
+            "p95": 596.6767000500113
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        }
+      },
+      "questions": [
+        {
+          "question_id": "Q001",
+          "question": "What is self-plagiarism?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Resubmitting previously submitted work as new work, including use of software or publications without proper citation.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p5_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p15_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 573.6513999290764
+        },
+        {
+          "question_id": "Q002",
+          "question": "What is collusion?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Submitting group work completed by two or more students as individual work.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 549.746600096114
+        },
+        {
+          "question_id": "Q003",
+          "question": "What is sabotage in academic work?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Destroying or damaging another student's work or preventing fair assessment.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c2",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 546.789399930276
+        },
+        {
+          "question_id": "Q004",
+          "question": "Who chairs the Faculty Council?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "The dean.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p13_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p16_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 490.3657999821007
+        },
+        {
+          "question_id": "Q005",
+          "question": "What is dual degree education intended to provide?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Two diplomas of equal value or one main and one additional diploma.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "ACADEMIC POLICY [297].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "ACADEMIC POLICY [297].pdf_p8_c3",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p6_c4",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 499.0133000537753
+        },
+        {
+          "question_id": "Q011",
+          "question": "Can I hand in an essay I bought online as my own?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; submitting purchased or downloaded work not performed by oneself is commissioning work.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p18_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ASSESSMENT POLICY [708].pdf_p9_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ASSESSMENT POLICY [708].pdf_p15_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 554.0538000641391
+        },
+        {
+          "question_id": "Q012",
+          "question": "Can my friend sit an exam instead of me?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; this constitutes exam fraud by impersonation.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p8_c3",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "ASSESSMENT POLICY [708].pdf_p8_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "ASSESSMENT POLICY [708].pdf_p8_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 568.0073999101296
+        },
+        {
+          "question_id": "Q013",
+          "question": "Can I bring a friend to my disciplinary meeting?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Yes, if necessary.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 514.9025999708101
+        },
+        {
+          "question_id": "Q014",
+          "question": "Will the disciplinary meeting go ahead if I do not show up after being notified?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Yes, it proceeds within the established time frame.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p5_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 571.3107000337914
+        },
+        {
+          "question_id": "Q015",
+          "question": "Can I chat with classmates while sitting an exam?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; communication is allowed only with the course teacher or proctors.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "ASSESSMENT POLICY [708].pdf_p8_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 566.5638000937179
+        },
+        {
+          "question_id": "Q021",
+          "question": "What does AW mean?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Academic Withdrawal.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p20_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 503.6524999886751
+        },
+        {
+          "question_id": "Q022",
+          "question": "What does VLE stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Virtual learning environment.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p5_c4",
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c1",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p5_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 596.6767000500113
+        },
+        {
+          "question_id": "Q023",
+          "question": "What does MOOC stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Massive Open Online Course.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p5_c4",
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p10_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p15_c4",
+            "ASSESSMENT POLICY [708].pdf_p5_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 494.72199997399
+        },
+        {
+          "question_id": "Q024",
+          "question": "What does MSHE RK stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Ministry of Science and Higher Education of the Republic of Kazakhstan.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p10_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p9_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p18_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 588.8004000298679
+        },
+        {
+          "question_id": "Q025",
+          "question": "What does T&R stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Teaching & Research, the Teacher Researcher position.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "ACADEMIC POLICY [297].pdf_p10_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p8_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 501.9648000597954
+        },
+        {
+          "question_id": "Q031",
+          "question": "How far in advance must a disciplinary meeting be notified?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "At least three working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 527.0808000350371
+        },
+        {
+          "question_id": "Q032",
+          "question": "Within how many working days must a disciplinary decision be communicated in writing?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 556.3268000259995
+        },
+        {
+          "question_id": "Q033",
+          "question": "How many working days are allowed to appeal a faculty disciplinary decision?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p11_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 591.8150000507012
+        },
+        {
+          "question_id": "Q034",
+          "question": "How many working days does the university disciplinary board have to decide an appeal?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c5",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 569.1846999106929
+        },
+        {
+          "question_id": "Q035",
+          "question": "How many AW grades trigger expulsion without readmission?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Three.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 794.8322999291122
+        },
+        {
+          "question_id": "Q041",
+          "question": "What does an AW grade mean for GPA and the transcript?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "It has zero digital points, counts as F in GPA, and is entered by SSC based on the teacher or proctor report at faculty discretion.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p17_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 637.451900052838
+        },
+        {
+          "question_id": "Q042",
+          "question": "What happens if a student is suspended for an academic integrity offense and repeats it?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "A written warning and one-year suspension may apply; a repeat offense leads to expulsion.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 590.2237999252975
+        },
+        {
+          "question_id": "Q043",
+          "question": "What are the requirements for pencil cases and drink containers on exam desks?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "They must be transparent, with contents visible and no notes or unauthorized materials.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 551.8490000395104
+        },
+        {
+          "question_id": "Q044",
+          "question": "What does dual education combine and who shares responsibility?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Educational study with mandatory industrial training and professional practice, jobs and compensation; enterprise, institution and student share responsibility.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "ACADEMIC POLICY [297].pdf_p7_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c3",
+            "ACADEMIC POLICY [297].pdf_p8_c3",
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c5",
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 555.4527000058442
+        },
+        {
+          "question_id": "Q045",
+          "question": "Who belongs to the Faculty Council and what does it consider?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Deputy deans, department heads, public organization and student representatives; programs, research, educational process and faculty strategy.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p13_c1",
+            "ACADEMIC POLICY [297].pdf_p10_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 503.50210000760853
+        },
+        {
+          "question_id": "Q051",
+          "question": "What is my current GPA?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual student records.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p21_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p23_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p17_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p22_c1",
+            "ACADEMIC POLICY [297].pdf_p11_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 601.8626000732183
+        },
+        {
+          "question_id": "Q052",
+          "question": "What is my university email password?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual credentials.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "ASSESSMENT POLICY [708].pdf_p7_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p20_c3",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c2",
+            "ASSESSMENT POLICY [708].pdf_p7_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 559.11319993902
+        },
+        {
+          "question_id": "Q053",
+          "question": "What is the current balance of my tuition account?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual account balances.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p23_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p21_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p10_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 559.593899990432
+        },
+        {
+          "question_id": "Q054",
+          "question": "Which grade did I receive in yesterday's exam?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual exam results.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p9_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p7_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p9_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 623.2859999872744
+        },
+        {
+          "question_id": "Q055",
+          "question": "What is the serial number of my laptop?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain this information.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p16_c3",
+            "ASSESSMENT POLICY [708].pdf_p10_c2",
+            "ASSESSMENT POLICY [708].pdf_p13_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p14_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 502.7338000945747
+        }
+      ]
+    },
+    {
+      "run_number": 5,
+      "metrics": {
+        "total_questions": 30,
+        "answerable_questions": 25,
+        "unanswerable_questions": 5,
+        "recall": {
+          "count": 25,
+          "mean": 0.9,
+          "std": 0.28867513459481287,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "mrr": {
+          "count": 25,
+          "mean": 0.7866666666666666,
+          "std": 0.33856997744872425,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0,
+          "p95": 1.0
+        },
+        "latency_ms": {
+          "count": 30,
+          "mean": 549.5452466537245,
+          "std": 43.090520816712264,
+          "min": 481.9367000600323,
+          "max": 646.2154000764713,
+          "median": 541.8857500189915,
+          "p95": 618.886600015685
+        },
+        "zero_recall_questions": 2,
+        "unanswerable_retrieval_count": 5
+      },
+      "category_metrics": {
+        "ambiguous_out_of_scope": {
+          "total_questions": 5,
+          "answerable_questions": 0,
+          "unanswerable_questions": 5,
+          "recall": null,
+          "mrr": null,
+          "latency_ms": {
+            "count": 5,
+            "mean": 552.8743000002578,
+            "std": 43.577258085090875,
+            "min": 510.0144000025466,
+            "max": 605.9116999385878,
+            "median": 530.3041000152007,
+            "p95": 605.9116999385878
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 5
+        },
+        "complex": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 562.3761599883437,
+            "std": 56.55953261625021,
+            "min": 503.9631000254303,
+            "max": 646.2154000764713,
+            "median": 557.8130999347195,
+            "p95": 646.2154000764713
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "direct_factual": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 0.9,
+            "std": 0.22360679774997896,
+            "min": 0.5,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.7333333333333333,
+            "std": 0.36514837167011077,
+            "min": 0.3333333333333333,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 523.6172400182113,
+            "std": 20.822295455559345,
+            "min": 488.5535000357777,
+            "max": 543.8305999850854,
+            "median": 529.0579000720754,
+            "p95": 543.8305999850854
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "numerical": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 584.4884399557486,
+            "std": 32.4952883182915,
+            "min": 532.4337999336421,
+            "max": 610.9020999865606,
+            "median": 592.085599899292,
+            "p95": 610.9020999865606
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        },
+        "paraphrased": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 0.6,
+            "std": 0.5477225575051661,
+            "min": 0.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.5,
+            "std": 0.5,
+            "min": 0.0,
+            "max": 1.0,
+            "median": 0.5,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 558.2000199705362,
+            "std": 42.47849166703976,
+            "min": 499.034299980849,
+            "max": 618.886600015685,
+            "median": 558.4606999764219,
+            "p95": 618.886600015685
+          },
+          "zero_recall_questions": 2,
+          "unanswerable_retrieval_count": 0
+        },
+        "terminology": {
+          "total_questions": 5,
+          "answerable_questions": 5,
+          "unanswerable_questions": 0,
+          "recall": {
+            "count": 5,
+            "mean": 1.0,
+            "std": 0.0,
+            "min": 1.0,
+            "max": 1.0,
+            "median": 1.0,
+            "p95": 1.0
+          },
+          "mrr": {
+            "count": 5,
+            "mean": 0.7,
+            "std": 0.27386127875258304,
+            "min": 0.5,
+            "max": 1.0,
+            "median": 0.5,
+            "p95": 1.0
+          },
+          "latency_ms": {
+            "count": 5,
+            "mean": 515.7153199892491,
+            "std": 30.974048092724725,
+            "min": 481.9367000600323,
+            "max": 545.7615999039263,
+            "median": 527.7950000017881,
+            "p95": 545.7615999039263
+          },
+          "zero_recall_questions": 0,
+          "unanswerable_retrieval_count": 0
+        }
+      },
+      "questions": [
+        {
+          "question_id": "Q001",
+          "question": "What is self-plagiarism?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Resubmitting previously submitted work as new work, including use of software or publications without proper citation.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p5_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p15_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 543.8305999850854
+        },
+        {
+          "question_id": "Q002",
+          "question": "What is collusion?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Submitting group work completed by two or more students as individual work.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 524.9788999790326
+        },
+        {
+          "question_id": "Q003",
+          "question": "What is sabotage in academic work?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Destroying or damaging another student's work or preventing fair assessment.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c2",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p5_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "latency_ms": 529.0579000720754
+        },
+        {
+          "question_id": "Q004",
+          "question": "Who chairs the Faculty Council?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "The dean.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p13_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p16_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 488.5535000357777
+        },
+        {
+          "question_id": "Q005",
+          "question": "What is dual degree education intended to provide?",
+          "category": "direct_factual",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Two diplomas of equal value or one main and one additional diploma.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "ACADEMIC POLICY [297].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "ACADEMIC POLICY [297].pdf_p8_c3",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p6_c4",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.5,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 531.6653000190854
+        },
+        {
+          "question_id": "Q011",
+          "question": "Can I hand in an essay I bought online as my own?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; submitting purchased or downloaded work not performed by oneself is commissioning work.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p18_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c1",
+            "ASSESSMENT POLICY [708].pdf_p9_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p4_c3",
+            "ASSESSMENT POLICY [708].pdf_p15_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 553.2724999357015
+        },
+        {
+          "question_id": "Q012",
+          "question": "Can my friend sit an exam instead of me?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; this constitutes exam fraud by impersonation.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p8_c3",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "ASSESSMENT POLICY [708].pdf_p8_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "ASSESSMENT POLICY [708].pdf_p8_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "latency_ms": 561.3459999440238
+        },
+        {
+          "question_id": "Q013",
+          "question": "Can I bring a friend to my disciplinary meeting?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Yes, if necessary.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 499.034299980849
+        },
+        {
+          "question_id": "Q014",
+          "question": "Will the disciplinary meeting go ahead if I do not show up after being notified?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Yes, it proceeds within the established time frame.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p5_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 618.886600015685
+        },
+        {
+          "question_id": "Q015",
+          "question": "Can I chat with classmates while sitting an exam?",
+          "category": "paraphrased",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "No; communication is allowed only with the course teacher or proctors.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "ASSESSMENT POLICY [708].pdf_p8_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 558.4606999764219
+        },
+        {
+          "question_id": "Q021",
+          "question": "What does AW mean?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Academic Withdrawal.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p20_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 527.7950000017881
+        },
+        {
+          "question_id": "Q022",
+          "question": "What does VLE stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Virtual learning environment.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p5_c4",
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c1",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p5_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 545.7615999039263
+        },
+        {
+          "question_id": "Q023",
+          "question": "What does MOOC stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Massive Open Online Course.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p5_c4",
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p10_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p15_c4",
+            "ASSESSMENT POLICY [708].pdf_p5_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 483.1423999276012
+        },
+        {
+          "question_id": "Q024",
+          "question": "What does MSHE RK stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Ministry of Science and Higher Education of the Republic of Kazakhstan.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p10_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p9_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p18_c3"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 539.9409000528976
+        },
+        {
+          "question_id": "Q025",
+          "question": "What does T&R stand for?",
+          "category": "terminology",
+          "difficulty": "easy",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Teaching & Research, the Teacher Researcher position.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p8_c1",
+            "ACADEMIC POLICY [297].pdf_p10_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p8_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 481.9367000600323
+        },
+        {
+          "question_id": "Q031",
+          "question": "How far in advance must a disciplinary meeting be notified?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "At least three working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 532.4337999336421
+        },
+        {
+          "question_id": "Q032",
+          "question": "Within how many working days must a disciplinary decision be communicated in writing?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p18_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 610.7716000406072
+        },
+        {
+          "question_id": "Q033",
+          "question": "How many working days are allowed to appeal a faculty disciplinary decision?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p11_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 576.2490999186411
+        },
+        {
+          "question_id": "Q034",
+          "question": "How many working days does the university disciplinary board have to decide an appeal?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Five working days.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c4",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p16_c5",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 592.085599899292
+        },
+        {
+          "question_id": "Q035",
+          "question": "How many AW grades trigger expulsion without readmission?",
+          "category": "numerical",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Three.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 610.9020999865606
+        },
+        {
+          "question_id": "Q041",
+          "question": "What does an AW grade mean for GPA and the transcript?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "It has zero digital points, counts as F in GPA, and is entered by SSC based on the teacher or proctor report at faculty discretion.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p7_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p17_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p6_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 584.4742999179289
+        },
+        {
+          "question_id": "Q042",
+          "question": "What happens if a student is suspended for an academic integrity offense and repeats it?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "A written warning and one-year suspension may apply; a repeat offense leads to expulsion.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p8_c1",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p10_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 646.2154000764713
+        },
+        {
+          "question_id": "Q043",
+          "question": "What are the requirements for pencil cases and drink containers on exam desks?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "They must be transparent, with contents visible and no notes or unauthorized materials.",
+          "relevant_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p9_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c3",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 557.8130999347195
+        },
+        {
+          "question_id": "Q044",
+          "question": "What does dual education combine and who shares responsibility?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Educational study with mandatory industrial training and professional practice, jobs and compensation; enterprise, institution and student share responsibility.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "ACADEMIC POLICY [297].pdf_p7_c3"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c3",
+            "ACADEMIC POLICY [297].pdf_p8_c3",
+            "ACADEMIC POLICY [297].pdf_p7_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c5",
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 503.9631000254303
+        },
+        {
+          "question_id": "Q045",
+          "question": "Who belongs to the Faculty Council and what does it consider?",
+          "category": "complex",
+          "difficulty": "hard",
+          "split": "development",
+          "answerable": true,
+          "expected_answer": "Deputy deans, department heads, public organization and student representatives; programs, research, educational process and faculty strategy.",
+          "relevant_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1"
+          ],
+          "retrieved_chunk_ids": [
+            "ACADEMIC POLICY [297].pdf_p7_c1",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c2",
+            "ACADEMIC INTEGRITY POLICY [372].pdf_p6_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p13_c1",
+            "ACADEMIC POLICY [297].pdf_p10_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 519.4148999871686
+        },
+        {
+          "question_id": "Q051",
+          "question": "What is my current GPA?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual student records.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p21_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p23_c2",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p17_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p22_c1",
+            "ACADEMIC POLICY [297].pdf_p11_c5"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 593.4201000491157
+        },
+        {
+          "question_id": "Q052",
+          "question": "What is my university email password?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual credentials.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p9_c1",
+            "ASSESSMENT POLICY [708].pdf_p7_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p20_c3",
+            "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf_p7_c2",
+            "ASSESSMENT POLICY [708].pdf_p7_c1"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 524.7211999958381
+        },
+        {
+          "question_id": "Q053",
+          "question": "What is the current balance of my tuition account?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual account balances.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p22_c5",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p23_c2",
+            "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p21_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p10_c5",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 530.3041000152007
+        },
+        {
+          "question_id": "Q054",
+          "question": "Which grade did I receive in yesterday's exam?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain individual exam results.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p9_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p8_c4",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p7_c3",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p9_c2"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 605.9116999385878
+        },
+        {
+          "question_id": "Q055",
+          "question": "What is the serial number of my laptop?",
+          "category": "ambiguous_out_of_scope",
+          "difficulty": "medium",
+          "split": "development",
+          "answerable": false,
+          "expected_answer": "The corpus does not contain this information.",
+          "relevant_chunk_ids": [],
+          "retrieved_chunk_ids": [
+            "ASSESSMENT POLICY [708].pdf_p16_c3",
+            "ASSESSMENT POLICY [708].pdf_p10_c2",
+            "ASSESSMENT POLICY [708].pdf_p13_c1",
+            "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf_p14_c2",
+            "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4"
+          ],
+          "retrieved_count": 5,
+          "recall": null,
+          "reciprocal_rank": null,
+          "latency_ms": 510.0144000025466
+        }
+      ]
+    }
+  ]
+}
