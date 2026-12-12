@@ -1249,9 +1249,83 @@ Complete statistical results:
 - `results/statistical_analysis.json`
 
 The analysis uses a fixed random seed to ensure reproducibility.
-\## 14. Conclusions and Lessons Learned
 
+## 14. Experiment E5 — Evidence Sufficiency and Abstention
 
+### 14.1. Motivation
 
-Pending.
+Following experiments E0–E4, an additional experiment was designed to investigate the reliability of the RAG system when answering questions that cannot be supported by the available university regulations.
 
+The experimental protocol and primary evaluation metric were defined before baseline measurement and documented separately in `e5_protocol.md`.
+
+### 14.2. Evaluation Dataset
+
+A new evaluation dataset containing 60 questions was prepared:
+
+- 30 answerable questions.
+- 30 unanswerable questions.
+- 30 development questions.
+- 30 held-out test questions.
+- Six balanced question categories.
+
+The original knowledge base and baseline RAG pipeline remained unchanged.
+
+### 14.3. Baseline Pilot Results
+
+An initial evaluation was conducted using 30 development questions.
+
+| Metric | Baseline |
+|---|---:|
+| Precision | 78.95% |
+| Recall | 100.00% |
+| F1 | 88.24% |
+| Accuracy | 86.67% |
+| False Refusal Rate | 26.67% |
+| Unsupported Answer Rate | 0.00% |
+| Mean Response Latency | 28.31 s |
+
+The automated response classifier produced the following confusion matrix:
+
+| Actual / Predicted | Abstained | Answered |
+|---|---:|---:|
+| Unanswerable | 15 | 0 |
+| Answerable | 4 | 11 |
+
+### 14.4. Error Analysis
+
+Manual inspection identified limitations in the automated response classification procedure.
+
+In particular, questions A012 and A013 received substantive answers accompanied by statements of insufficient information. The pattern-based classifier incorrectly treated these mixed responses as complete abstentions.
+
+Additional issues included irrelevant information and incorrect citation usage.
+
+Consequently, the reported metrics are preliminary and should not be interpreted as fully validated measures of answer correctness.
+
+### 14.5. Ceiling Effect
+
+The preliminary baseline F1 score was 0.8824.
+
+Even with a theoretically perfect advanced F1 score of 1.0, the maximum achievable relative improvement would be approximately 13.33%.
+
+Therefore, the predefined 30% relative improvement target cannot be achieved from this preliminary baseline score.
+
+### 14.6. Experimental Decision
+
+The E5 experiment was discontinued after the baseline pilot because of the observed ceiling effect, limitations of automated response classification, and computational cost of repeated LLM evaluations.
+
+The proposed evidence sufficiency verifier was not implemented, and the held-out test dataset was not evaluated.
+
+All pilot results are retained to ensure transparency and reproducibility.
+
+The next experiment investigates retrieval latency optimization through caching, addressing a different practically important dimension of RAG system performance.
+
+### 14.7. Reproducibility
+
+The following files document the E5 experiment:
+
+- `e5_protocol.md`
+- `datasets/abstention_dataset.json`
+- `evaluation/abstention_metrics.py`
+- `evaluation/response_classifier.py`
+- `evaluation/evaluate_abstention.py`
+- `results/abstention_baseline_development.json`
