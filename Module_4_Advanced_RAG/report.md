@@ -900,6 +900,128 @@ Implementation:
 - `src/domain_query_expander.py`
 - `src/multi_query_retriever.py`
 
+### 11.4. Experiment E4 — Weighted Multi-Query Reranking
+
+#### Motivation
+
+Experiment E3 demonstrated that domain-aware multi-query retrieval significantly improved evidence retrieval and achieved complete annotated evidence coverage within an expanded candidate pool of 40 chunks.
+
+However, several relevant chunks remained outside the final top-five results or were ranked below the first position.
+
+Experiment E4 was designed to combine the strengths of domain-aware multi-query retrieval and cross-encoder relevance estimation while preserving information from both ranking methods.
+
+#### Implementation
+
+The `WeightedRerankedRetriever` class was implemented in `src/weighted_reranker.py`.
+
+The retrieval pipeline consists of the following stages:
+
+1. Domain-aware query expansion.
+2. Hybrid dense and BM25 retrieval.
+3. Multi-query rank fusion.
+4. Expanded candidate retrieval.
+5. Cross-encoder relevance estimation for original and expanded queries.
+6. Weighted fusion of retrieval and cross-encoder rankings.
+7. Selection of the final top-five chunks.
+
+| Parameter | Value |
+|---|---|
+| Candidate pool size | 40 |
+| Cross-encoder model | cross-encoder/ms-marco-MiniLM-L-6-v2 |
+| Retrieval ranking weight | 1.0 |
+| Cross-encoder ranking weight | 2.0 |
+| Rank fusion constant | 10 |
+| Maximum sequence length | 512 |
+| Batch size | 16 |
+| Computing device | CPU |
+| Final retrieval depth | 5 |
+| Repeated runs | 5 |
+
+For each candidate chunk, the maximum cross-encoder relevance score across the original and expanded queries is used to establish the cross-encoder ranking.
+
+The final ranking combines the original multi-query retrieval rank and the cross-encoder rank using weighted reciprocal rank fusion.
+
+#### Development Evaluation Results
+
+| Metric | E0 Baseline | E1 Hybrid | E2 Reranking | E3 Multi-Query | E4 Weighted Reranking |
+|---|---:|---:|---:|---:|---:|
+| Recall@5 | 0.8400 | 0.9200 | 0.9000 | 0.9600 | 0.9800 |
+| MRR@5 | 0.7293 | 0.8000 | 0.7867 | 0.8933 | 0.9333 |
+| Recall standard deviation | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |
+| MRR standard deviation | 0.0000 | 0.0000 | 0.0000 | 0.0000 | 0.0000 |
+| Mean latency (ms) | 17.88 | 61.63 | 560.72 | 49.85 | 850.88 |
+| P95 latency (ms) | 14.86 | 98.63 | 649.19 | 116.85 | 1799.33 |
+| Zero-recall questions | 3 | 2 | 2 | 1 | 0 |
+
+All five repeated runs produced identical Recall@5 and MRR@5 values.
+
+#### Relative Improvement Compared to Baseline
+
+| Metric | Baseline | E4 | Relative improvement |
+|---|---:|---:|---:|
+| Recall@5 | 0.8400 | 0.9800 | +16.67% |
+| MRR@5 | 0.7293 | 0.9333 | +27.97% |
+| Zero-recall rate | 12% | 0% | 100% reduction |
+
+E4 achieved the highest retrieval quality among all evaluated configurations.
+
+The zero-recall rate decreased from three out of 25 answerable questions to zero.
+
+This supplementary result is practically valuable for an academic advisory system because complete evidence retrieval failures may prevent the system from providing grounded answers.
+
+However, the supplementary metric does not replace the two predefined primary evaluation metrics.
+
+#### Error Analysis
+
+| Question ID | Recall@5 | Reciprocal rank | Remaining issue |
+|---|---:|---:|---|
+| Q003 | 1.00 | 0.50 | Relevant evidence ranked second |
+| Q005 | 0.50 | 1.00 | Incomplete evidence coverage |
+| Q011 | 1.00 | 0.3333 | Relevant evidence ranked third |
+| Q021 | 1.00 | 0.50 | Relevant evidence ranked second |
+
+Compared to E3, the weighted reranking approach successfully retrieved the relevant chunk for Q011 and moved the relevant chunks for Q012, Q015, and Q024 to the first position.
+
+However, the ranking of Q003 and Q021 deteriorated, and evidence coverage decreased for Q005.
+
+These findings demonstrate that reranking introduces trade-offs even when overall retrieval quality improves.
+
+#### Computational Trade-Off
+
+E4 introduced additional computational overhead due to cross-encoder inference across multiple query variants.
+
+The mean retrieval latency increased from 49.85 ms in E3 to 850.88 ms in E4.
+
+Although E4 provides the strongest retrieval quality, E3 remains a practical alternative for latency-sensitive scenarios.
+
+Latency measurements varied across repeated runs and should not be interpreted as controlled hardware benchmarks.
+
+#### Conclusion
+
+E4 achieved a Recall@5 of 0.9800 and an MRR@5 of 0.9333, corresponding to relative improvements of 16.67% and 27.97%, respectively, compared to the original baseline.
+
+The predefined 30% relative improvement threshold has not yet been reached on either primary metric.
+
+Nevertheless, the experiment eliminated all zero-recall cases on the development dataset.
+
+E4 was selected as the final quality-oriented retrieval configuration based on its superior development-set performance. E3 was retained as a latency-oriented alternative.
+
+Further parameter optimization was stopped to reduce the risk of overfitting to the development dataset.
+
+The selected configuration will now be evaluated on the held-out test dataset without additional parameter adjustments.
+
+#### Reproducibility
+
+Implementation:
+
+- `src/weighted_reranker.py`
+
+Experimental results:
+
+- `results/weighted_reranked_development_k5_results.json`
+
+The original baseline implementation, evaluation dataset, and predefined primary metrics remain unchanged.
+
 \## 12. Comparative Evaluation Results
 
 
