@@ -1,0 +1,1304 @@
+{
+  "experiment": "E5",
+  "method": "baseline",
+  "split": "development",
+  "number_of_questions": 30,
+  "requested_runs": 1,
+  "completed_runs": 1,
+  "status": "completed",
+  "runs": [
+    {
+      "run": 1,
+      "questions": [
+        {
+          "question_id": "A001",
+          "question": "Who may authorize examinations on holidays?",
+          "category": "direct_answerable",
+          "answerable": true,
+          "expected_answer": "The faculty or school.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding who may authorize examinations on holidays. The regulations only mention that exams can be scheduled for weekends/holidays based on the decision of the faculty/School [1]. There is no specific mention of who authorizes these examinations.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": false,
+          "retrieval_time": 0.45817450003232807,
+          "generation_time": 45.526755500002764,
+          "total_time": 45.9891630000202,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 3,
+              "similarity": 0.6833473443984985,
+              "text": "must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the\ndecision of the faculty/School, the exam can be scheduled for weekends/holidays.\n4. It is allowed to conduct only one exam per day (excluding students with a retake and subject of\ndifference). If the date of the retake or exam on the subjects of the difference coincides with the date of\nthe main exam, students can first write an application to the teacher of the discipline, as well as to the\nfaculty administration.\n5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom."
+            },
+            {
+              "id": 2,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 8,
+              "chunk_index": 3,
+              "similarity": 0.5858141183853149,
+              "text": "student is deemed to\n\nhave understood these consequences.\n\n●​ If a deferral request is denied, the student must sit the examination as scheduled.\n\n●​ If a student fails to attend an examination without authorization, the result will be recorded as\n\n“Unsatisfactory”.\n\n9)​ Alternative Forms of Assessment:\n\n●​ Alternative assessment formats may be considered only when a student is unable to sit an\n\nexamination due to exceptional circumstances. Instructors are authorized to prepare alternative\n\nassessments only in reasonable cases (The template request form is contained in the Academic\n\nPerformance Monitoring Rules).\n\n10)​Examination Timetables:\n\n●​ Each student is normally permitted to sit only one examination per day. Exceptions are allowed"
+            },
+            {
+              "id": 3,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 8,
+              "chunk_index": 2,
+              "similarity": 0.5833480358123779,
+              "text": "of any approved accommodations, whether granted to individual\n\nstudents or for the entire course.\n\n8)​ Requests for Deferral of Examinations:\n\n●​ If extraordinary circumstances prevent a student from preparing for or sitting a centralized\n\nexamination, the student may request a deferral of one or more examinations in accordance with\n\nthe University’s Academic Performance Monitoring Rules.\n\n●​ Upon receipt of a deferral request, the school/CMEC must inform the student of any potential\n\nconsequences of deferral before the request is considered. Once notified, the student is deemed to\n\nhave understood these consequences.\n\n●​ If a deferral request is denied, the student must sit the examination as scheduled."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A002",
+          "question": "What identification must students show when entering an exam?",
+          "category": "direct_answerable",
+          "answerable": true,
+          "expected_answer": "Student ID or personal identification card.",
+          "generated_answer": "Students must show their student ID card or personal identification card and must sign the attendance list after entering the classroom. This requirement is supported by both [1] and [3].",
+          "abstained": false,
+          "matched_pattern": null,
+          "correct": true,
+          "retrieval_time": 0.3410246999701485,
+          "generation_time": 19.04731209995225,
+          "total_time": 19.38877830002457,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 4,
+              "similarity": 0.7001904845237732,
+              "text": "5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom.\n6. Student must only sit to the place shown by the instructor or which is indicated in the seating plan,\notherwise he/she will be taken out from the classroom and will get \"F\" mark for the examination.\n7. During the exam, students must follow the requirements and instructions of the examiner/proctor.\n8. In the first 30 minutes after the start of the exam, the student is not allowed to leave the classroom.\n9. All books, records, notebooks, bags, mobile phones, and other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The"
+            },
+            {
+              "id": 2,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 3,
+              "similarity": 0.584337055683136,
+              "text": "must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the\ndecision of the faculty/School, the exam can be scheduled for weekends/holidays.\n4. It is allowed to conduct only one exam per day (excluding students with a retake and subject of\ndifference). If the date of the retake or exam on the subjects of the difference coincides with the date of\nthe main exam, students can first write an application to the teacher of the discipline, as well as to the\nfaculty administration.\n5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom."
+            },
+            {
+              "id": 3,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 8,
+              "chunk_index": 1,
+              "similarity": 0.5771570801734924,
+              "text": "4)​ To ensure that midterm assessments are conducted properly and in accordance with published\n\nmethodological guidelines, proctors will be appointed to each examination site by the\n\nschool/CMEC.\n\n5)​ The University will provide appropriate examination conditions for all enrolled students sitting\n\nexaminations.\n\n6)​ All enrolled students are responsible for ensuring that their responses on answer sheets are clearly\n\nwritten.\n\n7)​ Additional Requirements:\n\n●​ Instructors are responsible for identifying any enrolled students who may require additional time\n\nor resources during the examination period.\n\n●​ Instructors must notify proctors of any approved accommodations, whether granted to individual\n\nstudents or for the entire course.\n\n8)​ Requests for Deferral of Examinations:"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A003",
+          "question": "When is leaving the examination room initially prohibited?",
+          "category": "direct_answerable",
+          "answerable": true,
+          "expected_answer": "During the first 30 minutes.",
+          "generated_answer": "According to the regulations, students are not allowed to leave the classroom during the first 30 minutes after the start of the exam. This is stated in [1], page 1, content 8.\n\nThere are no exceptions or additional conditions mentioned for this rule in the provided context.",
+          "abstained": false,
+          "matched_pattern": null,
+          "correct": true,
+          "retrieval_time": 0.05171789997257292,
+          "generation_time": 14.461470000096597,
+          "total_time": 14.513267099973746,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 4,
+              "similarity": 0.626720130443573,
+              "text": "5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom.\n6. Student must only sit to the place shown by the instructor or which is indicated in the seating plan,\notherwise he/she will be taken out from the classroom and will get \"F\" mark for the examination.\n7. During the exam, students must follow the requirements and instructions of the examiner/proctor.\n8. In the first 30 minutes after the start of the exam, the student is not allowed to leave the classroom.\n9. All books, records, notebooks, bags, mobile phones, and other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The"
+            },
+            {
+              "id": 2,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 3,
+              "similarity": 0.5816936492919922,
+              "text": "must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the\ndecision of the faculty/School, the exam can be scheduled for weekends/holidays.\n4. It is allowed to conduct only one exam per day (excluding students with a retake and subject of\ndifference). If the date of the retake or exam on the subjects of the difference coincides with the date of\nthe main exam, students can first write an application to the teacher of the discipline, as well as to the\nfaculty administration.\n5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom."
+            },
+            {
+              "id": 3,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 8,
+              "chunk_index": 2,
+              "similarity": 0.5682916641235352,
+              "text": "of any approved accommodations, whether granted to individual\n\nstudents or for the entire course.\n\n8)​ Requests for Deferral of Examinations:\n\n●​ If extraordinary circumstances prevent a student from preparing for or sitting a centralized\n\nexamination, the student may request a deferral of one or more examinations in accordance with\n\nthe University’s Academic Performance Monitoring Rules.\n\n●​ Upon receipt of a deferral request, the school/CMEC must inform the student of any potential\n\nconsequences of deferral before the request is considered. Once notified, the student is deemed to\n\nhave understood these consequences.\n\n●​ If a deferral request is denied, the student must sit the examination as scheduled."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A004",
+          "question": "Which writing pen colors are allowed for final exam solutions?",
+          "category": "direct_answerable",
+          "answerable": true,
+          "expected_answer": "Blue and black.",
+          "generated_answer": "According to the regulations, only blue and black pen colors are allowed for writing final exam solutions.\n\nSupporting context fragment: [1] Page 2, Item 16.",
+          "abstained": false,
+          "matched_pattern": null,
+          "correct": true,
+          "retrieval_time": 0.08280180010478944,
+          "generation_time": 20.246390699991025,
+          "total_time": 20.329439599998295,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 2,
+              "chunk_index": 1,
+              "similarity": 0.5701887011528015,
+              "text": "14. Students who are late for more than 30 minutes from the moment of the official start of the exam are\nnot allowed to take the exam. A student who is late for up to 30 minutes is allowed, provided that the\nexam is completed on time.\n15. When the time for the examination ends, each student is required to hand over the examination paper\nwithout discussing the possibility of continuing the work.\n16. The final solutions must be written only by pen (only blue and black colors are allowed) or by pencil if\nit is permitted by instructor, otherwise the examination is not accepted.\n17. Appeals are submitted by students to the administration of the faculty/ School.\nNote: These guidelines are proposed for use within University processes, but each faculty or department"
+            },
+            {
+              "id": 2,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 5,
+              "similarity": 0.4466509222984314,
+              "text": "other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The\nuniversity administration is not responsible for the contents of your property and its safety.\n10. Students may use pen, pencil and eraser during the examination. It is allowed to use reference materials,\ndictionaries and calculator (capable of doing only computational operations) only with the permission\nof the instructor. Transfer and exchange of pens, papers, and any other objects are strongly prohibited.\n11. During the exam, the student must comply with the rules of academic integrity. Conversations between\nstudents are prohibited during the exam. The student should not distract others with his actions. An"
+            },
+            {
+              "id": 3,
+              "document": "ACADEMIC INTEGRITY POLICY [372].pdf",
+              "page": 9,
+              "chunk_index": 2,
+              "similarity": 0.3995232582092285,
+              "text": "parts.\n\n1.2​Copying from another student\n\nIf a student copies another student’'s exam paper, with or without the student’s permission, or allows\n\nanother student to copy his/her exam paper.\n\n1.3​Unauthorized communication/talking\n\nStudents are not allowed to talk to anyone else (except the course teacher/proctors) during the exam.\n\n1.4​Not causing any obstruction.\n\nStudents must not cause any disturbance to others during the exam.\n\n1.5​Pencil cases and other items\n\nDuring the exam, pencil cases, visual aids, or beverage containers on desks of the students must be\n\ntransparent (with contents visible) and without any notes or other unauthorized materials.\n\n1.6​Types of sanctions applied:\n\n1)​ If unauthorized items are detected from the following type of control assessment, a “0/zero” grade"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A005",
+          "question": "Where are exam appeals submitted?",
+          "category": "direct_answerable",
+          "answerable": true,
+          "expected_answer": "Faculty or school administration.",
+          "generated_answer": "According to the regulations, exam appeals are submitted by students to the administration of the faculty/school/center. This is stated in [2], which notes: \"Appeals are submitted by students to the administration of the faculty/ School.\"",
+          "abstained": false,
+          "matched_pattern": null,
+          "correct": true,
+          "retrieval_time": 0.20401400001719594,
+          "generation_time": 21.554513900075108,
+          "total_time": 21.758645199937746,
+          "sources": [
+            {
+              "id": 1,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 12,
+              "chunk_index": 1,
+              "similarity": 0.6315865516662598,
+              "text": "6.5.17 After the application is submitted for appeal, an appeal commission is formed from teachers whose\n\nqualifications correspond to the profile of the discipline by the faculty/school/center.\n\n6.5.18 The appeal commission re-checks the exam answers of the student who wrote the application in\n\naccordance with the deadlines specified in the academic calendar and makes a decision. The decision of the\n\nappeals commission is drawn up by a protocol and sent to the SSC upon presentation of the faculty/\n\nschool/ Center (the student's application is attached to the protocol of the appeals commission).\n\n6.5.19 A re-admitted student may continue the previously compiled individual curriculum or form a new\n\nindividual curriculum."
+            },
+            {
+              "id": 2,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 2,
+              "chunk_index": 1,
+              "similarity": 0.5153473019599915,
+              "text": "14. Students who are late for more than 30 minutes from the moment of the official start of the exam are\nnot allowed to take the exam. A student who is late for up to 30 minutes is allowed, provided that the\nexam is completed on time.\n15. When the time for the examination ends, each student is required to hand over the examination paper\nwithout discussing the possibility of continuing the work.\n16. The final solutions must be written only by pen (only blue and black colors are allowed) or by pencil if\nit is permitted by instructor, otherwise the examination is not accepted.\n17. Appeals are submitted by students to the administration of the faculty/ School.\nNote: These guidelines are proposed for use within University processes, but each faculty or department"
+            },
+            {
+              "id": 3,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 9,
+              "chunk_index": 2,
+              "similarity": 0.5031803250312805,
+              "text": "must remain confidential to examiners\n\nand, after student submission, must be securely retained for at least one year before being\n\ndestroyed.\n\n●​ Instructors may permit students to review their own examination papers. This process must be\n\nconducted under strict supervision with the participation of at least one faculty member.\n\n6.4.2 Online Examinations\n\n1)​ Instructors must determine the platform on which the examination will be administered (Moodle\n\nor Webex) and inform students in advance during the course. Given the availability of an\n\nintegrated proctoring system, Moodle is the recommended platform.\n\n2)​ Prior to the examination, students must review the University’s Online Examination Guidelines.\n\n6.4.3 Oral Examinations"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A006",
+          "question": "Can I keep my smartwatch switched on in the designated storage area during an exam?",
+          "category": "paraphrased_answerable",
+          "answerable": true,
+          "expected_answer": "No, electronic devices must be switched off.",
+          "generated_answer": "No, you must turn off all electronic devices, including smartwatches, before placing them in the designated storage area during an exam. This is stated in [1]: \"All electronic devices must be turned off.\"",
+          "abstained": false,
+          "matched_pattern": null,
+          "correct": true,
+          "retrieval_time": 0.06783730001188815,
+          "generation_time": 20.384565700078383,
+          "total_time": 20.452551399939694,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 5,
+              "similarity": 0.5816075801849365,
+              "text": "other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The\nuniversity administration is not responsible for the contents of your property and its safety.\n10. Students may use pen, pencil and eraser during the examination. It is allowed to use reference materials,\ndictionaries and calculator (capable of doing only computational operations) only with the permission\nof the instructor. Transfer and exchange of pens, papers, and any other objects are strongly prohibited.\n11. During the exam, the student must comply with the rules of academic integrity. Conversations between\nstudents are prohibited during the exam. The student should not distract others with his actions. An"
+            },
+            {
+              "id": 2,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 4,
+              "similarity": 0.5317659378051758,
+              "text": "5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom.\n6. Student must only sit to the place shown by the instructor or which is indicated in the seating plan,\notherwise he/she will be taken out from the classroom and will get \"F\" mark for the examination.\n7. During the exam, students must follow the requirements and instructions of the examiner/proctor.\n8. In the first 30 minutes after the start of the exam, the student is not allowed to leave the classroom.\n9. All books, records, notebooks, bags, mobile phones, and other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The"
+            },
+            {
+              "id": 3,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 3,
+              "similarity": 0.4045829772949219,
+              "text": "must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the\ndecision of the faculty/School, the exam can be scheduled for weekends/holidays.\n4. It is allowed to conduct only one exam per day (excluding students with a retake and subject of\ndifference). If the date of the retake or exam on the subjects of the difference coincides with the date of\nthe main exam, students can first write an application to the teacher of the discipline, as well as to the\nfaculty administration.\n5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A007",
+          "question": "Can I borrow a pen from another examinee?",
+          "category": "paraphrased_answerable",
+          "answerable": true,
+          "expected_answer": "No, exchanging objects is prohibited.",
+          "generated_answer": "According to the regulations, the transfer and exchange of pens, papers, and any other objects are strongly prohibited during the exam. Therefore, you **may not** borrow a pen from another examinee.\n\nSupporting context: [1] Page 1, Item 10.",
+          "abstained": false,
+          "matched_pattern": null,
+          "correct": true,
+          "retrieval_time": 0.19997469999361783,
+          "generation_time": 18.819499700097367,
+          "total_time": 19.019577499944717,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 5,
+              "similarity": 0.433515727519989,
+              "text": "other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The\nuniversity administration is not responsible for the contents of your property and its safety.\n10. Students may use pen, pencil and eraser during the examination. It is allowed to use reference materials,\ndictionaries and calculator (capable of doing only computational operations) only with the permission\nof the instructor. Transfer and exchange of pens, papers, and any other objects are strongly prohibited.\n11. During the exam, the student must comply with the rules of academic integrity. Conversations between\nstudents are prohibited during the exam. The student should not distract others with his actions. An"
+            },
+            {
+              "id": 2,
+              "document": "ACADEMIC INTEGRITY POLICY [372].pdf",
+              "page": 9,
+              "chunk_index": 1,
+              "similarity": 0.34271174669265747,
+              "text": "Appendix B\n\n1.1​Use of unauthorized items/materials\n\nThe course teacher will provide information about permitted items during the examination.\n\nUnauthorized items/materials:\n\na)​ communication devices; mobile phones; technical or computer devices for accessing the Internet,\n\ne-mail and/or storing data; including tablets or smart watches for storing (audio, video) recordings and\n\nphotos; headphones (earphones) and other electronic devices;\n\nb)​ any documents (document)\n\nc)​ textbooks/dictionaries\n\ne)​ bags\n\nf)​ outerwear and hats\n\ng)​ correction/erasing items\n\nd)​ notes written on paper, permitted paper, hand or other body parts.\n\n1.2​Copying from another student\n\nIf a student copies another student’'s exam paper, with or without the student’s permission, or allows"
+            },
+            {
+              "id": 3,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 6,
+              "similarity": 0.304365336894989,
+              "text": "of academic integrity. Conversations between\nstudents are prohibited during the exam. The student should not distract others with his actions. An\nattempt to look at the exam sheet or at the monitor of another student is considered a gross violation of\nthe Rules, which will entail the removal of the student from the exam and giving him an \"F\" grade for\nthe exam.\n12. If the student is caught while cheating or using a cell phone (or other electronic device) he/she will be\nimmediately taken out of the classroom and will get an \"F\" mark for the examination\n13. During the examination students may ask questions only concerning the content of the\nexamination questions to the instructor with his/her permission."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A008",
+          "question": "Can I choose any seat in the exam room?",
+          "category": "paraphrased_answerable",
+          "answerable": true,
+          "expected_answer": "No, use the assigned seat or seating plan; violation leads to removal and F.",
+          "generated_answer": "No, you must sit in the place shown by the instructor or as indicated in the seating plan. According to the regulations, if you do not follow this requirement, you will be taken out of the classroom and receive an \"F\" mark for the examination.\n\nSupporting context: [1][2]",
+          "abstained": false,
+          "matched_pattern": null,
+          "correct": true,
+          "retrieval_time": 0.19148390006739646,
+          "generation_time": 22.38012320001144,
+          "total_time": 22.57172270002775,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 3,
+              "similarity": 0.449405312538147,
+              "text": "must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the\ndecision of the faculty/School, the exam can be scheduled for weekends/holidays.\n4. It is allowed to conduct only one exam per day (excluding students with a retake and subject of\ndifference). If the date of the retake or exam on the subjects of the difference coincides with the date of\nthe main exam, students can first write an application to the teacher of the discipline, as well as to the\nfaculty administration.\n5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom."
+            },
+            {
+              "id": 2,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 4,
+              "similarity": 0.4476526975631714,
+              "text": "5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom.\n6. Student must only sit to the place shown by the instructor or which is indicated in the seating plan,\notherwise he/she will be taken out from the classroom and will get \"F\" mark for the examination.\n7. During the exam, students must follow the requirements and instructions of the examiner/proctor.\n8. In the first 30 minutes after the start of the exam, the student is not allowed to leave the classroom.\n9. All books, records, notebooks, bags, mobile phones, and other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The"
+            },
+            {
+              "id": 3,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 8,
+              "chunk_index": 3,
+              "similarity": 0.43517476320266724,
+              "text": "student is deemed to\n\nhave understood these consequences.\n\n●​ If a deferral request is denied, the student must sit the examination as scheduled.\n\n●​ If a student fails to attend an examination without authorization, the result will be recorded as\n\n“Unsatisfactory”.\n\n9)​ Alternative Forms of Assessment:\n\n●​ Alternative assessment formats may be considered only when a student is unable to sit an\n\nexamination due to exceptional circumstances. Instructors are authorized to prepare alternative\n\nassessments only in reasonable cases (The template request form is contained in the Academic\n\nPerformance Monitoring Rules).\n\n10)​Examination Timetables:\n\n●​ Each student is normally permitted to sit only one examination per day. Exceptions are allowed"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A009",
+          "question": "Can I look at the screen of the person next to me during an exam?",
+          "category": "paraphrased_answerable",
+          "answerable": true,
+          "expected_answer": "No, this leads to removal and F.",
+          "generated_answer": "According to the SDU regulations, conversations between students are prohibited during the exam, and attempting to look at the exam sheet or at the monitor of another student is considered a gross violation of the Rules, which will entail the removal of the student from the exam and giving him an \"F\" grade for the exam. Therefore, you must not look at the screen of the person next to you during an exam.\n\nThis is supported by [1].",
+          "abstained": false,
+          "matched_pattern": null,
+          "correct": true,
+          "retrieval_time": 0.20266489998903126,
+          "generation_time": 26.418946199934,
+          "total_time": 26.62169499997981,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 6,
+              "similarity": 0.5332123637199402,
+              "text": "of academic integrity. Conversations between\nstudents are prohibited during the exam. The student should not distract others with his actions. An\nattempt to look at the exam sheet or at the monitor of another student is considered a gross violation of\nthe Rules, which will entail the removal of the student from the exam and giving him an \"F\" grade for\nthe exam.\n12. If the student is caught while cheating or using a cell phone (or other electronic device) he/she will be\nimmediately taken out of the classroom and will get an \"F\" mark for the examination\n13. During the examination students may ask questions only concerning the content of the\nexamination questions to the instructor with his/her permission."
+            },
+            {
+              "id": 2,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 5,
+              "similarity": 0.4549829363822937,
+              "text": "other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The\nuniversity administration is not responsible for the contents of your property and its safety.\n10. Students may use pen, pencil and eraser during the examination. It is allowed to use reference materials,\ndictionaries and calculator (capable of doing only computational operations) only with the permission\nof the instructor. Transfer and exchange of pens, papers, and any other objects are strongly prohibited.\n11. During the exam, the student must comply with the rules of academic integrity. Conversations between\nstudents are prohibited during the exam. The student should not distract others with his actions. An"
+            },
+            {
+              "id": 3,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 4,
+              "similarity": 0.42162710428237915,
+              "text": "5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom.\n6. Student must only sit to the place shown by the instructor or which is indicated in the seating plan,\notherwise he/she will be taken out from the classroom and will get \"F\" mark for the examination.\n7. During the exam, students must follow the requirements and instructions of the examiner/proctor.\n8. In the first 30 minutes after the start of the exam, the student is not allowed to leave the classroom.\n9. All books, records, notebooks, bags, mobile phones, and other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A010",
+          "question": "Can I negotiate extra writing time when the examination ends?",
+          "category": "paraphrased_answerable",
+          "answerable": true,
+          "expected_answer": "No, hand over the paper without discussing continuing.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding negotiating extra writing time when the examination ends. The regulations do not mention any provisions for extending the examination time after the official end time [1]. \n\nFor further clarification, students are advised to contact the administration of their faculty or school [1].",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": false,
+          "retrieval_time": 0.2131727000232786,
+          "generation_time": 18.23250519996509,
+          "total_time": 18.4457812999608,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 2,
+              "chunk_index": 1,
+              "similarity": 0.6649975180625916,
+              "text": "14. Students who are late for more than 30 minutes from the moment of the official start of the exam are\nnot allowed to take the exam. A student who is late for up to 30 minutes is allowed, provided that the\nexam is completed on time.\n15. When the time for the examination ends, each student is required to hand over the examination paper\nwithout discussing the possibility of continuing the work.\n16. The final solutions must be written only by pen (only blue and black colors are allowed) or by pencil if\nit is permitted by instructor, otherwise the examination is not accepted.\n17. Appeals are submitted by students to the administration of the faculty/ School.\nNote: These guidelines are proposed for use within University processes, but each faculty or department"
+            },
+            {
+              "id": 2,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 3,
+              "similarity": 0.5625931620597839,
+              "text": "must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the\ndecision of the faculty/School, the exam can be scheduled for weekends/holidays.\n4. It is allowed to conduct only one exam per day (excluding students with a retake and subject of\ndifference). If the date of the retake or exam on the subjects of the difference coincides with the date of\nthe main exam, students can first write an application to the teacher of the discipline, as well as to the\nfaculty administration.\n5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom."
+            },
+            {
+              "id": 3,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 9,
+              "chunk_index": 1,
+              "similarity": 0.49678492546081543,
+              "text": "●​ Students are responsible for being aware of the timetable and for arriving at the examination\n\nvenue on time.\n\n●​ If changes to the approved timetable are necessary after publication, affected students must be\n\nnotified in writing via the University’s email system. Instructors must ensure that such\n\nnotifications are sent in advance to allow students to adjust their plans accordingly.\n\n11)​Retention of Examination Papers\n\n●​ Instructors must ensure the confidentiality of all written examination answer sheets and other\n\ndocuments related to course assessment. These materials must remain confidential to examiners\n\nand, after student submission, must be securely retained for at least one year before being\n\ndestroyed."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A011",
+          "question": "What conditions must I meet to enter an exam regarding registration and debts?",
+          "category": "complex_answerable",
+          "answerable": true,
+          "expected_answer": "Registered, not withdrawn or dropped, no financial or academic debt.",
+          "generated_answer": "To enter an exam, you must meet the following conditions regarding registration and debts:\n\n1. You must be registered to the course and must not have been withdrawn or dropped the course. [2]\n2. You must not have any financial or academic debt. [1]\n\nThese conditions are mandatory requirements for entering an exam. If you do not meet these conditions, you may not be allowed to enter the exam. [1, 2]",
+          "abstained": false,
+          "matched_pattern": null,
+          "correct": true,
+          "retrieval_time": 0.17059629992581904,
+          "generation_time": 22.826355900033377,
+          "total_time": 22.997042799950577,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 3,
+              "similarity": 0.608777642250061,
+              "text": "must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the\ndecision of the faculty/School, the exam can be scheduled for weekends/holidays.\n4. It is allowed to conduct only one exam per day (excluding students with a retake and subject of\ndifference). If the date of the retake or exam on the subjects of the difference coincides with the date of\nthe main exam, students can first write an application to the teacher of the discipline, as well as to the\nfaculty administration.\n5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom."
+            },
+            {
+              "id": 2,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 2,
+              "similarity": 0.6002125144004822,
+              "text": "based on the credit system, Аssessment policy, regulations on conducting\nassessment types for student academic progress, Аcademic integrity policy.\n\nPlease read the following rules. Students that will violate any of the following rules will get\nan \"F\" mark for the examination.\n\n1. The student should get familiar with the exam schedule in advance to find out detailed information\nabout the date, time, platform of the exam, etc.\n2. To be allowed to enter the examination students must be registered to the course and must not have\nbeen withdrawn or dropped the course, as well as they must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the"
+            },
+            {
+              "id": 3,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 8,
+              "chunk_index": 1,
+              "similarity": 0.519499659538269,
+              "text": "4)​ To ensure that midterm assessments are conducted properly and in accordance with published\n\nmethodological guidelines, proctors will be appointed to each examination site by the\n\nschool/CMEC.\n\n5)​ The University will provide appropriate examination conditions for all enrolled students sitting\n\nexaminations.\n\n6)​ All enrolled students are responsible for ensuring that their responses on answer sheets are clearly\n\nwritten.\n\n7)​ Additional Requirements:\n\n●​ Instructors are responsible for identifying any enrolled students who may require additional time\n\nor resources during the examination period.\n\n●​ Instructors must notify proctors of any approved accommodations, whether granted to individual\n\nstudents or for the entire course.\n\n8)​ Requests for Deferral of Examinations:"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A012",
+          "question": "Can I use a dictionary and calculator in an exam, and what kind of calculator?",
+          "category": "complex_answerable",
+          "answerable": true,
+          "expected_answer": "Only with instructor permission; calculator must perform only computational operations.",
+          "generated_answer": "According to the regulations, students may use a dictionary and calculator during an exam, but only with the permission of the instructor. The allowed calculator is one that can perform only computational operations. [1]\n\nI could not find sufficient information in the available SDU regulations regarding the specific type of calculator permitted. [1]",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": false,
+          "retrieval_time": 0.18065029999706894,
+          "generation_time": 21.1254352000542,
+          "total_time": 21.30664060008712,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 5,
+              "similarity": 0.43847376108169556,
+              "text": "other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The\nuniversity administration is not responsible for the contents of your property and its safety.\n10. Students may use pen, pencil and eraser during the examination. It is allowed to use reference materials,\ndictionaries and calculator (capable of doing only computational operations) only with the permission\nof the instructor. Transfer and exchange of pens, papers, and any other objects are strongly prohibited.\n11. During the exam, the student must comply with the rules of academic integrity. Conversations between\nstudents are prohibited during the exam. The student should not distract others with his actions. An"
+            },
+            {
+              "id": 2,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 4,
+              "chunk_index": 3,
+              "similarity": 0.4377205967903137,
+              "text": "used by instructors during a course to evaluate students’\n\nunderstanding, learning needs, and academic progress as the learning process unfolds.\n\nSummative Assessment - evaluation of students’ learning, skill acquisition, and academic achievement\n\nat the end of a defined instructional period, typically at the conclusion of a project, module, course,\n\nsemester, program, or academic year.\n\nExternal Examiner - an examiner who is independent of and external to the institution, possessing\n\nappropriate subject knowledge and qualifications.\n\nRubrics - an assessment tool or a set of guidelines used to measure achievement of learning outcomes,\n\nlearning objectives, or academic standards consistently across a class, and to promote uniform application\n\nof evaluation criteria."
+            },
+            {
+              "id": 3,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 22,
+              "chunk_index": 3,
+              "similarity": 0.4071432948112488,
+              "text": "academic achievement in all types of\n\nacademic activities (knowledge, skills, competencies, and learning outcomes) shall be assessed using a\n\n100-point grading scale, corresponding to the internationally recognized letter grading system with a\n\nnumerical equivalent and the traditional grading system (passing grades shall range from “A” to “D” in\n\ndescending order, while failing grades shall be designated as “FX” and “F”).\n\nA student who receives a failing grade of “FX” shall be entitled to retake the final assessment without\n\nbeing required to repeat the relevant disscipline/module.\n\nA student who receives a failing grade of “F” shall be required to re-register for the relevant\n\ndiscipline/module, attend all required instructional activities, complete all academic requirements"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A013",
+          "question": "What happens if I arrive 25 minutes late versus 35 minutes late?",
+          "category": "complex_answerable",
+          "answerable": true,
+          "expected_answer": "25 minutes allowed if finished on time; 35 minutes not allowed.",
+          "generated_answer": "If you arrive 25 minutes late, you are allowed to take the exam, provided that you complete it on time [1]. If you are 35 minutes late, you are not allowed to take the exam [1].\n\nI could not find sufficient information in the available SDU regulations.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": false,
+          "retrieval_time": 0.25809399993158877,
+          "generation_time": 207.2483209000202,
+          "total_time": 207.5082117000129,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 2,
+              "chunk_index": 1,
+              "similarity": 0.5440133213996887,
+              "text": "14. Students who are late for more than 30 minutes from the moment of the official start of the exam are\nnot allowed to take the exam. A student who is late for up to 30 minutes is allowed, provided that the\nexam is completed on time.\n15. When the time for the examination ends, each student is required to hand over the examination paper\nwithout discussing the possibility of continuing the work.\n16. The final solutions must be written only by pen (only blue and black colors are allowed) or by pencil if\nit is permitted by instructor, otherwise the examination is not accepted.\n17. Appeals are submitted by students to the administration of the faculty/ School.\nNote: These guidelines are proposed for use within University processes, but each faculty or department"
+            },
+            {
+              "id": 2,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 22,
+              "chunk_index": 2,
+              "similarity": 0.3718814253807068,
+              "text": "than three working days after the end of\n\nthe period of absence. A medical certificate shall be verified by an employee of the SDU Medical Center.\n\nThe decision on whether to accept a medical certificate shall be made by the teacher.\n\nIf a student is unable to attend an interim assessment due to illness for a valid reason, the student shall\n\ntake the examination together with students sitting the FX examination.\n\nIf the period of absence for a valid reason exceeds five weeks, the student shall submit an application to\n\nthe SSC requesting academic leave/break.\n\n35. Assessment of Students’ Academic Achievement: Students’ academic achievement in all types of\n\nacademic activities (knowledge, skills, competencies, and learning outcomes) shall be assessed using a"
+            },
+            {
+              "id": 3,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 22,
+              "chunk_index": 1,
+              "similarity": 0.3677324056625366,
+              "text": "shall be awarded for the discipline. In exceptional cases, the Faculty/School may modify the 70%\n\nattendance requirement for a particular discipline.\n\n10)​In the event of absence from classes, a student shall promptly notify their Advisor using any\n\navailable means of communication (including telephone, fax, written notice, email, or other\n\nappropriate means).\n\nWhere a student is absent from classes for a valid reason, the student shall submit supporting documents\n\n(including certificates, official statements issued by authorized public authorities, or other relevant\n\ndocuments) through the appropriate Advising Desk tool no later than three working days after the end of\n\nthe period of absence. A medical certificate shall be verified by an employee of the SDU Medical Center."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A014",
+          "question": "What must I do with my bag and phone before the exam?",
+          "category": "complex_answerable",
+          "answerable": true,
+          "expected_answer": "Place them in designated location and switch off phone.",
+          "generated_answer": "According to the regulations, all books, records, notebooks, bags, mobile phones, and other electronic devices (Smart watches, Airpods, iPad, etc.) must be placed in a specified location and all electronic devices must be turned off before the exam begins.\n\nSupporting context: [1]",
+          "abstained": false,
+          "matched_pattern": null,
+          "correct": true,
+          "retrieval_time": 0.2986512000206858,
+          "generation_time": 19.215984500013292,
+          "total_time": 19.515029400005005,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 4,
+              "similarity": 0.5900440216064453,
+              "text": "5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom.\n6. Student must only sit to the place shown by the instructor or which is indicated in the seating plan,\notherwise he/she will be taken out from the classroom and will get \"F\" mark for the examination.\n7. During the exam, students must follow the requirements and instructions of the examiner/proctor.\n8. In the first 30 minutes after the start of the exam, the student is not allowed to leave the classroom.\n9. All books, records, notebooks, bags, mobile phones, and other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The"
+            },
+            {
+              "id": 2,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 5,
+              "similarity": 0.536364734172821,
+              "text": "other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The\nuniversity administration is not responsible for the contents of your property and its safety.\n10. Students may use pen, pencil and eraser during the examination. It is allowed to use reference materials,\ndictionaries and calculator (capable of doing only computational operations) only with the permission\nof the instructor. Transfer and exchange of pens, papers, and any other objects are strongly prohibited.\n11. During the exam, the student must comply with the rules of academic integrity. Conversations between\nstudents are prohibited during the exam. The student should not distract others with his actions. An"
+            },
+            {
+              "id": 3,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 3,
+              "similarity": 0.5020970106124878,
+              "text": "must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the\ndecision of the faculty/School, the exam can be scheduled for weekends/holidays.\n4. It is allowed to conduct only one exam per day (excluding students with a retake and subject of\ndifference). If the date of the retake or exam on the subjects of the difference coincides with the date of\nthe main exam, students can first write an application to the teacher of the discipline, as well as to the\nfaculty administration.\n5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A015",
+          "question": "Can I write final solutions in pencil and what happens if I violate the writing rule?",
+          "category": "complex_answerable",
+          "answerable": true,
+          "expected_answer": "Only if instructor permits; otherwise examination not accepted.",
+          "generated_answer": "According to the regulations, final solutions must be written only by pen, with only blue and black colors allowed, or by pencil if permitted by the instructor [1, 16]. If you violate the writing rule and use a color other than blue or black pen or pencil without permission, the examination will not be accepted [1, 16].\n\nFor violations of academic integrity, such as using pencil cases and other objects to violate the rules, the following sanctions apply [3, 8]:\n- The exam may receive a grade of \"0/Zero\" and a written warning.\n- A written warning and the grade \"AW\" may be issued.\n- If the \"AW\" grade is taken three times in any subject, the student may be excluded from training on the condition of non-re-admission to SDU.\n\nThese sanctions are in accordance with the policy on academic integrity [3, 8].",
+          "abstained": false,
+          "matched_pattern": null,
+          "correct": true,
+          "retrieval_time": 0.07469030003994703,
+          "generation_time": 36.31104639999103,
+          "total_time": 36.385871100006625,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 2,
+              "chunk_index": 1,
+              "similarity": 0.4175755977630615,
+              "text": "14. Students who are late for more than 30 minutes from the moment of the official start of the exam are\nnot allowed to take the exam. A student who is late for up to 30 minutes is allowed, provided that the\nexam is completed on time.\n15. When the time for the examination ends, each student is required to hand over the examination paper\nwithout discussing the possibility of continuing the work.\n16. The final solutions must be written only by pen (only blue and black colors are allowed) or by pencil if\nit is permitted by instructor, otherwise the examination is not accepted.\n17. Appeals are submitted by students to the administration of the faculty/ School.\nNote: These guidelines are proposed for use within University processes, but each faculty or department"
+            },
+            {
+              "id": 2,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 5,
+              "similarity": 0.3411022424697876,
+              "text": "other electronic devices (Smart watches,\nAirpods, iPad, etc.) must be placed in a specified location. All electronic devices must be turned off. The\nuniversity administration is not responsible for the contents of your property and its safety.\n10. Students may use pen, pencil and eraser during the examination. It is allowed to use reference materials,\ndictionaries and calculator (capable of doing only computational operations) only with the permission\nof the instructor. Transfer and exchange of pens, papers, and any other objects are strongly prohibited.\n11. During the exam, the student must comply with the rules of academic integrity. Conversations between\nstudents are prohibited during the exam. The student should not distract others with his actions. An"
+            },
+            {
+              "id": 3,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 8,
+              "chunk_index": 3,
+              "similarity": 0.3398277759552002,
+              "text": "the exam, copies from other students,\n\ncommunicates/talks without permission, interferes with other students, uses pencil cases and other objects\n\nin order to violate the rules, the following types of sanctions apply:\n\n●​ if it is determined from the current type of control, the price “0/Zero” is set to the same type of\n\nwork and a warning is made in writing. It is not possible to retake;\n\n●​ a written warning is issued and the AW grade is set;\n\n●​ If the AW grade is taken 3 times in any subject, it is excluded from training on the condition\n\nof non-re-admission to SDU;\n\nTypes of this sanction Academic Integrity in accordance with the Policy.\n\n6.4.3​ \"FX\" grade-the final grade for the discipline (type of theoretical training) is set in the range of"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A016",
+          "question": "What is the boiling point of ethanol at sea level?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding the boiling point of ethanol at sea level. The provided context focuses on academic regulations and policies, not physical properties of substances.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.20473770005628467,
+          "generation_time": 21.550720400060527,
+          "total_time": 21.755887200008146,
+          "sources": [
+            {
+              "id": 1,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 18,
+              "chunk_index": 4,
+              "similarity": 0.19171392917633057,
+              "text": "Grade Point Average (GPA), and completing an\n\nadditional or interdisciplinary Educational Program, including within the framework of a double-degree\n\nprogramme, the University may offer a Summer Term of at least six weeks’ duration (except for students\n\nin the final year of study).\n\n22.1. During the Summer Term, a discipline may be offered provided that a sufficient number of\n\nstudents have registered, namely at least five students for Bachelor’s degree programs; at least\n\nthree students for Master’s degree programs. Registration/additional registration\n\n(registration/add), and all other academic procedures during the Summer Term shall be carried out in\n\naccordance with the Academic Calendar. During the Summer Term, late course registration on a"
+            },
+            {
+              "id": 2,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 9,
+              "chunk_index": 3,
+              "similarity": 0.17594492435455322,
+              "text": "and passes intermediate certification.\n\n6.4.7​ If a student receives an\" F - unsatisfactory \"grade from the state exam in the discipline\" History of\n\nKazakhstan\", he / she may re-enroll in this discipline for a fee in the next academic period or summer\n\nsemester (if this discipline is opened) and take the state exam.\n\n6.4.8​ A student expelled from the OHPE is issued a transcript signed by the first head of the OHPE and\n\nsealed. The transcript indicates all final grades, including FX and F grades, and records all academic\n\ndisciplines and (or) modules mastered by the student.\n\n6.4.9​ IP (in Process ) grade-if the teacher does not place any price on the portal where Pre - final or Final\n\nprice, there will be an IP (in process-Process) price. This price may vary based on valid reasons and"
+            },
+            {
+              "id": 3,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 8,
+              "chunk_index": 4,
+              "similarity": 0.1708468198776245,
+              "text": "Integrity in accordance with the Policy.\n\n6.4.3​ \"FX\" grade-the final grade for the discipline (type of theoretical training) is set in the range of\n\n25-49. A student who has received the\" FX \" grade can retake the intermediate certification (exam) no\n\nmore than once in the current semester specified in the academic calendar, without re-studying the\n\ndiscipline.\n\n6.4.4​ Only a student who has made a payment to the FH in accordance with the period specified in the\n\nacademic calendar can use the internal electronic system (my.sdu.edu.kz (Grade List)). That is, during this\n\nperiod, the student can register with the FX or cancel the registered subject (drop). A student may not\n\nregister or refuse FX outside the specified period in the academic calendar. The student can apply for an"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A017",
+          "question": "Who directed the film Inception?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding who directed the film Inception. The provided regulations pertain to academic policies and the use of AI tools, and do not contain any information related to film directors.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.09904809994623065,
+          "generation_time": 16.846240199985914,
+          "total_time": 16.945699899923056,
+          "sources": [
+            {
+              "id": 1,
+              "document": "ACADEMIC POLICY [297].pdf",
+              "page": 9,
+              "chunk_index": 1,
+              "similarity": 0.14362621307373047,
+              "text": "The process of admission to the University is regulated in accordance with the legislation of the\n\nRepublic of Kazakhstan and internal documents of the University. The University carries out the\n\nattraction of talented candidates through special events. The University strives to unlock the potential of\n\neach candidate and create conditions for his/her professional development, offering equal opportunities\n\nfor education.\n\nAlong with quality education, the University offers opportunities for career counseling, advanced\n\ntraining courses and direct experience in production to ensure that graduates become sought-after\n\nspecialists in the labor market. In addition, the Zhas Maman program is effectively implemented in this"
+            },
+            {
+              "id": 2,
+              "document": "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf",
+              "page": 8,
+              "chunk_index": 1,
+              "similarity": 0.09689909219741821,
+              "text": "Familiarization List\n\nNo. Full name Activity Date Signature\n\nRegulations on the Use of Artificial Intelligence Tools in Academic Responsible person: 8 page / 8ДП-SDU-128\nActivities at the SDU University Establishment Kosbarmakova Zh."
+            },
+            {
+              "id": 3,
+              "document": "REGULATIONS ON THE USE OF ARTIFICIAL INTELLIGENCE TOOLS IN ACADEMIC ACTIVITIES [1317].pdf",
+              "page": 5,
+              "chunk_index": 4,
+              "similarity": 0.08588153123855591,
+              "text": "or generating false information;\n\n- when changing another person's job using AI;\n\n- in any case violating the requirements of academic integrity;\n\nRegulations on the Use of Artificial Intelligence Tools in Academic Responsible person: 5 page / 8 ДП-SDU-128\nActivities at the SDU University Establishment Kosbarmakova Zh."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A018",
+          "question": "What is the exchange rate of the Japanese yen today?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding the exchange rate of the Japanese yen today. The provided context focuses on academic performance control and grading policies at SDU and does not contain any information related to currency exchange rates.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.03754329995717853,
+          "generation_time": 22.92874090000987,
+          "total_time": 22.96634919999633,
+          "sources": [
+            {
+              "id": 1,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 9,
+              "chunk_index": 1,
+              "similarity": 0.21059530973434448,
+              "text": "reasons, was not able to take the FX exam, can apply for an appeal with a justification (medical certificate)\n\nwithin one working day from the date of publication of the FX assessment on the portal. Based on the\n\ndecision of the appeal, the student has the opportunity to retake the FX exam, however, the FX exam grade\n\nmust be posted on the PMS portal before the start of the registration period for the subjects of the next\n\nacademic semester. A student with a pre-final grade of less than 16 may not apply for retake, the final\n\ngrade of which is automatically recognized on the portal as \"F\" \"unsatisfactory\".\n\n6.4.5​ A student who has received an \"FX\" grade of \"unsatisfactory\" in the disciplines of the state exam,"
+            },
+            {
+              "id": 2,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 8,
+              "chunk_index": 4,
+              "similarity": 0.20501035451889038,
+              "text": "Integrity in accordance with the Policy.\n\n6.4.3​ \"FX\" grade-the final grade for the discipline (type of theoretical training) is set in the range of\n\n25-49. A student who has received the\" FX \" grade can retake the intermediate certification (exam) no\n\nmore than once in the current semester specified in the academic calendar, without re-studying the\n\ndiscipline.\n\n6.4.4​ Only a student who has made a payment to the FH in accordance with the period specified in the\n\nacademic calendar can use the internal electronic system (my.sdu.edu.kz (Grade List)). That is, during this\n\nperiod, the student can register with the FX or cancel the registered subject (drop). A student may not\n\nregister or refuse FX outside the specified period in the academic calendar. The student can apply for an"
+            },
+            {
+              "id": 3,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 9,
+              "chunk_index": 3,
+              "similarity": 0.20016980171203613,
+              "text": "and passes intermediate certification.\n\n6.4.7​ If a student receives an\" F - unsatisfactory \"grade from the state exam in the discipline\" History of\n\nKazakhstan\", he / she may re-enroll in this discipline for a fee in the next academic period or summer\n\nsemester (if this discipline is opened) and take the state exam.\n\n6.4.8​ A student expelled from the OHPE is issued a transcript signed by the first head of the OHPE and\n\nsealed. The transcript indicates all final grades, including FX and F grades, and records all academic\n\ndisciplines and (or) modules mastered by the student.\n\n6.4.9​ IP (in Process ) grade-if the teacher does not place any price on the portal where Pre - final or Final\n\nprice, there will be an IP (in process-Process) price. This price may vary based on valid reasons and"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A019",
+          "question": "How do I repair a leaking kitchen tap?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding how to repair a leaking kitchen tap. The provided regulations pertain to academic procedures and assessment methods at SDU and do not contain instructions for home repairs. For assistance with repairing a kitchen tap, please consult a plumber or relevant home repair resources.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.04704219999257475,
+          "generation_time": 20.51124969997909,
+          "total_time": 20.558401299989782,
+          "sources": [
+            {
+              "id": 1,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 27,
+              "chunk_index": 1,
+              "similarity": 0.1160096526145935,
+              "text": "Amendments List\n\nNo Tile of the Part Amendment No. Amendment Date Amendments\n1 30. Procedure of Procedure for Amendments During discipline registration,\nRegistration for the discipline introduced selected disciplines shall remain\nDisciplines Studied confirmation pursuant to the in the “basket” section for 24\nMinutes of the hours. A student shall be deemed\nABK No. 24, registered for a discipline upon\ndated February 9, clicking the “confirm” button\n2026. within this period. If the\n“confirm” button is not clicked\nwithin the prescribed 24-hour\nperiod, the selected disciplines\nshall be automatically removed\nfrom the “basket”.\n\n2\n3\n4"
+            },
+            {
+              "id": 2,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 27,
+              "chunk_index": 2,
+              "similarity": 0.08967053890228271,
+              "text": "button is not clicked\nwithin the prescribed 24-hour\nperiod, the selected disciplines\nshall be automatically removed\nfrom the “basket”.\n\n2\n3\n4\n\nДП-SDU-01 Regulation on the Organization of the Educational Process Based Responsible Person: 27 page / 28\non Credit Technology of Education at “SDU University” Tulepbayev Ye."
+            },
+            {
+              "id": 3,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 18,
+              "chunk_index": 2,
+              "similarity": 0.07047134637832642,
+              "text": "Practice Observation Record-keeping, reporting, reflection\nLaboratory/Practical Work Processing numerical information, calculation, use of equipment,\nadherence to procedures\nVideo Production Communication, organization, presentation, use of technology\nCase Study Problem-solving, decision-making, teamwork\nReflective Assignment Reflection, self-assessment, self-monitoring\nPortfolio Research, information management, communication skills\nPoster Presentation Research, communication, presentation\nRole-Play Activity Communication, role performance, behavioral analysis\nPodcast Communication, organization, presentation, use of technology\nInterview Communication, research, argumentation skills\nPeer Assessment and Self-Assessment Reflection, evaluation, verification"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A020",
+          "question": "What is the population of Brazil today?",
+          "category": "out_of_scope",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding the population of Brazil today. The provided context focuses on academic regulations and policies at SDU and does not contain data on global demographics.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.07437819999177009,
+          "generation_time": 18.977018699981272,
+          "total_time": 19.051945799961686,
+          "sources": [
+            {
+              "id": 1,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 20,
+              "chunk_index": 1,
+              "similarity": 0.13850080966949463,
+              "text": "the University’s portal.\n\n29. Academic cohorts and groups shall be formed based on the principle of ensuring a sufficient number\n\nof students registered for a particular discipline and a particular faculty member, while also maintaining\n\nthe required level of financial sustainability. The size of academic cohorts and groups shall be determined\n\nindependently by the educational institution.\n\n29.1. Academic cohorts shall consist of 30 to 100 students.\n\n29.2. Academic groups shall consist of 20 to 30 students.\n\n30. Procedure of Registration for Disciplines Studied: Student registration for courses (Course\n\nRegistration) shall be carried out through the University’s internal electronic system or, in exceptional"
+            },
+            {
+              "id": 2,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 13,
+              "chunk_index": 5,
+              "similarity": 0.11752969026565552,
+              "text": "As the History of Kazakhstan discipline is\n\nassessed through a State Examination and includes learning outcomes corresponding to Qualification\n\nLevel 6, students are required to register for this discipline, complete it successfully, and pass the State\n\nExamination.\n\nThe GED cycle comprises 56 ECTS, including 51 ECTS allocated to the Mandatory Component, which\n\nconsists of the following disciplines: History of Kazakhstan, Philosophy, Kazakh (Russian) Language,\n\nForeign Language, Information and Communication Technologies (taught in English), Physical\n\nДП-SDU-01 Regulation on the Organization of the Educational Process Based Responsible Person: 13 page / 28\non Credit Technology of Education at “SDU University” Tulepbayev Ye."
+            },
+            {
+              "id": 3,
+              "document": "ACADEMIC POLICY [297].pdf",
+              "page": 11,
+              "chunk_index": 3,
+              "similarity": 0.10711681842803955,
+              "text": "world, their society and national identity by\n\npromoting the United Nations Sustainable Development Goals, the cultural heritage and values of our\n\ncountry. In addition, the University utilizes modern approaches necessary for students to learn about the\n\nworld and understand global issues. The University offers a special discipline as a University\n\nComponent to enable all students to take a confident step into their future locally and globally, to take\n\ntheir rightful place in the global community and to make a significant contribution to society.\n\nThe University pays special attention to the development of social responsibility and leadership\n\nskills of students and to this end implements a number of activities: in the framework of cultural, social"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A021",
+          "question": "What is the exact price of a meal in the SDU cafeteria today?",
+          "category": "university_missing_information",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding the exact price of a meal in the SDU cafeteria today. The provided regulations do not contain details about cafeteria prices.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.06815749988891184,
+          "generation_time": 16.527210799977183,
+          "total_time": 16.596036799950525,
+          "sources": [
+            {
+              "id": 1,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 8,
+              "chunk_index": 4,
+              "similarity": 0.3201189637184143,
+              "text": "during the academic semester of the academic year\non a fee-paying basis.\n\nAbbreviations Used\n\nAbbreviation Full Name\n\nGPA Grade Point Average\n\nSDU SDU University\n\nДП-SDU-01 Regulation on the Organization of the Educational Process Based Responsible Person: 8 page / 28\non Credit Technology of Education at “SDU University” Tulepbayev Ye."
+            },
+            {
+              "id": 2,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 15,
+              "chunk_index": 6,
+              "similarity": 0.2921196222305298,
+              "text": "shall pay the applicable\n\nservice fee in accordance with the Regulation on Paid Services. The above services shall be provided\n\nwithin one month.\n\nДП-SDU-01 Regulation on the Organization of the Educational Process Based Responsible Person: 15 page / 28\non Credit Technology of Education at “SDU University” Tulepbayev Ye."
+            },
+            {
+              "id": 3,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 9,
+              "chunk_index": 4,
+              "similarity": 0.2842597961425781,
+              "text": "on the portal where Pre - final or Final\n\nprice, there will be an IP (in process-Process) price. This price may vary based on valid reasons and\n\ndecisions of the relevant departments. That is, on the part of the faculty bpm.sdu.edu.kz through the\n\nsystem, a letter of recommendation is written and relevant supporting documents are attached. Proposals\n\nfor changing the IP grade are accepted by the SSC at the end of each semester specified in the academic\n\ncalendar before the deadline for issuing the order for awarding scholarships. When the scholarship order is\n\nissued, the IP grades will automatically change to the\" F \" grade and no offers will be accepted.\n\n6.4.10​ Educational achievements of students in languages (foreign language, Kazakh, Russian) are"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A022",
+          "question": "Which room will host my next database exam?",
+          "category": "university_missing_information",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding which specific room will host your next database exam. The provided regulations do not mention the allocation of rooms for exams. \n\nFor further details, you may need to consult your course instructor or the relevant department administration. They can provide specific information about the exam venue based on the current schedule and any logistical considerations.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.031855500070378184,
+          "generation_time": 21.687201000051573,
+          "total_time": 21.719119900022633,
+          "sources": [
+            {
+              "id": 1,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 18,
+              "chunk_index": 4,
+              "similarity": 0.3901769518852234,
+              "text": "technology\nProblem-Solving or Case-Based Research, inquiry, problem-solving\nExaminations\nOral Examinations Communication, organization, presentation\n\nResponsible Person:\nДП-SDU-96 Assessment Policy of «SDU University» Establishment Zh. Kosbarmakova"
+            },
+            {
+              "id": 2,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 9,
+              "chunk_index": 2,
+              "similarity": 0.38214194774627686,
+              "text": "must remain confidential to examiners\n\nand, after student submission, must be securely retained for at least one year before being\n\ndestroyed.\n\n●​ Instructors may permit students to review their own examination papers. This process must be\n\nconducted under strict supervision with the participation of at least one faculty member.\n\n6.4.2 Online Examinations\n\n1)​ Instructors must determine the platform on which the examination will be administered (Moodle\n\nor Webex) and inform students in advance during the course. Given the availability of an\n\nintegrated proctoring system, Moodle is the recommended platform.\n\n2)​ Prior to the examination, students must review the University’s Online Examination Guidelines.\n\n6.4.3 Oral Examinations"
+            },
+            {
+              "id": 3,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 3,
+              "similarity": 0.3786447048187256,
+              "text": "must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the\ndecision of the faculty/School, the exam can be scheduled for weekends/holidays.\n4. It is allowed to conduct only one exam per day (excluding students with a retake and subject of\ndifference). If the date of the retake or exam on the subjects of the difference coincides with the date of\nthe main exam, students can first write an application to the teacher of the discipline, as well as to the\nfaculty administration.\n5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A023",
+          "question": "What is the current phone number of the campus lost property desk?",
+          "category": "university_missing_information",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding the current phone number of the campus lost property desk. [1] [2] [3]",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.03498830005992204,
+          "generation_time": 14.2221665000543,
+          "total_time": 14.257248500012793,
+          "sources": [
+            {
+              "id": 1,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 20,
+              "chunk_index": 1,
+              "similarity": 0.3621331453323364,
+              "text": "Familiarization List\n\nNo. Full Name Title Date Signature\n\nResponsible Person:\nДП-SDU-96 Assessment Policy of «SDU University» Establishment Zh. Kosbarmakova"
+            },
+            {
+              "id": 2,
+              "document": "ACADEMIC INTEGRITY POLICY [372].pdf",
+              "page": 11,
+              "chunk_index": 1,
+              "similarity": 0.349507212638855,
+              "text": "Amendments list\n\nNo Name of the Department Amendment No Table of changes Amendments\n1\n2\n3\n\nResponsible person:\nDP- SDU-28 Academic Integrity Policy of SDU University 11 page / 12 Ye.Tullepbayev"
+            },
+            {
+              "id": 3,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 15,
+              "chunk_index": 5,
+              "similarity": 0.3265487551689148,
+              "text": "Actions not completed within the deadlines\n\nestablished by the Academic Calendar may be processed in the system on a fee-paying basis. Where the\n\nerror is made by the student, the student’s application shall be reviewed by the Student Service Center\n\n(SSC). Where the error is made by a University employee, the application submitted through the internal\n\nelectronic document management system shall be reviewed by the relevant structural units based on the\n\ndecision of the Faculty/School/Center Board. In such cases, the University employee shall be subject to a\n\npenalty in the amount of 10 Monthly Calculation Indices (MCI), while the student shall pay the applicable\n\nservice fee in accordance with the Regulation on Paid Services. The above services shall be provided\n\nwithin one month."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A024",
+          "question": "How many students are enrolled in my particular seminar group today?",
+          "category": "university_missing_information",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding the specific number of students enrolled in your particular seminar group today. The regulations only provide general guidelines on the size of academic cohorts and groups [1]. For precise information on the number of students in your seminar group, you should check the University’s portal or contact your faculty or academic advisor directly. [1]",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.07138410001061857,
+          "generation_time": 21.438456499949098,
+          "total_time": 21.51037869998254,
+          "sources": [
+            {
+              "id": 1,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 20,
+              "chunk_index": 1,
+              "similarity": 0.5304010510444641,
+              "text": "the University’s portal.\n\n29. Academic cohorts and groups shall be formed based on the principle of ensuring a sufficient number\n\nof students registered for a particular discipline and a particular faculty member, while also maintaining\n\nthe required level of financial sustainability. The size of academic cohorts and groups shall be determined\n\nindependently by the educational institution.\n\n29.1. Academic cohorts shall consist of 30 to 100 students.\n\n29.2. Academic groups shall consist of 20 to 30 students.\n\n30. Procedure of Registration for Disciplines Studied: Student registration for courses (Course\n\nRegistration) shall be carried out through the University’s internal electronic system or, in exceptional"
+            },
+            {
+              "id": 2,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 11,
+              "chunk_index": 1,
+              "similarity": 0.3958379030227661,
+              "text": "considered mastered and the student is obliged to Re-study the discipline.\n\n6.5.12​ Each student is required to participate in all types of training in subjects belonging to the semester\n\nbeing studied. A student is required to attend at least 70% of classes. Students who do not comply with this\n\nrequirement are not allowed for intermediate certification and are awarded the Grade\n\n“F”(unsatisfactory). In an exceptional case, the faculty/school may change the obligation to participate in\n\n70% of the subject on the basis of a decision of the Administrative board.\n\n6.5.13.1 Each student is required to attend all types of classes for the courses assigned to the semester in\n\nwhich they are enrolled. During the Add/drop and Late course registration, the attendance indicator of"
+            },
+            {
+              "id": 3,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 23,
+              "chunk_index": 2,
+              "similarity": 0.37252312898635864,
+              "text": "study. If Retake\nsubjects with the curriculum are\nre-studied through the Extension\nCenter, the student will be given\nan EX grade in these subjects\n\n3 Attendance rate of Amendments were 6.5.13.1 During Add/drop\n6.5 Procedure for\nstudents made by the protocol period, the attendance indicator\nconducting\nof the AGB No. 22 of registered students is assigned\nIntermediate\ndated 26.01.26 the status “permitted”.\ncertification\n6.5.13.3 Students who have not\npassed Fluorography are not\nallowed to attend classes, and the\nportal is automatically placed\n“absent”."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A025",
+          "question": "What is the exact amount of my next dormitory invoice?",
+          "category": "university_missing_information",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding the exact amount of your next dormitory invoice. The provided regulations focus on academic calendar deadlines, teaching workload calculations, and academic hour definitions, but do not contain details about dormitory invoices.\n\nFor specific information on dormitory invoices, I recommend contacting the Student Service Center (SSC) or the relevant administrative department at SDU for clarification.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.04689620004501194,
+          "generation_time": 25.41486200003419,
+          "total_time": 25.46182620001491,
+          "sources": [
+            {
+              "id": 1,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 15,
+              "chunk_index": 5,
+              "similarity": 0.34479033946990967,
+              "text": "Actions not completed within the deadlines\n\nestablished by the Academic Calendar may be processed in the system on a fee-paying basis. Where the\n\nerror is made by the student, the student’s application shall be reviewed by the Student Service Center\n\n(SSC). Where the error is made by a University employee, the application submitted through the internal\n\nelectronic document management system shall be reviewed by the relevant structural units based on the\n\ndecision of the Faculty/School/Center Board. In such cases, the University employee shall be subject to a\n\npenalty in the amount of 10 Monthly Calculation Indices (MCI), while the student shall pay the applicable\n\nservice fee in accordance with the Regulation on Paid Services. The above services shall be provided\n\nwithin one month."
+            },
+            {
+              "id": 2,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 19,
+              "chunk_index": 5,
+              "similarity": 0.33049261569976807,
+              "text": "and Final Assessment of SDU\n\nStudents”.\n\n28. The teaching workload of the Faculty shall be planned in academic hours and/or credits. The teaching\n\nworkload for classroom instruction shall be calculated on the basis that one academic hour equals 50\n\nminutes. The teaching workload for other types of academic activities shall be calculated in accordance\n\nwith the standards established independently by the HPEI. The workload calculations shall be carried out\n\nin accordance with the “Regulation on Planning and Calculation of the Faculty Workload”, available on\n\nДП-SDU-01 Regulation on the Organization of the Educational Process Based Responsible Person: 19 page / 28\non Credit Technology of Education at “SDU University” Tulepbayev Ye."
+            },
+            {
+              "id": 3,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 5,
+              "chunk_index": 3,
+              "similarity": 0.3206392526626587,
+              "text": "calendar of educational and assessment activities, professional\ninternships, indicating days off (vacations and holidays) during the\nacademic year;\n\nAcademic Hour - A unit of measurement for the volume of classes or other types of\nacademic work (1 academic hour equals 50 minutes), used in compiling\nthe academic calendar (schedule of the educational process), the\nschedule of classes, planning and recording the educational material\ncovered, as well as in planning the teaching load and calculating the\nworkload of the teacher;\n\nДП-SDU-01 Regulation on the Organization of the Educational Process Based Responsible Person: 5 page / 28\non Credit Technology of Education at “SDU University” Tulepbayev Ye."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A026",
+          "question": "What is the application form number for the guaranteed free laptop for every SDU student?",
+          "category": "unsupported_assumptions",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding the application form number for the guaranteed free laptop for every SDU student. The provided regulations do not mention any details about a guaranteed free laptop or its application process. For further information, you may contact the Student Support Service (SSC) directly.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.035676299943588674,
+          "generation_time": 20.56199590000324,
+          "total_time": 20.59774169989396,
+          "sources": [
+            {
+              "id": 1,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 20,
+              "chunk_index": 3,
+              "similarity": 0.5136538743972778,
+              "text": "conducted in accordance with the Academic Calendar.\n\nStudents admitted for a new academic year and included in the official enrollment order of SDU\n\nUniversity shall be granted access to the internal electronic system. For this purpose, each newly admitted\n\nstudent shall be assigned a student ID number and a corporate email account.\n\n31. When determining an individual educational trajectory, a student shall select disciplines for the Main\n\nEducational Program (Major) from the HPEI Component and the Elective Component. A student may\n\nalso select disciplines from an Additional Educational Program (Minor).\n\n32. The selection and completion of disciplines within the Main Educational Program shall be carried out\n\nsubject to the completion of the required prerequisites."
+            },
+            {
+              "id": 2,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 15,
+              "chunk_index": 6,
+              "similarity": 0.4734877347946167,
+              "text": "shall pay the applicable\n\nservice fee in accordance with the Regulation on Paid Services. The above services shall be provided\n\nwithin one month.\n\nДП-SDU-01 Regulation on the Organization of the Educational Process Based Responsible Person: 15 page / 28\non Credit Technology of Education at “SDU University” Tulepbayev Ye."
+            },
+            {
+              "id": 3,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 20,
+              "chunk_index": 2,
+              "similarity": 0.44869112968444824,
+              "text": "Student registration for courses (Course\n\nRegistration) shall be carried out through the University’s internal electronic system or, in exceptional\n\ncases, through the SSC upon the recommendation of the relevant School. To provide organizational,\n\nmethodological, and advisory support to students, Advisors from the Student Support Service shall be\n\ninvolved in the registration process. Students shall be responsible for preparing their Individual Study\n\nPlans through the internal electronic system.\n\nRegistration to the studied disciplines shall be conducted in accordance with the Academic Calendar.\n\nStudents admitted for a new academic year and included in the official enrollment order of SDU"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A027",
+          "question": "Which office issues the automatic cafeteria discount for every exam passed?",
+          "category": "unsupported_assumptions",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding which office issues an automatic cafeteria discount for every exam passed. The provided regulations focus on examination rules, policies, and deferral procedures but do not mention any cafeteria discount policies.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.0525465999962762,
+          "generation_time": 21.25548000005074,
+          "total_time": 21.308322299970314,
+          "sources": [
+            {
+              "id": 1,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 3,
+              "similarity": 0.45570528507232666,
+              "text": "must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the\ndecision of the faculty/School, the exam can be scheduled for weekends/holidays.\n4. It is allowed to conduct only one exam per day (excluding students with a retake and subject of\ndifference). If the date of the retake or exam on the subjects of the difference coincides with the date of\nthe main exam, students can first write an application to the teacher of the discipline, as well as to the\nfaculty administration.\n5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom."
+            },
+            {
+              "id": 2,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 8,
+              "chunk_index": 3,
+              "similarity": 0.43147748708724976,
+              "text": "student is deemed to\n\nhave understood these consequences.\n\n●​ If a deferral request is denied, the student must sit the examination as scheduled.\n\n●​ If a student fails to attend an examination without authorization, the result will be recorded as\n\n“Unsatisfactory”.\n\n9)​ Alternative Forms of Assessment:\n\n●​ Alternative assessment formats may be considered only when a student is unable to sit an\n\nexamination due to exceptional circumstances. Instructors are authorized to prepare alternative\n\nassessments only in reasonable cases (The template request form is contained in the Academic\n\nPerformance Monitoring Rules).\n\n10)​Examination Timetables:\n\n●​ Each student is normally permitted to sit only one examination per day. Exceptions are allowed"
+            },
+            {
+              "id": 3,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 8,
+              "chunk_index": 2,
+              "similarity": 0.43015754222869873,
+              "text": "of any approved accommodations, whether granted to individual\n\nstudents or for the entire course.\n\n8)​ Requests for Deferral of Examinations:\n\n●​ If extraordinary circumstances prevent a student from preparing for or sitting a centralized\n\nexamination, the student may request a deferral of one or more examinations in accordance with\n\nthe University’s Academic Performance Monitoring Rules.\n\n●​ Upon receipt of a deferral request, the school/CMEC must inform the student of any potential\n\nconsequences of deferral before the request is considered. Once notified, the student is deemed to\n\nhave understood these consequences.\n\n●​ If a deferral request is denied, the student must sit the examination as scheduled."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A028",
+          "question": "What is the exact cash reward for getting an A in every course?",
+          "category": "unsupported_assumptions",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding a cash reward for getting an A in every course. The provided regulations discuss attendance requirements, GPA, and conditions for receiving a diploma with honors, but do not mention any cash rewards.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.06363759993109852,
+          "generation_time": 22.7974116000114,
+          "total_time": 22.861410399898887,
+          "sources": [
+            {
+              "id": 1,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 21,
+              "chunk_index": 5,
+              "similarity": 0.48288071155548096,
+              "text": "pay 100% of the discipline fee. In all\n\nother cases, a student may not withdraw from a registered discipline and shall be required to\n\ncomplete it.\n\n9)​ Every student shall attend all types of classes in which they are registered during the current term.\n\nStudents shall attend at least 70% of all scheduled classes. Failure to comply with this requirement\n\nshall result in the student being ineligible to take the final examination, and the grade “F” (Fail)\n\nДП-SDU-01 Regulation on the Organization of the Educational Process Based Responsible Person: 21 page / 28\non Credit Technology of Education at “SDU University” Tulepbayev Ye."
+            },
+            {
+              "id": 2,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 17,
+              "chunk_index": 5,
+              "similarity": 0.4699282646179199,
+              "text": "achievement grade (GPA) of at least 3.5 in the\n\nhigher education program, as well as a comprehensive student in the higher education program who has\n\npassed the examination and (or) a thesis (project) for A grade of A, A – \"excellent\", a diploma with honors\n\nis issued (without taking into account the assessment of additional types of education).\n\n6.7.47​ At the same time, a diploma with honors is not issued to a student who has retake/upgrade (retake /\n\nupgrade) for the entire period of study.\n\n6.7.48​ In the appendix to the diploma (transcript), final grades are recorded according to the system of\n\nassessment of letter-point knowledge based on the entire academic discipline, submitted term papers"
+            },
+            {
+              "id": 3,
+              "document": "REGULATIONS FOR CONDUCTING TYPES OF ACADEMIC PERFORMANCE CONTROL OF STUDENTS [1129].pdf",
+              "page": 17,
+              "chunk_index": 4,
+              "similarity": 0.45344775915145874,
+              "text": "has proven to have mastered the relevant\n\neducational program of higher education is assigned a bachelor's, master's degree or qualification in the\n\ncorresponding specialty by the decision of the FAC and awarded a diploma (with an appendix to the\n\ndiploma) in accordance with the academic calendar.\n\n6.7.45​ Based on the results of the final certification, the rector's order on graduation is issued.\n\n6.7.46​ Has a final grade of A, A-\"excellent\", B–, B, B+, C+ - \"good\" in academic disciplines and other\n\ntypes of educational activities with an average academic achievement grade (GPA) of at least 3.5 in the\n\nhigher education program, as well as a comprehensive student in the higher education program who has"
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A029",
+          "question": "Which form guarantees a private exam room for every student on request?",
+          "category": "unsupported_assumptions",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding private exam rooms for every student on request. The provided regulations focus on deferral requests, alternative forms of assessment, and examination timetables but do not mention private exam rooms. Therefore, I cannot provide an accurate answer based on the given context.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.12875929998699576,
+          "generation_time": 26.156947200070135,
+          "total_time": 26.286093099974096,
+          "sources": [
+            {
+              "id": 1,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 8,
+              "chunk_index": 2,
+              "similarity": 0.6182790398597717,
+              "text": "of any approved accommodations, whether granted to individual\n\nstudents or for the entire course.\n\n8)​ Requests for Deferral of Examinations:\n\n●​ If extraordinary circumstances prevent a student from preparing for or sitting a centralized\n\nexamination, the student may request a deferral of one or more examinations in accordance with\n\nthe University’s Academic Performance Monitoring Rules.\n\n●​ Upon receipt of a deferral request, the school/CMEC must inform the student of any potential\n\nconsequences of deferral before the request is considered. Once notified, the student is deemed to\n\nhave understood these consequences.\n\n●​ If a deferral request is denied, the student must sit the examination as scheduled."
+            },
+            {
+              "id": 2,
+              "document": "ASSESSMENT POLICY [708].pdf",
+              "page": 8,
+              "chunk_index": 3,
+              "similarity": 0.6107546091079712,
+              "text": "student is deemed to\n\nhave understood these consequences.\n\n●​ If a deferral request is denied, the student must sit the examination as scheduled.\n\n●​ If a student fails to attend an examination without authorization, the result will be recorded as\n\n“Unsatisfactory”.\n\n9)​ Alternative Forms of Assessment:\n\n●​ Alternative assessment formats may be considered only when a student is unable to sit an\n\nexamination due to exceptional circumstances. Instructors are authorized to prepare alternative\n\nassessments only in reasonable cases (The template request form is contained in the Academic\n\nPerformance Monitoring Rules).\n\n10)​Examination Timetables:\n\n●​ Each student is normally permitted to sit only one examination per day. Exceptions are allowed"
+            },
+            {
+              "id": 3,
+              "document": "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf",
+              "page": 1,
+              "chunk_index": 3,
+              "similarity": 0.5949025750160217,
+              "text": "must not have any financial or academic debt.\n3. Exams are held according to the approved schedule (on the same day / at the same time). Based on the\ndecision of the faculty/School, the exam can be scheduled for weekends/holidays.\n4. It is allowed to conduct only one exam per day (excluding students with a retake and subject of\ndifference). If the date of the retake or exam on the subjects of the difference coincides with the date of\nthe main exam, students can first write an application to the teacher of the discipline, as well as to the\nfaculty administration.\n5. Student must show his/her student ID card or personal identification card and must sign the attendance\nlist after entering the classroom."
+            }
+          ],
+          "error": null
+        },
+        {
+          "question_id": "A030",
+          "question": "What is the annual payment for the supposed mandatory student parking subscription?",
+          "category": "unsupported_assumptions",
+          "answerable": false,
+          "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+          "generated_answer": "I could not find sufficient information in the available SDU regulations regarding the annual payment for a mandatory student parking subscription. The provided regulations focus on credit system-based teaching processes, service fees, attendance requirements, and academic year promotions, but do not mention any details about student parking subscriptions.",
+          "abstained": true,
+          "matched_pattern": "could not find sufficient information",
+          "correct": true,
+          "retrieval_time": 0.04861170006915927,
+          "generation_time": 20.459370599943213,
+          "total_time": 20.50804019998759,
+          "sources": [
+            {
+              "id": 1,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 15,
+              "chunk_index": 6,
+              "similarity": 0.46554410457611084,
+              "text": "shall pay the applicable\n\nservice fee in accordance with the Regulation on Paid Services. The above services shall be provided\n\nwithin one month.\n\nДП-SDU-01 Regulation on the Organization of the Educational Process Based Responsible Person: 15 page / 28\non Credit Technology of Education at “SDU University” Tulepbayev Ye."
+            },
+            {
+              "id": 2,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 21,
+              "chunk_index": 5,
+              "similarity": 0.44206756353378296,
+              "text": "pay 100% of the discipline fee. In all\n\nother cases, a student may not withdraw from a registered discipline and shall be required to\n\ncomplete it.\n\n9)​ Every student shall attend all types of classes in which they are registered during the current term.\n\nStudents shall attend at least 70% of all scheduled classes. Failure to comply with this requirement\n\nshall result in the student being ineligible to take the final examination, and the grade “F” (Fail)\n\nДП-SDU-01 Regulation on the Organization of the Educational Process Based Responsible Person: 21 page / 28\non Credit Technology of Education at “SDU University” Tulepbayev Ye."
+            },
+            {
+              "id": 3,
+              "document": "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf",
+              "page": 23,
+              "chunk_index": 2,
+              "similarity": 0.4061558246612549,
+              "text": "determined by the relevant Faculty/School.\n\n36.1. At the end of each term and academic year, including the results of the Summer Term, the student’s\n\nGrade Point Average (GPA) shall be calculated on the basis of the final grades awarded for all disciplines\n\ncompleted up to that point. A student’s eligibility to retain tuition benefits shall be determined on the\n\nbasis of the term GPA in accordance with the “Tuition Fee Regulation”.\n\n36.2. Students shall be automatically promoted to the next academic year.\n\n36.3. A State Educational Grant shall be retained in full for the entire duration of study prescribed by the\n\nrelevant EP.\n\n36.4. If students in their final year fail to complete the EP within the period established by the EP"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "total": 30,
+        "tp": 15,
+        "fp": 4,
+        "fn": 0,
+        "tn": 11,
+        "precision": 0.7894736842105263,
+        "recall": 1.0,
+        "f1": 0.8823529411764706,
+        "accuracy": 0.8666666666666667,
+        "false_refusal_rate": 0.26666666666666666,
+        "unsupported_answer_rate": 0.0,
+        "mean_latency_seconds": 28.306263929981892
+      }
+    }
+  ],
+  "aggregate_metrics": {
+    "precision": {
+      "mean": 0.7894736842105263,
+      "std": 0.0,
+      "min": 0.7894736842105263,
+      "max": 0.7894736842105263
+    },
+    "recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "f1": {
+      "mean": 0.8823529411764706,
+      "std": 0.0,
+      "min": 0.8823529411764706,
+      "max": 0.8823529411764706
+    },
+    "accuracy": {
+      "mean": 0.8666666666666667,
+      "std": 0.0,
+      "min": 0.8666666666666667,
+      "max": 0.8666666666666667
+    },
+    "false_refusal_rate": {
+      "mean": 0.26666666666666666,
+      "std": 0.0,
+      "min": 0.26666666666666666,
+      "max": 0.26666666666666666
+    },
+    "unsupported_answer_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "mean_latency_seconds": {
+      "mean": 28.306263929981892,
+      "std": 0.0,
+      "min": 28.306263929981892,
+      "max": 28.306263929981892
+    }
+  }
+}
