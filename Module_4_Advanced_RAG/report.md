@@ -1022,11 +1022,127 @@ Experimental results:
 
 The original baseline implementation, evaluation dataset, and predefined primary metrics remain unchanged.
 
-\## 12. Comparative Evaluation Results
+## 12. Final Held-Out Test Evaluation
 
+### 12.1. Evaluation Protocol
 
+Following the completion of development experiments, E4 Weighted Multi-Query Reranking was selected as the final quality-oriented retrieval configuration.
 
-Pending.
+E3 Domain-Aware Multi-Query Retrieval was additionally evaluated as a latency-oriented alternative.
+
+The selected configurations were evaluated on the held-out test dataset without further parameter optimization.
+
+| Parameter | Value |
+|---|---|
+| Test questions | 30 |
+| Answerable questions | 25 |
+| Unanswerable questions | 5 |
+| Repeated runs per configuration | 5 |
+| Retrieval depth | 5 |
+| Primary metrics | Recall@5, MRR@5 |
+| Supplementary metrics | Retrieval latency, zero-recall rate |
+
+### 12.2. Final Test Results
+
+| Metric | E0 Baseline | E3 Multi-Query | E4 Weighted Reranking |
+|---|---:|---:|---:|
+| Recall@5 | 0.9000 | 0.8200 | 0.9200 |
+| MRR@5 | 0.7600 | 0.6880 | 0.8133 |
+| Recall standard deviation | 0.0000 | 0.0000 | 0.0000 |
+| MRR standard deviation | 0.0000 | 0.0000 | 0.0000 |
+| Mean latency (ms) | 16.57 | 19.02 | 743.12 |
+| Median latency (ms) | 11.58 | 16.19 | 716.43 |
+| P95 latency (ms) | 17.15 | 37.62 | 1358.31 |
+| Zero-recall questions | 2 | 3 | 2 |
+| Retrieval failure rate | 8% | 12% | 8% |
+
+All five repeated runs produced identical retrieval quality metrics for each configuration.
+
+### 12.3. Relative Improvement
+
+| Metric | E3 vs. Baseline | E4 vs. Baseline |
+|---|---:|---:|
+| Recall@5 | -8.89% | +2.22% |
+| MRR@5 | -9.47% | +7.02% |
+| Retrieval failure rate reduction | -50.00% | 0.00% |
+
+E4 achieved the strongest retrieval quality among the configurations evaluated on the held-out test dataset.
+
+However, the magnitude of improvement was substantially smaller than observed during development experiments.
+
+E3 demonstrated a decrease in retrieval quality relative to the original baseline.
+
+### 12.4. Question-Level Error Analysis
+
+| Question ID | Baseline Recall | E4 Recall | Baseline RR | E4 RR |
+|---|---:|---:|---:|---:|
+| Q007 | 1.00 | 1.00 | 0.50 | 1.00 |
+| Q010 | 1.00 | 1.00 | 0.3333 | 1.00 |
+| Q027 | 0.50 | 1.00 | 0.50 | 0.50 |
+| Q028 | 1.00 | 1.00 | 1.00 | 0.50 |
+| Q038 | 1.00 | 1.00 | 0.3333 | 0.50 |
+| Q048 | 1.00 | 1.00 | 0.50 | 1.00 |
+
+Among the 25 answerable test questions:
+
+- Five questions improved in at least one primary metric without deterioration in the other.
+- Nineteen questions remained unchanged.
+- One question demonstrated a decrease in ranking quality.
+
+The improvements were particularly noticeable in questions concerning artificial intelligence regulations and academic assessment procedures.
+
+### 12.5. Development and Test Comparison
+
+| Configuration | Development Recall@5 | Test Recall@5 | Development MRR@5 | Test MRR@5 |
+|---|---:|---:|---:|---:|
+| E0 Baseline | 0.8400 | 0.9000 | 0.7293 | 0.7600 |
+| E3 Multi-Query | 0.9600 | 0.8200 | 0.8933 | 0.6880 |
+| E4 Weighted Reranking | 0.9800 | 0.9200 | 0.9333 | 0.8133 |
+
+The difference between development and test performance suggests that domain-specific query expansion rules may have become overly adapted to development questions.
+
+Weighted cross-encoder reranking partially mitigated this limitation.
+
+The results highlight the importance of held-out evaluation when assessing retrieval improvements.
+
+### 12.6. Computational Trade-Off
+
+The E4 configuration increased mean retrieval latency from 16.57 ms to 743.12 ms on the test dataset.
+
+This represents approximately 44.85 times the baseline retrieval latency.
+
+Although the absolute retrieval latency remains below one second on average, the computational overhead is substantial.
+
+These measurements exclude LLM answer generation and therefore do not represent complete end-to-end response latency.
+
+### 12.7. Acceptance Criteria Assessment
+
+The original success criterion required a relative improvement of at least 30% in one predefined primary metric.
+
+| Metric | Development Improvement | Test Improvement | Target Achieved |
+|---|---:|---:|---|
+| Recall@5 | +16.67% | +2.22% | No |
+| MRR@5 | +27.97% | +7.02% | No |
+
+The predefined improvement threshold was not achieved.
+
+A significant limitation of the original evaluation design was the ceiling effect caused by the strong baseline.
+
+With a test baseline Recall@5 of 0.90, the maximum theoretically possible relative improvement is only 11.11%.
+
+For MRR@5, the maximum theoretically possible improvement is 31.58%, requiring nearly perfect retrieval ranking.
+
+The supplementary retrieval failure rate decreased by 100% on the development dataset but remained unchanged on the test dataset.
+
+These results are reported transparently without modifying the original evaluation dataset or redefining the primary metrics retrospectively.
+
+### 12.8. Reproducibility
+
+The complete test evaluation results are available in:
+
+- `results/baseline_test_k5_results.json`
+- `results/multi_query_test_k5_results.json`
+- `results
 
 
 

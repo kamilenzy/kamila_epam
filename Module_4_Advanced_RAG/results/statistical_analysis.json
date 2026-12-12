@@ -1,0 +1,86 @@
+{
+  "method": "Paired percentile bootstrap",
+  "iterations": 10000,
+  "random_seed": 42,
+  "confidence_level": 0.95,
+  "development": {
+    "Recall@5": {
+      "questions": 25,
+      "baseline_mean": 0.84,
+      "advanced_mean": 0.98,
+      "absolute_improvement": 0.14,
+      "relative_improvement_percent": 16.666666666666668,
+      "absolute_improvement_ci95": [
+        0.020000000000000018,
+        0.28
+      ],
+      "relative_improvement_ci95_percent": [
+        2.1276595744680873,
+        40.00000000000001
+      ],
+      "positive_improvement_supported": true,
+      "improved_questions": 4,
+      "unchanged_questions": 21,
+      "degraded_questions": 0
+    },
+    "MRR@5": {
+      "questions": 25,
+      "baseline_mean": 0.7293333333333334,
+      "advanced_mean": 0.9333333333333333,
+      "absolute_improvement": 0.20399999999999996,
+      "relative_improvement_percent": 27.9707495429616,
+      "absolute_improvement_ci95": [
+        0.051999999999999935,
+        0.3626666666666667
+      ],
+      "relative_improvement_ci95_percent": [
+        6.153846153846154,
+        61.87109783538806
+      ],
+      "positive_improvement_supported": true,
+      "improved_questions": 9,
+      "unchanged_questions": 14,
+      "degraded_questions": 2
+    }
+  },
+  "test": {
+    "Recall@5": {
+      "questions": 25,
+      "baseline_mean": 0.9,
+      "advanced_mean": 0.92,
+      "absolute_improvement": 0.020000000000000018,
+      "relative_improvement_percent": 2.222222222222224,
+      "absolute_improvement_ci95": [
+        0.0,
+        0.06000000000000005
+      ],
+      "relative_improvement_ci95_percent": [
+        0.0,
+        7.317073170731714
+      ],
+      "positive_improvement_supported": false,
+      "improved_questions": 1,
+      "unchanged_questions": 24,
+      "degraded_questions": 0
+    },
+    "MRR@5": {
+      "questions": 25,
+      "baseline_mean": 0.76,
+      "advanced_mean": 0.8133333333333334,
+      "absolute_improvement": 0.053333333333333344,
+      "relative_improvement_percent": 7.017543859649123,
+      "absolute_improvement_ci95": [
+        -0.026666666666666727,
+        0.14
+      ],
+      "relative_improvement_ci95_percent": [
+        -3.4188034188034266,
+        20.72072072072072
+      ],
+      "positive_improvement_supported": false,
+      "improved_questions": 4,
+      "unchanged_questions": 20,
+      "degraded_questions": 1
+    }
+  }
+}
