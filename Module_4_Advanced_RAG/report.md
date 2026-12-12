@@ -6,13 +6,13 @@
 
 
 
-\*\*Author:\*\* Kamila Orynbekova  
+\*\*Author:\*\* Kamila Orynbekova
 
-\*\*Course:\*\* EPAM Generative AI  
+\*\*Course:\*\* EPAM Generative AI
 
-\*\*Module:\*\* Advanced RAG  
+\*\*Module:\*\* Advanced RAG
 
-\*\*Project start date:\*\* December 12, 2026  
+\*\*Project start date:\*\* December 12, 2026
 
 \*\*Status:\*\* In progress
 
@@ -382,7 +382,201 @@ All experimental results will be documented and committed to the project reposit
 
 
 
-Pending.
+\### 10.1. Experimental Setup
+
+
+
+The original RAG implementation from Module 3 was evaluated without modifying its retrieval algorithm.
+
+
+
+The evaluation was conducted using:
+
+
+
+\- 60 annotated questions;
+
+\- 30 development questions;
+
+\- 30 test questions;
+
+\- 50 answerable questions;
+
+\- 10 unanswerable questions;
+
+\- Six question categories;
+
+\- Five repeated runs per dataset split;
+
+\- Fixed retrieval depth of K = 5;
+
+\- 300 retrieval requests in total.
+
+
+
+Unanswerable questions were excluded from Recall@5 and MRR@5 calculations.
+
+
+
+\### 10.2. Baseline Results
+
+
+
+| Metric | Development | Test |
+
+|---|---:|---:|
+
+| Recall@5 | 0.8400 | 0.9000 |
+
+| MRR@5 | 0.7293 | 0.7600 |
+
+| Recall standard deviation | 0.0000 | 0.0000 |
+
+| MRR standard deviation | 0.0000 | 0.0000 |
+
+| Mean retrieval latency (ms) | 17.88 | 16.57 |
+
+| Median retrieval latency (ms) | 12.26 | 11.58 |
+
+| P95 retrieval latency (ms) | 14.86 | 17.15 |
+
+| Zero-recall questions | 3 | 2 |
+
+
+
+The baseline demonstrated consistent retrieval quality across five repeated runs. However, latency varied, including occasional high-latency requests.
+
+
+
+\### 10.3. Development Results by Question Category
+
+
+
+| Category | Recall@5 | MRR@5 |
+
+|---|---:|---:|
+
+| Direct factual | 0.9000 | 1.0000 |
+
+| Paraphrased | 0.4000 | 0.4000 |
+
+| Terminology | 1.0000 | 0.5067 |
+
+| Numerical | 1.0000 | 0.9000 |
+
+| Complex | 0.9000 | 0.8400 |
+
+
+
+\### 10.4. Error Analysis
+
+
+
+The development evaluation revealed several limitations:
+
+
+
+1\. \*\*Semantic retrieval failures:\*\* Three paraphrased questions failed to retrieve any annotated relevant chunks.
+
+2\. \*\*Terminology ranking problems:\*\* Relevant chunks containing academic abbreviations were retrieved but frequently appeared below the first position.
+
+3\. \*\*Incomplete evidence retrieval:\*\* Some questions requiring multiple supporting chunks achieved only partial recall.
+
+4\. \*\*Out-of-scope retrieval:\*\* The retriever returned chunks even for unanswerable questions. This does not establish whether the generation component would correctly refuse to answer.
+
+
+
+\### 10.5. Ceiling Effect
+
+
+
+The baseline already achieved high retrieval quality, particularly in Recall@5.
+
+
+
+The maximum theoretically possible relative improvement is:
+
+
+
+| Metric | Development | Test |
+
+|---|---:|---:|
+
+| Recall@5 | 19.05% | 11.11% |
+
+| MRR@5 | 37.11% | 31.58% |
+
+
+
+Consequently, achieving a 30% relative improvement in Recall@5 is mathematically impossible under the current evaluation protocol.
+
+
+
+MRR@5 remains a feasible improvement target, although achieving the required improvement on the test dataset would require a score of at least 0.9880.
+
+
+
+Both original metrics will be retained to ensure a fair comparison.
+
+
+
+\### 10.6. Proposed Improvements
+
+
+
+Based on development-set error analysis, the following enhancements will be investigated:
+
+
+
+\- Hybrid retrieval combining dense embeddings and BM25 lexical search.
+
+\- Reciprocal Rank Fusion (RRF) for combining retrieval rankings.
+
+\- Cross-encoder reranking for improving the position of relevant chunks.
+
+\- Multi-query retrieval as an optional additional experiment.
+
+
+
+The original baseline implementation, evaluation dataset, and evaluation protocol will remain unchanged.
+
+
+
+Configuration selection will be performed using the development dataset.
+
+
+
+\### 10.7. Evaluation Limitations
+
+
+
+Identical results across repeated runs demonstrate observed repeatability, but do not establish statistical generalizability to unseen questions.
+
+
+
+The evaluation dataset uses AI-assisted relevance annotations that have not undergone independent expert validation.
+
+
+
+Retrieval metrics evaluate evidence retrieval and ranking rather than generated answer correctness.
+
+
+
+\### 10.8. Reproducibility
+
+
+
+Raw baseline evaluation results are stored in:
+
+
+
+\- `results/baseline\_development\_k5\_results.json`
+
+\- `results/baseline\_test\_k5\_results.json`
+
+
+
+These files contain aggregate metrics, category-level results, per-question retrieval results, retrieved chunk identifiers, and latency measurements.
 
 
 
