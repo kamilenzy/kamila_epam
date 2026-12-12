@@ -1499,4 +1499,173 @@ The improvement exceeded the required 30% threshold in every measured run.
 
 Under the high-repetition workload, the latency reduction reached 78.25%.
 
-These findings demonstrate the value of retrieval caching as a practical Advanced RAG optimization for academic advisory systems receiving repeated student questions.
+These findings demonstrate the value of retrieval caching as a practical Advanced RAG optimization for academic advisory cd C:\Users\kamil\Projects\kamila_epam\Module_4_Advanced_RAGsystems receiving repeated student questions.
+
+## 16. Final Conclusions
+
+### 16.1 Summary of Experiments
+
+This project investigated multiple approaches to improving the SDU AI Academic Advisor developed in Module 3.
+
+The experiments addressed three important dimensions of RAG system performance:
+
+- Retrieval quality.
+- Evidence sufficiency and appropriate abstention.
+- Computational efficiency.
+
+The following experiments were conducted:
+
+| Experiment | Approach | Main outcome |
+|---|---|---|
+| E0 | Original dense retrieval | Established the baseline |
+| E1 | Hybrid dense and BM25 retrieval | Improved development retrieval quality |
+| E2 | Cross-encoder reranking | Limited improvement with additional computational overhead |
+| E3 | Domain-aware multi-query retrieval | Improved development performance but degraded held-out test performance |
+| E4 | Weighted multi-query reranking | Best retrieval quality among the evaluated development configurations |
+| E5 | Evidence sufficiency and abstention | Identified a baseline ceiling effect; discontinued after the pilot |
+| E6 | Exact-query LRU retrieval caching | Successfully achieved the predefined performance improvement target |
+
+### 16.2 Retrieval Quality Improvements
+
+The retrieval quality experiments demonstrated that hybrid retrieval, domain-specific query expansion, and weighted reranking can improve retrieval effectiveness.
+
+| Metric | Baseline | E4 Advanced | Relative improvement |
+|---|---:|---:|---:|
+| Development Recall@5 | 0.8400 | 0.9800 | 16.67% |
+| Development MRR@5 | 0.7293 | 0.9333 | 27.97% |
+| Test Recall@5 | 0.9000 | 0.9200 | 2.22% |
+| Test MRR@5 | 0.7600 | 0.8133 | 7.02% |
+
+However, the improvements observed on the development dataset did not fully generalize to the held-out test dataset.
+
+The paired bootstrap analysis supported positive improvements on the development dataset but did not establish statistically reliable improvements on the held-out test dataset.
+
+These findings highlight the importance of independent evaluation, avoiding excessive adaptation to development questions, and reporting unsuccessful experiments transparently.
+
+### 16.3 Computational Efficiency Improvements
+
+Experiment E6 introduced exact-query LRU retrieval caching as a practical optimization that preserves the original retrieval behavior.
+
+The primary workload, W2, was defined before implementation and measurement and contained 50% repeated requests.
+
+| Metric | Baseline | Advanced |
+|---|---:|---:|
+| Mean retrieval latency | 11.023 ms | 5.631 ms |
+| Relative latency reduction | — | 48.92% |
+| Retrieval speedup | 1.00× | 1.96× |
+| Recall@5 | 0.7629 | 0.7629 |
+| MRR@5 | 0.5873 | 0.5873 |
+| Ranking consistency | — | 100% |
+
+All five measured runs exceeded the required 30% improvement threshold, with relative latency reductions ranging from 43.30% to 53.45%.
+
+Across all four workload scenarios, 4,000 retrieval operations were measured. All 2,000 paired comparisons returned identical retrieved chunk IDs and ranking order.
+
+Under the high-repetition workload, retrieval latency decreased by 78.25%.
+
+### 16.4 Final System Implementation
+
+The final Streamlit application provides two selectable retrieval configurations:
+
+- Baseline RAG: original dense retrieval.
+- Advanced RAG: original dense retrieval enhanced with exact-query LRU caching.
+
+The application includes:
+
+- Interactive academic advisory chat.
+- Grounded answer generation using a local Qwen2.5 7B model.
+- Retrieved source excerpts.
+- Citation number validation.
+- Retrieval and generation performance metrics.
+- Live cache hit and miss statistics.
+- Cache hit rate and capacity monitoring.
+- Manual cache invalidation.
+- Retrieval-only testing without LLM generation.
+
+The final application uses the E6 optimization because it achieved the predefined performance target while preserving the original retrieval results.
+
+The experimental retrieval configurations E1–E4 remain available in the repository for further research and evaluation.
+
+### 16.5 Reproducibility Verification
+
+An automated project setup script was implemented to reuse the knowledge base from Module 3 without duplicating PDF documents and vector database files in the repository.
+
+The setup procedure was successfully verified using a freshly cloned copy of the GitHub repository.
+
+| Verification | Result |
+|---|---|
+| Automatic data copying | Passed |
+| Automatic vector database copying | Passed |
+| PDF document count | 8 |
+| JSON chunk count | 353 |
+| Vector database chunk count | 353 |
+| Chunk ID and content consistency | Identical |
+| Cache functional tests | All passed |
+
+An additional functional test performed on the freshly cloned repository produced the following results:
+
+- Cache miss latency: 18.6842 ms.
+- Cache hit latency: 0.0684 ms.
+- Relative latency reduction: 99.63%.
+- Retrieved chunk IDs and content: identical.
+- Mutation isolation: passed.
+- Top-k cache key validation: passed.
+- LRU eviction: passed.
+- Cache invalidation: passed.
+
+This functional test confirms the reproducibility of the caching implementation. It does not replace the primary workload benchmark.
+
+The existing Python virtual environment was reused during the clean repository verification. Therefore, installation of all dependencies from scratch was not independently verified.
+
+### 16.6 Acceptance Criteria
+
+| Requirement | Evidence | Status |
+|---|---|---|
+| Define valuable evaluation metrics | Retrieval quality, abstention, and latency protocols | Achieved |
+| Establish a baseline | E0, E5 baseline pilot, and E6 baseline | Achieved |
+| Implement automated evaluation | Evaluation scripts and benchmark datasets | Achieved |
+| Evaluate different operational conditions | Four caching workload scenarios | Achieved |
+| Implement justified RAG improvements | Experiments E1–E6 | Achieved |
+| Demonstrate at least 30% improvement | E6: 48.92% mean retrieval latency reduction | Achieved |
+| Demonstrate improvement beyond observed fluctuations | All five W2 runs exceeded 30% | Achieved |
+| Document results and limitations | Experimental report and raw JSON results | Achieved |
+| Provide reproducible implementation | Automated setup and clean repository functional verification | Achieved |
+
+### 16.7 Limitations
+
+The following limitations should be considered when interpreting the results:
+
+- Evaluation datasets are relatively small and were prepared with AI assistance without independent expert validation.
+- Development retrieval improvements did not fully generalize to the held-out test dataset.
+- Caching workloads are synthetic and do not represent measured production traffic.
+- Exact-query caching does not benefit differently worded questions automatically.
+- Performance under concurrent requests and frequent cache eviction was not evaluated.
+- Cache invalidation is manual.
+- Citation number validation does not guarantee factual accuracy or semantic grounding.
+- Retrieval latency improvements do not imply equivalent end-to-end RAG response latency improvements.
+- A completely new Python environment installation was not tested.
+
+### 16.8 Future Work
+
+Future improvements may include:
+
+- Semantic caching with appropriate similarity and correctness safeguards.
+- Automatic cache invalidation after knowledge base updates.
+- Evaluation using anonymized real student query distributions.
+- Larger independently annotated evaluation datasets.
+- Improved extraction of regulatory tables and appendices.
+- Semantic citation verification.
+- Concurrent workload and cache capacity stress testing.
+- End-to-end RAG performance optimization.
+
+### 16.9 Overall Conclusion
+
+The Advanced RAG project successfully demonstrated an iterative, evidence-driven approach to system improvement.
+
+Although the retrieval quality experiments did not achieve the required 30% improvement on the held-out test dataset, they provided valuable insights into retrieval behavior, generalization, and computational trade-offs.
+
+The final caching experiment achieved a 48.92% reduction in mean retrieval latency under the predefined primary workload, exceeding the required 30% improvement threshold while preserving retrieval quality and ranking consistency.
+
+The resulting implementation provides a practical and reproducible optimization for academic advisory systems that receive repeated student questions.
+
+The numerical improvement criterion of Module 4 was achieved under the documented experimental conditions.
