@@ -584,6 +584,122 @@ These files contain aggregate metrics, category-level results, per-question retr
 
 
 
+\### 11.1. Experiment E1 — Hybrid Retrieval with Reciprocal Rank Fusion
+
+
+
+\#### Motivation
+
+
+
+The baseline error analysis identified limitations in semantic retrieval, particularly for paraphrased questions, academic terminology, and questions requiring multiple supporting chunks.
+
+
+
+Hybrid retrieval was introduced to combine semantic similarity with lexical matching.
+
+
+
+\#### Implementation
+
+
+
+The advanced retriever was implemented in `src/advanced\_retriever.py`, preserving the original baseline implementation.
+
+
+
+The retrieval architecture combines:
+
+
+
+\- Dense retrieval using all-MiniLM-L6-v2 and ChromaDB;
+
+\- BM25 lexical retrieval using rank-bm25 version 0.2.2;
+
+\- Reciprocal Rank Fusion (RRF).
+
+
+
+Configuration:
+
+
+
+| Parameter | Value |
+
+|---|---|
+
+| Dense candidates | 20 |
+
+| BM25 candidates | 20 |
+
+| RRF constant | 60 |
+
+| Dense weight | 1.0 |
+
+| BM25 weight | 1.0 |
+
+| Final retrieval depth | 5 |
+
+| Original corpus size | 353 chunks |
+
+| BM25 indexed corpus | 342 chunks |
+
+
+
+The BM25 index excludes 11 chunks according to the existing baseline noise-filtering rules.
+
+
+
+Dense retrieval uses the existing query expansion mechanism, while BM25 uses the original question.
+
+
+
+\#### Development Evaluation Results
+
+
+
+| Metric | E0 Baseline | E1 Hybrid | Relative improvement |
+
+|---|---:|---:|---:|
+
+| Recall@5 | 0.8400 | 0.9200 | +9.52% |
+
+| MRR@5 | 0.7293 | 0.8000 | +9.69% |
+
+| Zero-recall questions | 3 | 2 | 33.33% reduction |
+
+
+
+\#### Error Analysis
+
+
+
+Hybrid retrieval improved evidence retrieval for questions Q005, Q015, and Q044.
+
+
+
+Ranking improvements were observed for Q023, Q025, Q035, and Q043.
+
+
+
+However, Q011 and Q012 remained unresolved, and the reciprocal rank of Q024 decreased.
+
+
+
+\#### Conclusion
+
+
+
+Hybrid retrieval improved both predefined quality metrics. However, the improvement remains below the required 30% threshold.
+
+
+
+The next experiment will investigate cross-encoder reranking to improve candidate relevance estimation and ranking.
+
+
+
+The test dataset was not used to select or optimize the hybrid retrieval configuration.
+
 Pending.
 
 
