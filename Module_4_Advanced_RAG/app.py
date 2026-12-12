@@ -1,4 +1,5 @@
 import sys
+import time
 from pathlib import Path
 
 import streamlit as st
@@ -7,6 +8,7 @@ BASE_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE_DIR / "src"))
 
 from rag_pipeline import RAGPipeline
+from cached_retriever import CachedRetriever
 
 
 st.set_page_config(
@@ -15,15 +17,21 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
-@st.cache_resource
-def load_pipeline():
-    return RAGPipeline()
+mode = st.sidebar.radio("Retrieval mode", ["Baseline RAG", "Advanced RAG"], index=1)
 
+# Keep each session's cache separate from other users.
+if "pipelines" not in st.session_state:
+    st.session_state.pipelines = {}
 
 with st.spinner("Initializing SDU AI Academic Advisor..."):
-    pipeline = load_pipeline()
+    if mode not in st.session_state.pipelines:
+        st.session_state.pipelines[mode] = (
+            RAGPipeline(retriever=CachedRetriever(cache_size=128))
+            if mode == "Advanced RAG" else RAGPipeline()
+        )
+    pipeline = st.session_state.pipelines[mode]
 
-st.title("🎓 SDU AI Academic Advisor")
+st.title("SDU AI Academic Advisor")
 
 st.caption(
     "Your intelligent guide to SDU University regulations"
@@ -38,7 +46,48 @@ st.divider()
 
 with st.sidebar:
     st.header("About the System")
-    if st.button("🗑️ Clear Chat", use_container_width=True):
+    if mode == "Advanced RAG":
+        st.markdown("### Retrieval Cache")
+        if st.button("Clear Retrieval Cache"):
+            pipeline.retriever.clear_cache()
+            st.session_state.pop("retrieval_demo", None)
+        cache = pipeline.retriever.get_cache_statistics()
+        st.metric("Cache Hits", cache["hits"])
+        st.metric("Cache Misses", cache["misses"])
+        st.metric("Hit Rate", f"{cache['hit_rate']:.1%}")
+        st.caption(f"Entries: {cache['current_size']} / {cache['capacity']}")
+    st.divider()
+    demo_question = st.text_input("Retrieval-only test", "What is an FX grade?")
+    if st.button("Run Retrieval Test"):
+        if demo_question.strip():
+            try:
+                k = pipeline.select_top_k(demo_question)
+                before = (pipeline.retriever.get_cache_statistics()["hits"]
+                          if mode == "Advanced RAG" else 0)
+                start = time.perf_counter_ns()
+                chunks = pipeline.retriever.retrieve(demo_question, top_k=k)
+                elapsed = (time.perf_counter_ns() - start) / 1_000_000
+                hit = (mode == "Advanced RAG" and
+                       pipeline.retriever.get_cache_statistics()["hits"] > before)
+                st.session_state.retrieval_demo = {
+                    "mode": mode, "ms": elapsed, "hit": hit,
+                    "ids": [c["chunk_id"] for c in chunks]
+                }
+                st.rerun()
+            except Exception as error:
+                st.error(str(error))
+        else:
+            st.warning("Enter a question.")
+    demo = st.session_state.get("retrieval_demo")
+    if demo and demo["mode"] == mode:
+        st.metric("Last retrieval test", f"{demo['ms']:.4f} ms")
+        st.caption("Cache hit" if demo["hit"] else
+                   "Cache miss" if mode == "Advanced RAG" else "Uncached retrieval")
+        with st.expander("Retrieved chunk IDs"):
+            st.write(demo["ids"])
+    st.caption("Retrieval-only test does not call the LLM.")
+
+    if st.button("Clear Chat", use_container_width=True):
         st.session_state.messages = []
         st.rerun()
 
@@ -74,11 +123,12 @@ with st.sidebar:
 
 def display_performance(result):
     with st.expander("Performance Metrics"):
+        st.caption(result.get("retrieval_mode", "Baseline RAG"))
         col1, col2, col3 = st.columns(3)
 
         col1.metric(
             "Retrieval Time",
-            f"{result['retrieval_time']:.2f} s"
+            f"{result['retrieval_time'] * 1000:.4f} ms"
         )
 
         col2.metric(
@@ -187,24 +237,24 @@ if not st.session_state.messages:
 
     with col1:
         st.info(
-            "📚 **Academic Policies**\n\n"
+            "**Academic Policies**\n\n"
             "What happens if I receive an FX grade?"
         )
 
         st.info(
-            "🎓 **Credit System**\n\n"
+            "**Credit System**\n\n"
             "What is the difference between "
             "a Major and a Minor?"
         )
 
     with col2:
         st.info(
-            "📝 **Examination Rules**\n\n"
+            "**Examination Rules**\n\n"
             "What happens if I am late for an exam?"
         )
 
         st.info(
-            "🤖 **Artificial Intelligence**\n\n"
+            "**Artificial Intelligence**\n\n"
             "Can I use ChatGPT for my assignments?"
         )
 
@@ -213,7 +263,7 @@ if not st.session_state.messages:
         "regulations. Always verify important information "
         "against the original documents."
     )
-    
+
 question = st.chat_input(
     "Ask a question about SDU regulations..."
 )
@@ -234,6 +284,7 @@ if question:
             ):
                 result = pipeline.ask(question)
 
+            result["retrieval_mode"] = mode
             st.markdown(result["answer"])
             display_sources(result)
             display_citation_validation(result)
@@ -246,6 +297,7 @@ if question:
                 "total_time": result["total_time"],
                 "result": result
             })
+            st.rerun()
 
         except Exception as error:
             st.error(f"An error occurred: {error}")

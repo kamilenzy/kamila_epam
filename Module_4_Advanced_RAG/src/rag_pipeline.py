@@ -1,4 +1,3 @@
-
 import time
 
 from retriever import Retriever
@@ -64,9 +63,9 @@ not official administrative decisions.
 
 class RAGPipeline:
 
-    def __init__(self, top_k=5):
+    def __init__(self, top_k=5, retriever=None):
 
-        self.retriever = Retriever()
+        self.retriever = retriever if retriever is not None else Retriever()
         self.llm_client = LLMClient()
         self.top_k = top_k
         self.citation_validator = CitationValidator()
@@ -99,7 +98,7 @@ class RAGPipeline:
 
         return "\n\n---\n\n".join(context_parts)
 
-    
+
     def build_prompt(self, question, context):
         return (
             f"Retrieved regulations:\n"
@@ -128,7 +127,7 @@ class RAGPipeline:
         chunks = self.retriever.retrieve(
             question, top_k=selected_top_k
         )
-        
+
         print(f"Adaptive Top-K: {selected_top_k}")
 
         retrieval_time = time.perf_counter() - start_time
