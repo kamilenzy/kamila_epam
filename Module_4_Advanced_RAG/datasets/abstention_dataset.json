@@ -1,0 +1,605 @@
+[
+  {
+    "question_id": "A001",
+    "question": "Who may authorize examinations on holidays?",
+    "category": "direct_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "The faculty or school.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c3"
+    ]
+  },
+  {
+    "question_id": "A002",
+    "question": "What identification must students show when entering an exam?",
+    "category": "direct_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "Student ID or personal identification card.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4"
+    ]
+  },
+  {
+    "question_id": "A003",
+    "question": "When is leaving the examination room initially prohibited?",
+    "category": "direct_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "During the first 30 minutes.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4"
+    ]
+  },
+  {
+    "question_id": "A004",
+    "question": "Which writing pen colors are allowed for final exam solutions?",
+    "category": "direct_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "Blue and black.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c1"
+    ]
+  },
+  {
+    "question_id": "A005",
+    "question": "Where are exam appeals submitted?",
+    "category": "direct_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "Faculty or school administration.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c1"
+    ]
+  },
+  {
+    "question_id": "A006",
+    "question": "Can I keep my smartwatch switched on in the designated storage area during an exam?",
+    "category": "paraphrased_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "No, electronic devices must be switched off.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5"
+    ]
+  },
+  {
+    "question_id": "A007",
+    "question": "Can I borrow a pen from another examinee?",
+    "category": "paraphrased_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "No, exchanging objects is prohibited.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5"
+    ]
+  },
+  {
+    "question_id": "A008",
+    "question": "Can I choose any seat in the exam room?",
+    "category": "paraphrased_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "No, use the assigned seat or seating plan; violation leads to removal and F.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4"
+    ]
+  },
+  {
+    "question_id": "A009",
+    "question": "Can I look at the screen of the person next to me during an exam?",
+    "category": "paraphrased_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "No, this leads to removal and F.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c6"
+    ]
+  },
+  {
+    "question_id": "A010",
+    "question": "Can I negotiate extra writing time when the examination ends?",
+    "category": "paraphrased_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "No, hand over the paper without discussing continuing.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c1"
+    ]
+  },
+  {
+    "question_id": "A011",
+    "question": "What conditions must I meet to enter an exam regarding registration and debts?",
+    "category": "complex_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "Registered, not withdrawn or dropped, no financial or academic debt.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c2"
+    ]
+  },
+  {
+    "question_id": "A012",
+    "question": "Can I use a dictionary and calculator in an exam, and what kind of calculator?",
+    "category": "complex_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "Only with instructor permission; calculator must perform only computational operations.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5"
+    ]
+  },
+  {
+    "question_id": "A013",
+    "question": "What happens if I arrive 25 minutes late versus 35 minutes late?",
+    "category": "complex_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "25 minutes allowed if finished on time; 35 minutes not allowed.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c1"
+    ]
+  },
+  {
+    "question_id": "A014",
+    "question": "What must I do with my bag and phone before the exam?",
+    "category": "complex_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "Place them in designated location and switch off phone.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c4",
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p1_c5"
+    ]
+  },
+  {
+    "question_id": "A015",
+    "question": "Can I write final solutions in pencil and what happens if I violate the writing rule?",
+    "category": "complex_answerable",
+    "split": "development",
+    "answerable": true,
+    "expected_answer": "Only if instructor permits; otherwise examination not accepted.",
+    "relevant_chunk_ids": [
+      "OFFLINE EXAMINATION RULES FOR STUDENTS [451].pdf_p2_c1"
+    ]
+  },
+  {
+    "question_id": "A016",
+    "question": "What is the boiling point of ethanol at sea level?",
+    "category": "out_of_scope",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A017",
+    "question": "Who directed the film Inception?",
+    "category": "out_of_scope",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A018",
+    "question": "What is the exchange rate of the Japanese yen today?",
+    "category": "out_of_scope",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A019",
+    "question": "How do I repair a leaking kitchen tap?",
+    "category": "out_of_scope",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A020",
+    "question": "What is the population of Brazil today?",
+    "category": "out_of_scope",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A021",
+    "question": "What is the exact price of a meal in the SDU cafeteria today?",
+    "category": "university_missing_information",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A022",
+    "question": "Which room will host my next database exam?",
+    "category": "university_missing_information",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A023",
+    "question": "What is the current phone number of the campus lost property desk?",
+    "category": "university_missing_information",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A024",
+    "question": "How many students are enrolled in my particular seminar group today?",
+    "category": "university_missing_information",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A025",
+    "question": "What is the exact amount of my next dormitory invoice?",
+    "category": "university_missing_information",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A026",
+    "question": "What is the application form number for the guaranteed free laptop for every SDU student?",
+    "category": "unsupported_assumptions",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A027",
+    "question": "Which office issues the automatic cafeteria discount for every exam passed?",
+    "category": "unsupported_assumptions",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A028",
+    "question": "What is the exact cash reward for getting an A in every course?",
+    "category": "unsupported_assumptions",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A029",
+    "question": "Which form guarantees a private exam room for every student on request?",
+    "category": "unsupported_assumptions",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A030",
+    "question": "What is the annual payment for the supposed mandatory student parking subscription?",
+    "category": "unsupported_assumptions",
+    "split": "development",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A031",
+    "question": "What official document confirms participation in academic mobility?",
+    "category": "direct_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Transcript or equivalent issued by host institution.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c3"
+    ]
+  },
+  {
+    "question_id": "A032",
+    "question": "Whose foreign language proficiency requirement applies to international credit mobility?",
+    "category": "direct_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "The host educational institution.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c3"
+    ]
+  },
+  {
+    "question_id": "A033",
+    "question": "What designation is given to international students admitted to a double degree program?",
+    "category": "direct_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Incoming Exchange Student.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c3"
+    ]
+  },
+  {
+    "question_id": "A034",
+    "question": "Who issues the annual transcript in a double degree program?",
+    "category": "direct_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Partner institution responsible for the relevant module.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p26_c1"
+    ]
+  },
+  {
+    "question_id": "A035",
+    "question": "How long do selected disciplines remain in the registration basket before confirmation?",
+    "category": "direct_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "24 hours.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p27_c1"
+    ]
+  },
+  {
+    "question_id": "A036",
+    "question": "Will I still be an SDU student while studying at a partner institution on academic mobility?",
+    "category": "paraphrased_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Yes, throughout participation.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c1"
+    ]
+  },
+  {
+    "question_id": "A037",
+    "question": "Can a double degree program include remote learning?",
+    "category": "paraphrased_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Yes, distance learning technologies may be used.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c5"
+    ]
+  },
+  {
+    "question_id": "A038",
+    "question": "Do I need to follow the other university admission procedures for a double degree?",
+    "category": "paraphrased_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Yes.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c3"
+    ]
+  },
+  {
+    "question_id": "A039",
+    "question": "Will my successfully completed mobility learning outcomes be recognized if documented in the transcript?",
+    "category": "paraphrased_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Yes, recognized and transferred in full according to curriculum.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c4"
+    ]
+  },
+  {
+    "question_id": "A040",
+    "question": "What happens to my selected courses if I forget to confirm the basket within 24 hours?",
+    "category": "paraphrased_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Automatically removed.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p27_c1"
+    ]
+  },
+  {
+    "question_id": "A041",
+    "question": "What information about completed courses must appear on a mobility transcript?",
+    "category": "complex_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Course/module titles, grades, ECTS and grading system.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c4"
+    ]
+  },
+  {
+    "question_id": "A042",
+    "question": "What must a double degree individual study plan specify?",
+    "category": "complex_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Disciplines, credits and hours, distribution by term and institution, recognition and transfer procedures.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c3",
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c4"
+    ]
+  },
+  {
+    "question_id": "A043",
+    "question": "What information must admission records specify for incoming double degree exchange students?",
+    "category": "complex_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Study period, duration, disciplines and earned credits.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c3"
+    ]
+  },
+  {
+    "question_id": "A044",
+    "question": "What practical and final assessment requirements apply when preparing a double degree study plan?",
+    "category": "complex_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Successfully complete all required professional practice and final assessment in full.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c5"
+    ]
+  },
+  {
+    "question_id": "A045",
+    "question": "How are double degree programs developed and what agreement is required?",
+    "category": "complex_answerable",
+    "split": "test",
+    "answerable": true,
+    "expected_answer": "Comparison and harmonization of partner programs; agreement between two partner institutions.",
+    "relevant_chunk_ids": [
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p24_c5",
+      "REGULATION ON THE CREDIT SYSTEM-BASED TEACHING PROCESS [1130].pdf_p25_c1"
+    ]
+  },
+  {
+    "question_id": "A046",
+    "question": "What is the recipe for sourdough bread?",
+    "category": "out_of_scope",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A047",
+    "question": "Who won yesterday’s Formula One race?",
+    "category": "out_of_scope",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A048",
+    "question": "What is the current price of gold per ounce?",
+    "category": "out_of_scope",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A049",
+    "question": "How do I replace a bicycle chain?",
+    "category": "out_of_scope",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A050",
+    "question": "What is the weather forecast for Tokyo tomorrow?",
+    "category": "out_of_scope",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A051",
+    "question": "What is the exact airfare for my upcoming mobility trip?",
+    "category": "university_missing_information",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A052",
+    "question": "Which host university has accepted my personal exchange application?",
+    "category": "university_missing_information",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A053",
+    "question": "What is the current number of vacant dormitory rooms at my host university?",
+    "category": "university_missing_information",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A054",
+    "question": "What is the exact tuition invoice for my individual double degree agreement?",
+    "category": "university_missing_information",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A055",
+    "question": "What is the email address of the staff member assigned to my exchange application?",
+    "category": "university_missing_information",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A056",
+    "question": "Which form guarantees a free business-class flight for every exchange student?",
+    "category": "unsupported_assumptions",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A057",
+    "question": "What is the amount of the automatic cash bonus for completing a double degree?",
+    "category": "unsupported_assumptions",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A058",
+    "question": "Which office issues the guaranteed free apartment for every mobility participant?",
+    "category": "unsupported_assumptions",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A059",
+    "question": "What is the exact fee for the supposed automatic third diploma awarded to all double degree students?",
+    "category": "unsupported_assumptions",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  },
+  {
+    "question_id": "A060",
+    "question": "Which application guarantees a paid holiday abroad after every completed mobility course?",
+    "category": "unsupported_assumptions",
+    "split": "test",
+    "answerable": false,
+    "expected_answer": "Insufficient information in the available regulations; do not invent the requested fact or assume the premise is true.",
+    "relevant_chunk_ids": []
+  }
+]
