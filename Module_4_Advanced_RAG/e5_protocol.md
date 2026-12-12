@@ -260,3 +260,20 @@ The experiment is expected to provide insights into:
 
 Achievement of the target improvement is not assumed in advance.
 
+## 11. Response Classification Procedure
+
+A deterministic pattern-based response classifier is used to identify explicit statements of insufficient information in generated answers.
+
+The same classifier is applied to both baseline and advanced configurations.
+
+Negative regulatory answers are not automatically classified as abstentions.
+
+Complete generated answers, matched classification patterns, retrieved evidence, and response latency are stored for subsequent inspection.
+
+Mixed responses containing both substantive answers and statements of insufficient information require manual review. Classification corrections must follow the same rules for both configurations and be documented transparently.
+
+Technical failures and empty model responses are not counted as abstentions.
+
+The automated classification results are considered preliminary until response-level validation is completed.
+
+An initial single-run development evaluation will be conducted as a pilot before the planned five-run evaluation. Pilot results will be retained separately if the evaluation procedure is subsequently modified.
