@@ -17,3 +17,6 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+# Local knowledge base copied from Module 3
+/data/
+/chroma_db/
