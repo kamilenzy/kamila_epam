@@ -1,0 +1,5 @@
+condition,wall_seconds,status,complete,mock_or_live_mcp_tool_invocations,agent_seconds,cache_events,retry_attempts,identifiers_match_miss
+miss,4.070163499796763,success,True,1,"{""News Agent"": 4.066717599984258}","[{""status"": ""miss"", ""age_seconds"": null, ""retrieved_at"": null}, {""status"": ""miss"", ""age_seconds"": null, ""retrieved_at"": ""2026-12-19T15:39:37.342963+00:00""}]",0,True
+hit,0.004164600046351552,success,True,0,"{""News Agent"": 0.0014706000220030546}","[{""status"": ""hit"", ""age_seconds"": 0.0, ""retrieved_at"": ""2026-12-19T15:39:37.342963+00:00""}]",0,True
+refresh,4.3499433000106364,success,True,1,"{""News Agent"": 4.3466848998796195}","[{""status"": ""bypassed"", ""age_seconds"": null, ""retrieved_at"": null}, {""status"": ""miss"", ""age_seconds"": null, ""retrieved_at"": ""2026-12-19T15:39:41.649377+00:00""}]",0,True
+expired,3.8831786001101136,success,True,1,"{""News Agent"": 3.8788746998179704}","[{""status"": ""expired"", ""age_seconds"": 121.0, ""retrieved_at"": ""2026-12-19T15:39:41.649377+00:00""}, {""status"": ""miss"", ""age_seconds"": null, ""retrieved_at"": ""2026-12-19T15:39:45.565477+00:00""}]",0,True

@@ -1,0 +1,13 @@
+{
+  "offline_parallel_mean_seconds": 0.06312756997067481,
+  "offline_sequential_mean_seconds": 0.10926796996500343,
+  "offline_mean_paired_speedup": 1.740289312781248,
+  "offline_mean_paired_latency_reduction_percent": 42.10331640284678,
+  "memory_turns_passed": 12,
+  "memory_turns_total": 12,
+  "memory_scenarios_passed": 8,
+  "memory_scenarios_total": 8,
+  "fault_scenarios_handled": 8,
+  "fault_scenarios_total": 8,
+  "transient_recovery_rate": 1.0
+}

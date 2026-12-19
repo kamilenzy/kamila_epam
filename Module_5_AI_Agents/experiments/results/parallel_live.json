@@ -1,0 +1,154 @@
+[
+  {
+    "pair": 1,
+    "order": 1,
+    "strategy": "parallel",
+    "wall_seconds": 5.034494000021368,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 2,
+    "agent_seconds": {
+      "Weather Agent": 4.010625900002196,
+      "News Agent": 5.005011900095269
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:39:12.043340+00:00"
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:39:12.920283+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "paired_speedup": 1.5645230285116998,
+    "paired_latency_reduction_percent": 36.082756100350885
+  },
+  {
+    "pair": 1,
+    "order": 2,
+    "strategy": "sequential",
+    "wall_seconds": 7.876581799937412,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 2,
+    "agent_seconds": {
+      "Weather Agent": 3.519944600062445,
+      "News Agent": 4.103139700135216
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:39:16.688631+00:00"
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:39:20.823894+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "paired_speedup": 1.5645230285116998,
+    "paired_latency_reduction_percent": 36.082756100350885
+  },
+  {
+    "pair": 2,
+    "order": 1,
+    "strategy": "sequential",
+    "wall_seconds": 7.9602173999883235,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 2,
+    "agent_seconds": {
+      "Weather Agent": 3.515079699922353,
+      "News Agent": 4.205955000128597
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:39:24.568102+00:00"
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:39:28.785353+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "paired_speedup": 1.784904399406497,
+    "paired_latency_reduction_percent": 43.97459044122966
+  },
+  {
+    "pair": 2,
+    "order": 2,
+    "strategy": "parallel",
+    "wall_seconds": 4.459744400111958,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 2,
+    "agent_seconds": {
+      "Weather Agent": 4.035376500105485,
+      "News Agent": 4.454139099922031
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:39:33.050247+00:00"
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:39:33.274618+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "paired_speedup": 1.784904399406497,
+    "paired_latency_reduction_percent": 43.97459044122966
+  }
+]

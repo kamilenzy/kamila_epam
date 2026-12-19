@@ -1,0 +1,204 @@
+[
+  {
+    "scenario": "transient",
+    "expected_status": "success",
+    "handled_as_expected": true,
+    "provider_attempts": 2,
+    "wall_seconds": 0.0028385999612510204,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 2,
+    "agent_seconds": {
+      "News Agent": 0.0011197999119758606
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:08.845454+00:00"
+      }
+    ],
+    "retry_attempts": 1
+  },
+  {
+    "scenario": "permanent",
+    "expected_status": "error",
+    "handled_as_expected": true,
+    "provider_attempts": 1,
+    "wall_seconds": 0.0021697001066058874,
+    "status": "error",
+    "complete": false,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 0.0008948000613600016
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "exhaustion",
+    "expected_status": "error",
+    "handled_as_expected": true,
+    "provider_attempts": 2,
+    "wall_seconds": 0.0025868997909128666,
+    "status": "error",
+    "complete": false,
+    "mock_or_live_mcp_tool_invocations": 2,
+    "agent_seconds": {
+      "News Agent": 0.0011680999305099249
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      }
+    ],
+    "retry_attempts": 1
+  },
+  {
+    "scenario": "timeout",
+    "expected_status": "error",
+    "handled_as_expected": true,
+    "provider_attempts": 1,
+    "wall_seconds": 0.11633469979278743,
+    "status": "error",
+    "complete": false,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 0.11331180017441511
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "malformed",
+    "expected_status": "error",
+    "handled_as_expected": true,
+    "provider_attempts": 1,
+    "wall_seconds": 0.007875400129705667,
+    "status": "error",
+    "complete": false,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 0.003267299849539995
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "unavailable",
+    "expected_status": "error",
+    "handled_as_expected": true,
+    "provider_attempts": 2,
+    "wall_seconds": 0.009768199874088168,
+    "status": "error",
+    "complete": false,
+    "mock_or_live_mcp_tool_invocations": 2,
+    "agent_seconds": {
+      "News Agent": 0.004141799872741103
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      }
+    ],
+    "retry_attempts": 1
+  },
+  {
+    "scenario": "partial_success",
+    "expected_status": "partial_success",
+    "handled_as_expected": true,
+    "wall_seconds": 0.01450930000282824,
+    "status": "partial_success",
+    "complete": false,
+    "mock_or_live_mcp_tool_invocations": 2,
+    "agent_seconds": {
+      "Weather Agent": 0.0033295999746769667,
+      "News Agent": 0.0035094001796096563
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:08.992177+00:00"
+      },
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "cache_expiration",
+    "expected_status": "success",
+    "handled_as_expected": true,
+    "condition": "expired",
+    "wall_seconds": 0.025832900078967214,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 0.017149100080132484
+    },
+    "cache_events": [
+      {
+        "status": "expired",
+        "outcome": "expired",
+        "age_seconds": 121.0,
+        "retrieved_at": "2026-12-19T15:46:09.049858+00:00"
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:09.074468+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "identifiers_match_miss": true,
+    "article_metadata_matches_miss": true
+  }
+]

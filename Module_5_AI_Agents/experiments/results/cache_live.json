@@ -1,0 +1,93 @@
+[
+  {
+    "condition": "miss",
+    "wall_seconds": 4.070163499796763,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 4.066717599984258
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:39:37.342963+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "identifiers_match_miss": true
+  },
+  {
+    "condition": "hit",
+    "wall_seconds": 0.004164600046351552,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 0,
+    "agent_seconds": {
+      "News Agent": 0.0014706000220030546
+    },
+    "cache_events": [
+      {
+        "status": "hit",
+        "age_seconds": 0.0,
+        "retrieved_at": "2026-12-19T15:39:37.342963+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "identifiers_match_miss": true
+  },
+  {
+    "condition": "refresh",
+    "wall_seconds": 4.3499433000106364,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 4.3466848998796195
+    },
+    "cache_events": [
+      {
+        "status": "bypassed",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:39:41.649377+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "identifiers_match_miss": true
+  },
+  {
+    "condition": "expired",
+    "wall_seconds": 3.8831786001101136,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 3.8788746998179704
+    },
+    "cache_events": [
+      {
+        "status": "expired",
+        "age_seconds": 121.0,
+        "retrieved_at": "2026-12-19T15:39:41.649377+00:00"
+      },
+      {
+        "status": "miss",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:39:45.565477+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "identifiers_match_miss": true
+  }
+]

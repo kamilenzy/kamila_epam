@@ -1,0 +1,115 @@
+{
+  "sample_count": 70,
+  "intent_accuracy": 0.9714285714285714,
+  "routing_accuracy": 1.0,
+  "macro_f1": 0.9413265306122449,
+  "per_class": {
+    "both": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 7
+    },
+    "clarification": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    },
+    "greeting": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "support": 4
+    },
+    "help": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "support": 4
+    },
+    "news": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 24
+    },
+    "unsupported": {
+      "precision": 0.7777777777777778,
+      "recall": 1.0,
+      "f1": 0.8750000000000001,
+      "support": 7
+    },
+    "weather": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 20
+    }
+  },
+  "confusion_matrix": {
+    "both": {
+      "both": 7,
+      "clarification": 0,
+      "greeting": 0,
+      "help": 0,
+      "news": 0,
+      "unsupported": 0,
+      "weather": 0
+    },
+    "clarification": {
+      "both": 0,
+      "clarification": 4,
+      "greeting": 0,
+      "help": 0,
+      "news": 0,
+      "unsupported": 0,
+      "weather": 0
+    },
+    "greeting": {
+      "both": 0,
+      "clarification": 0,
+      "greeting": 3,
+      "help": 0,
+      "news": 0,
+      "unsupported": 1,
+      "weather": 0
+    },
+    "help": {
+      "both": 0,
+      "clarification": 0,
+      "greeting": 0,
+      "help": 3,
+      "news": 0,
+      "unsupported": 1,
+      "weather": 0
+    },
+    "news": {
+      "both": 0,
+      "clarification": 0,
+      "greeting": 0,
+      "help": 0,
+      "news": 24,
+      "unsupported": 0,
+      "weather": 0
+    },
+    "unsupported": {
+      "both": 0,
+      "clarification": 0,
+      "greeting": 0,
+      "help": 0,
+      "news": 0,
+      "unsupported": 7,
+      "weather": 0
+    },
+    "weather": {
+      "both": 0,
+      "clarification": 0,
+      "greeting": 0,
+      "help": 0,
+      "news": 0,
+      "unsupported": 0,
+      "weather": 20
+    }
+  }
+}

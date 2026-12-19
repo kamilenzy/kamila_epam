@@ -1,0 +1,353 @@
+[
+  {
+    "scenario": "location_inheritance",
+    "turn": 1,
+    "query": "Weather in Almaty",
+    "passed": true,
+    "wall_seconds": 0.01011350005865097,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 2,
+    "agent_seconds": {
+      "Weather Agent": 0.005599500145763159
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:08.728641+00:00"
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "location_inheritance",
+    "turn": 2,
+    "query": "And tomorrow?",
+    "passed": true,
+    "wall_seconds": 0.008125900058075786,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 0,
+    "agent_seconds": {
+      "Weather Agent": 0.003363099880516529
+    },
+    "cache_events": [
+      {
+        "status": "hit",
+        "outcome": "hit",
+        "age_seconds": 0.0,
+        "retrieved_at": "2026-12-19T15:46:08.728641+00:00"
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "location_change",
+    "turn": 1,
+    "query": "Weather in Almaty",
+    "passed": true,
+    "wall_seconds": 0.008112299954518676,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 0,
+    "agent_seconds": {
+      "Weather Agent": 0.003167100017890334
+    },
+    "cache_events": [
+      {
+        "status": "hit",
+        "outcome": "hit",
+        "age_seconds": 0.01600000006146729,
+        "retrieved_at": "2026-12-19T15:46:08.727643+00:00"
+      },
+      {
+        "status": "hit",
+        "outcome": "hit",
+        "age_seconds": 0.01600000006146729,
+        "retrieved_at": "2026-12-19T15:46:08.728641+00:00"
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "location_change",
+    "turn": 2,
+    "query": "What about London?",
+    "passed": true,
+    "wall_seconds": 0.008548100013285875,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "Weather Agent": 0.0038748998194932938
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "hit",
+        "outcome": "hit",
+        "age_seconds": 0.030999999959021807,
+        "retrieved_at": "2026-12-19T15:46:08.728641+00:00"
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "news_inheritance",
+    "turn": 1,
+    "query": "Show me news about AI",
+    "passed": true,
+    "wall_seconds": 0.007926400052383542,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 0.0030932000372558832
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:08.761671+00:00"
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "news_inheritance",
+    "turn": 2,
+    "query": "Give me five more",
+    "passed": true,
+    "wall_seconds": 0.011558899888768792,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 0.004074599826708436
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:08.771569+00:00"
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "category_change",
+    "turn": 1,
+    "query": "Show me technology news",
+    "passed": true,
+    "wall_seconds": 0.00757379992865026,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 0.0030314999166876078
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:08.781545+00:00"
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "category_change",
+    "turn": 2,
+    "query": "What about business?",
+    "passed": true,
+    "wall_seconds": 0.009488900192081928,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 0.003406199859455228
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:08.789483+00:00"
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "combined",
+    "turn": 1,
+    "query": "Weather in Almaty and latest news about AI",
+    "passed": true,
+    "wall_seconds": 0.011832699878141284,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 0,
+    "agent_seconds": {
+      "Weather Agent": 0.003120700130239129,
+      "News Agent": 0.002673499984666705
+    },
+    "cache_events": [
+      {
+        "status": "hit",
+        "outcome": "hit",
+        "age_seconds": 0.06200000015087426,
+        "retrieved_at": "2026-12-19T15:46:08.727643+00:00"
+      },
+      {
+        "status": "hit",
+        "outcome": "hit",
+        "age_seconds": 0.0779999999795109,
+        "retrieved_at": "2026-12-19T15:46:08.728641+00:00"
+      },
+      {
+        "status": "hit",
+        "outcome": "hit",
+        "age_seconds": 0.0470000000204891,
+        "retrieved_at": "2026-12-19T15:46:08.761671+00:00"
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "combined",
+    "turn": 2,
+    "query": "And tomorrow?",
+    "passed": true,
+    "wall_seconds": 0.00625990005210042,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 0,
+    "agent_seconds": {
+      "Weather Agent": 0.0021527002099901438
+    },
+    "cache_events": [
+      {
+        "status": "hit",
+        "outcome": "hit",
+        "age_seconds": 0.0779999999795109,
+        "retrieved_at": "2026-12-19T15:46:08.728641+00:00"
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "clarification_resume",
+    "turn": 1,
+    "passed": true,
+    "wall_seconds": 0.004099800018593669,
+    "status": "clarification_required",
+    "complete": false,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "Weather Agent": 0.0015968000516295433
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "clarification_resume",
+    "turn": 2,
+    "passed": true,
+    "wall_seconds": 0.004514600150287151,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "Weather Agent": 0.0013290999922901392
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:08.820520+00:00"
+      }
+    ],
+    "retry_attempts": 0
+  },
+  {
+    "scenario": "reset",
+    "turn": 0,
+    "passed": true
+  },
+  {
+    "scenario": "session_isolation",
+    "turn": 0,
+    "passed": true
+  }
+]

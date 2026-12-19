@@ -1,0 +1,104 @@
+[
+  {
+    "condition": "miss",
+    "wall_seconds": 0.026357899885624647,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 0.021133200032636523
+    },
+    "cache_events": [
+      {
+        "status": "miss",
+        "outcome": "miss",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:08.636656+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "identifiers_match_miss": true,
+    "article_metadata_matches_miss": true
+  },
+  {
+    "condition": "hit",
+    "wall_seconds": 0.012395699974149466,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 0,
+    "agent_seconds": {
+      "News Agent": 0.004116300027817488
+    },
+    "cache_events": [
+      {
+        "status": "hit",
+        "outcome": "hit",
+        "age_seconds": 0.0,
+        "retrieved_at": "2026-12-19T15:46:08.636656+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "identifiers_match_miss": true,
+    "article_metadata_matches_miss": true
+  },
+  {
+    "condition": "refresh",
+    "wall_seconds": 0.036446799989789724,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 0.029099500039592385
+    },
+    "cache_events": [
+      {
+        "status": "bypassed",
+        "outcome": "bypassed",
+        "age_seconds": null,
+        "retrieved_at": null
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:08.684523+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "identifiers_match_miss": true,
+    "article_metadata_matches_miss": true
+  },
+  {
+    "condition": "expired",
+    "wall_seconds": 0.03145170002244413,
+    "status": "success",
+    "complete": true,
+    "mock_or_live_mcp_tool_invocations": 1,
+    "agent_seconds": {
+      "News Agent": 0.02312279981561005
+    },
+    "cache_events": [
+      {
+        "status": "expired",
+        "outcome": "expired",
+        "age_seconds": 121.0,
+        "retrieved_at": "2026-12-19T15:46:08.684523+00:00"
+      },
+      {
+        "status": "miss",
+        "outcome": "completed",
+        "age_seconds": null,
+        "retrieved_at": "2026-12-19T15:46:08.715809+00:00"
+      }
+    ],
+    "retry_attempts": 0,
+    "identifiers_match_miss": true,
+    "article_metadata_matches_miss": true
+  }
+]

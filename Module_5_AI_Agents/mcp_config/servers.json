@@ -1,0 +1,22 @@
+{
+  "servers": {
+    "weather": {
+      "command": "${PYTHON}",
+      "args": [
+        "-m",
+        "mcp_servers.weather_server"
+      ],
+      "cwd": ".",
+      "env": {}
+    },
+    "news": {
+      "command": "${PYTHON}",
+      "args": [
+        "-m",
+        "mcp_servers.news_server"
+      ],
+      "cwd": ".",
+      "env": {}
+    }
+  }
+}

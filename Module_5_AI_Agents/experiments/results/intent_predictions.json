@@ -1,0 +1,632 @@
+[
+  {
+    "id": "1",
+    "context": "none",
+    "query": "Current weather in Berlin",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "2",
+    "context": "none",
+    "query": "What is the temperature in Madrid?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "3",
+    "context": "none",
+    "query": "Will it snow tomorrow in Helsinki?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "4",
+    "context": "none",
+    "query": "Weather forecast for Tokyo this week",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "5",
+    "context": "none",
+    "query": "Today's forecast in Rome",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "6",
+    "context": "none",
+    "query": "Should I bring an umbrella in Dublin?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "7",
+    "context": "none",
+    "query": "Is it raining in Oslo?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "8",
+    "context": "none",
+    "query": "Chance of rain in Lisbon tomorrow",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "9",
+    "context": "none",
+    "query": "Weather in New York",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "10",
+    "context": "none",
+    "query": "Forecast in Cape Town for 4 days",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "11",
+    "context": "none",
+    "query": "Weather in Seoul South Korea",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "12",
+    "context": "none",
+    "query": "What is the weather in Prague today?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "13",
+    "context": "none",
+    "query": "Please get the latest news",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "14",
+    "context": "none",
+    "query": "News about electric vehicles",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "15",
+    "context": "none",
+    "query": "Give me six science headlines",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "16",
+    "context": "none",
+    "query": "Business news today",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "17",
+    "context": "none",
+    "query": "Search news about renewable energy",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "18",
+    "context": "none",
+    "query": "Show me sports headlines",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "19",
+    "context": "none",
+    "query": "Latest headlines from Canada",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "20",
+    "context": "none",
+    "query": "News about rainfall research",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "21",
+    "context": "none",
+    "query": "News about the weather industry",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "22",
+    "context": "none",
+    "query": "Articles about climate change",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "23",
+    "context": "none",
+    "query": "Technology news in French",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "24",
+    "context": "none",
+    "query": "News on space exploration",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "25",
+    "context": "none",
+    "query": "Weather in Vienna and latest business headlines",
+    "expected_intent": "both",
+    "expected_route": "both",
+    "predicted_intent": "both",
+    "predicted_route": "both"
+  },
+  {
+    "id": "26",
+    "context": "none",
+    "query": "Will it rain in Sydney and give me science news?",
+    "expected_intent": "both",
+    "expected_route": "both",
+    "predicted_intent": "both",
+    "predicted_route": "both"
+  },
+  {
+    "id": "27",
+    "context": "none",
+    "query": "News about robotics and weather in Athens",
+    "expected_intent": "both",
+    "expected_route": "both",
+    "predicted_intent": "both",
+    "predicted_route": "both"
+  },
+  {
+    "id": "28",
+    "context": "none",
+    "query": "Forecast in Boston and headlines about elections",
+    "expected_intent": "both",
+    "expected_route": "both",
+    "predicted_intent": "both",
+    "predicted_route": "both"
+  },
+  {
+    "id": "29",
+    "context": "none",
+    "query": "Weather in Zurich and technology news",
+    "expected_intent": "both",
+    "expected_route": "both",
+    "predicted_intent": "both",
+    "predicted_route": "both"
+  },
+  {
+    "id": "30",
+    "context": "none",
+    "query": "Current weather in Oslo and latest news",
+    "expected_intent": "both",
+    "expected_route": "both",
+    "predicted_intent": "both",
+    "predicted_route": "both"
+  },
+  {
+    "id": "31",
+    "context": "weather",
+    "query": "And tomorrow?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "32",
+    "context": "weather",
+    "query": "What about London?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "33",
+    "context": "weather",
+    "query": "Will it rain?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "34",
+    "context": "weather",
+    "query": "What about today?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "35",
+    "context": "news",
+    "query": "Give me five more",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "36",
+    "context": "news",
+    "query": "What about business?",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "37",
+    "context": "news",
+    "query": "More headlines",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "38",
+    "context": "news",
+    "query": "Show me three more",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "39",
+    "context": "both",
+    "query": "And tomorrow?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "40",
+    "context": "both",
+    "query": "Five more news",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "41",
+    "context": "none",
+    "query": "And tomorrow?",
+    "expected_intent": "clarification",
+    "expected_route": "none",
+    "predicted_intent": "clarification",
+    "predicted_route": "none"
+  },
+  {
+    "id": "42",
+    "context": "none",
+    "query": "What about the next day?",
+    "expected_intent": "clarification",
+    "expected_route": "none",
+    "predicted_intent": "clarification",
+    "predicted_route": "none"
+  },
+  {
+    "id": "43",
+    "context": "none",
+    "query": "Give me five more",
+    "expected_intent": "clarification",
+    "expected_route": "none",
+    "predicted_intent": "clarification",
+    "predicted_route": "none"
+  },
+  {
+    "id": "44",
+    "context": "none",
+    "query": "What about that?",
+    "expected_intent": "clarification",
+    "expected_route": "none",
+    "predicted_intent": "clarification",
+    "predicted_route": "none"
+  },
+  {
+    "id": "45",
+    "context": "none",
+    "query": "Hello!",
+    "expected_intent": "greeting",
+    "expected_route": "none",
+    "predicted_intent": "greeting",
+    "predicted_route": "none"
+  },
+  {
+    "id": "46",
+    "context": "none",
+    "query": "Good morning",
+    "expected_intent": "greeting",
+    "expected_route": "none",
+    "predicted_intent": "greeting",
+    "predicted_route": "none"
+  },
+  {
+    "id": "47",
+    "context": "none",
+    "query": "Hey",
+    "expected_intent": "greeting",
+    "expected_route": "none",
+    "predicted_intent": "greeting",
+    "predicted_route": "none"
+  },
+  {
+    "id": "48",
+    "context": "none",
+    "query": "Help",
+    "expected_intent": "help",
+    "expected_route": "none",
+    "predicted_intent": "help",
+    "predicted_route": "none"
+  },
+  {
+    "id": "49",
+    "context": "none",
+    "query": "What can you do?",
+    "expected_intent": "help",
+    "expected_route": "none",
+    "predicted_intent": "help",
+    "predicted_route": "none"
+  },
+  {
+    "id": "50",
+    "context": "none",
+    "query": "Show help",
+    "expected_intent": "help",
+    "expected_route": "none",
+    "predicted_intent": "help",
+    "predicted_route": "none"
+  },
+  {
+    "id": "51",
+    "context": "none",
+    "query": "Translate this paragraph into Italian",
+    "expected_intent": "unsupported",
+    "expected_route": "none",
+    "predicted_intent": "unsupported",
+    "predicted_route": "none"
+  },
+  {
+    "id": "52",
+    "context": "none",
+    "query": "Calculate seventeen times twenty three",
+    "expected_intent": "unsupported",
+    "expected_route": "none",
+    "predicted_intent": "unsupported",
+    "predicted_route": "none"
+  },
+  {
+    "id": "53",
+    "context": "none",
+    "query": "Play some music",
+    "expected_intent": "unsupported",
+    "expected_route": "none",
+    "predicted_intent": "unsupported",
+    "predicted_route": "none"
+  },
+  {
+    "id": "54",
+    "context": "none",
+    "query": "Book me a flight to Madrid",
+    "expected_intent": "unsupported",
+    "expected_route": "none",
+    "predicted_intent": "unsupported",
+    "predicted_route": "none"
+  },
+  {
+    "id": "55",
+    "context": "none",
+    "query": "Write a haiku about friendship",
+    "expected_intent": "unsupported",
+    "expected_route": "none",
+    "predicted_intent": "unsupported",
+    "predicted_route": "none"
+  },
+  {
+    "id": "56",
+    "context": "none",
+    "query": "Set an alarm for seven",
+    "expected_intent": "unsupported",
+    "expected_route": "none",
+    "predicted_intent": "unsupported",
+    "predicted_route": "none"
+  },
+  {
+    "id": "57",
+    "context": "none",
+    "query": "How do I make soup?",
+    "expected_intent": "unsupported",
+    "expected_route": "none",
+    "predicted_intent": "unsupported",
+    "predicted_route": "none"
+  },
+  {
+    "id": "58",
+    "context": "none",
+    "query": "Weather in Bath",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "59",
+    "context": "none",
+    "query": "News about Storm Reid",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "60",
+    "context": "none",
+    "query": "Headlines about the Snow software company",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "61",
+    "context": "none",
+    "query": "News about the Heat basketball team",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "62",
+    "context": "none",
+    "query": "Forecast in London and sports headlines",
+    "expected_intent": "both",
+    "expected_route": "both",
+    "predicted_intent": "both",
+    "predicted_route": "both"
+  },
+  {
+    "id": "63",
+    "context": "weather",
+    "query": "What about Madrid?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "64",
+    "context": "news",
+    "query": "What about science?",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "65",
+    "context": "none",
+    "query": "Hi there",
+    "expected_intent": "greeting",
+    "expected_route": "none",
+    "predicted_intent": "unsupported",
+    "predicted_route": "none"
+  },
+  {
+    "id": "66",
+    "context": "none",
+    "query": "Can you help me?",
+    "expected_intent": "help",
+    "expected_route": "none",
+    "predicted_intent": "unsupported",
+    "predicted_route": "none"
+  },
+  {
+    "id": "67",
+    "context": "none",
+    "query": "Get me entertainment news",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "68",
+    "context": "none",
+    "query": "What's happening in quantum computing?",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  },
+  {
+    "id": "69",
+    "context": "none",
+    "query": "Will it rain in Delhi?",
+    "expected_intent": "weather",
+    "expected_route": "weather",
+    "predicted_intent": "weather",
+    "predicted_route": "weather"
+  },
+  {
+    "id": "70",
+    "context": "none",
+    "query": "News about forecasting company profits",
+    "expected_intent": "news",
+    "expected_route": "news",
+    "predicted_intent": "news",
+    "predicted_route": "news"
+  }
+]

@@ -1,0 +1,71 @@
+id,context,query,expected_intent,expected_route,predicted_intent,predicted_route
+1,none,Current weather in Berlin,weather,weather,weather,weather
+2,none,What is the temperature in Madrid?,weather,weather,weather,weather
+3,none,Will it snow tomorrow in Helsinki?,weather,weather,weather,weather
+4,none,Weather forecast for Tokyo this week,weather,weather,weather,weather
+5,none,Today's forecast in Rome,weather,weather,weather,weather
+6,none,Should I bring an umbrella in Dublin?,weather,weather,weather,weather
+7,none,Is it raining in Oslo?,weather,weather,weather,weather
+8,none,Chance of rain in Lisbon tomorrow,weather,weather,weather,weather
+9,none,Weather in New York,weather,weather,weather,weather
+10,none,Forecast in Cape Town for 4 days,weather,weather,weather,weather
+11,none,Weather in Seoul South Korea,weather,weather,weather,weather
+12,none,What is the weather in Prague today?,weather,weather,weather,weather
+13,none,Please get the latest news,news,news,news,news
+14,none,News about electric vehicles,news,news,news,news
+15,none,Give me six science headlines,news,news,news,news
+16,none,Business news today,news,news,news,news
+17,none,Search news about renewable energy,news,news,news,news
+18,none,Show me sports headlines,news,news,news,news
+19,none,Latest headlines from Canada,news,news,news,news
+20,none,News about rainfall research,news,news,news,news
+21,none,News about the weather industry,news,news,news,news
+22,none,Articles about climate change,news,news,news,news
+23,none,Technology news in French,news,news,news,news
+24,none,News on space exploration,news,news,news,news
+25,none,Weather in Vienna and latest business headlines,both,both,both,both
+26,none,Will it rain in Sydney and give me science news?,both,both,both,both
+27,none,News about robotics and weather in Athens,both,both,both,both
+28,none,Forecast in Boston and headlines about elections,both,both,both,both
+29,none,Weather in Zurich and technology news,both,both,both,both
+30,none,Current weather in Oslo and latest news,both,both,both,both
+31,weather,And tomorrow?,weather,weather,weather,weather
+32,weather,What about London?,weather,weather,weather,weather
+33,weather,Will it rain?,weather,weather,weather,weather
+34,weather,What about today?,weather,weather,weather,weather
+35,news,Give me five more,news,news,news,news
+36,news,What about business?,news,news,news,news
+37,news,More headlines,news,news,news,news
+38,news,Show me three more,news,news,news,news
+39,both,And tomorrow?,weather,weather,weather,weather
+40,both,Five more news,news,news,news,news
+41,none,And tomorrow?,clarification,none,clarification,none
+42,none,What about the next day?,clarification,none,clarification,none
+43,none,Give me five more,clarification,none,clarification,none
+44,none,What about that?,clarification,none,clarification,none
+45,none,Hello!,greeting,none,greeting,none
+46,none,Good morning,greeting,none,greeting,none
+47,none,Hey,greeting,none,greeting,none
+48,none,Help,help,none,help,none
+49,none,What can you do?,help,none,help,none
+50,none,Show help,help,none,help,none
+51,none,Translate this paragraph into Italian,unsupported,none,unsupported,none
+52,none,Calculate seventeen times twenty three,unsupported,none,unsupported,none
+53,none,Play some music,unsupported,none,unsupported,none
+54,none,Book me a flight to Madrid,unsupported,none,unsupported,none
+55,none,Write a haiku about friendship,unsupported,none,unsupported,none
+56,none,Set an alarm for seven,unsupported,none,unsupported,none
+57,none,How do I make soup?,unsupported,none,unsupported,none
+58,none,Weather in Bath,weather,weather,weather,weather
+59,none,News about Storm Reid,news,news,news,news
+60,none,Headlines about the Snow software company,news,news,news,news
+61,none,News about the Heat basketball team,news,news,news,news
+62,none,Forecast in London and sports headlines,both,both,both,both
+63,weather,What about Madrid?,weather,weather,weather,weather
+64,news,What about science?,news,news,news,news
+65,none,Hi there,greeting,none,unsupported,none
+66,none,Can you help me?,help,none,unsupported,none
+67,none,Get me entertainment news,news,news,news,news
+68,none,What's happening in quantum computing?,news,news,news,news
+69,none,Will it rain in Delhi?,weather,weather,weather,weather
+70,none,News about forecasting company profits,news,news,news,news

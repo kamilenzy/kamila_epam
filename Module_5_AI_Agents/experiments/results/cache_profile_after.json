@@ -1,0 +1,50 @@
+[
+  {
+    "condition": "miss",
+    "status": "success",
+    "wall_seconds": 5.199799499940127,
+    "supervisor_seconds": 5.199698799988255,
+    "stage_seconds": {
+      "Perceive": 0.006371799856424332,
+      "Plan": 0.0008153999224305153,
+      "Act": 5.19042730005458,
+      "Learn": 0.0013018001336604357,
+      "Evaluate": 0.00020739994943141937
+    },
+    "agent_seconds": [
+      5.189224699977785
+    ],
+    "actual_mcp_calls": 1,
+    "mcp_tool_roundtrip_seconds": 2.030866099987179,
+    "cache_statuses": [
+      "miss",
+      "miss"
+    ],
+    "cache_lookup_seconds": 3.3300137147307396e-05,
+    "stdio_start_seconds": 0.047916899900883436,
+    "session_initialize_seconds": 2.8424436999484897,
+    "tool_discovery_seconds": 0.014716299949213862
+  },
+  {
+    "condition": "hit",
+    "status": "success",
+    "wall_seconds": 0.0059680999256670475,
+    "supervisor_seconds": 0.00583599996753037,
+    "stage_seconds": {
+      "Perceive": 0.0009633998852223158,
+      "Plan": 0.0002772998996078968,
+      "Act": 0.00221649999730289,
+      "Learn": 0.001553199952468276,
+      "Evaluate": 0.00018649990670382977
+    },
+    "agent_seconds": [
+      0.0018257000483572483
+    ],
+    "actual_mcp_calls": 0,
+    "mcp_tool_roundtrip_seconds": 0,
+    "cache_statuses": [
+      "hit"
+    ],
+    "cache_lookup_seconds": 0.00014070002362132072
+  }
+]
